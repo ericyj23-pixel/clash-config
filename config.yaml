@@ -1,8 +1,8 @@
 # Clash 合并订阅 - 自动生成，请勿手动编辑
-# 更新时间：2026-12-20 01:11:54（UTC+8）
-# 数据源：5 个成功 / 514 个
-# 节点数：399（已去重，来源 933 个）
-# 连通性：探测 502 个，存活 387 个（已按实测延迟升序排列，节点名后为延迟）
+# 更新时间：2026-12-20 13:18:24（UTC+8）
+# 数据源：5 个成功 / 515 个
+# 节点数：416（已去重，来源 934 个）
+# 连通性：探测 503 个，存活 404 个（已按实测延迟升序排列，节点名后为延迟）
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -39,77 +39,36 @@ dns:
     - 240.0.0.0/4
     - 0.0.0.0/32
 proxies:
-- type: vless
-  name: 🇺🇸 🗽美國CloudFlare节点丨yoyapai.com [5ms]
-  server: 162.159.81.104
-  port: 80
-  uuid: 4b00d726-e072-429b-997e-f07affea3b7f
-  udp: true
-  tls: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /eyJqdW5rIjoiUEVTdDRlR2hhc0JuYyIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJlZml4IiwicGFuZWxJUHMiOlsiWzI2MDI6ZmM1OTpiMDo2NDo6XSJdfQ
-    headers:
-      Host: icy-darkness-8ff1.farzambia12mo.workers.dev
-- name: 🇺🇸 US-172.111.38.143-0576 [5ms]
-  type: ss
-  server: 172.111.38.143
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-172.111.38.69-0262 [5ms]
-  type: ss
-  server: 172.111.38.69
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-185.230.230.18-0182 [5ms]
+- name: 🇺🇸 US-185.230.230.18-0144 [2ms]
   type: ss
   server: 185.230.230.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- type: trojan
-  name: 🇹🇷 TR土耳其丨yoyapai.com [6ms]
-  server: 86.38.214.205
-  port: 443
-  password: humanity
-  udp: true
-  tls: true
-  servername: www.ignitelimit.com
-  sni: www.ignitelimit.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /assignment
-- type: trojan
-  name: '🇫🇷 FR法國丨yoyapai.com (2) #2 [6ms]'
-  server: 104.18.152.77
-  port: 443
-  password: humanity
-  udp: true
-  tls: true
-  servername: www.ignitelimit.com
-  sni: www.ignitelimit.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /assignment
-- name: 🇺🇸 US-172.111.38.72-0272 [6ms]
+- name: 🇺🇸 US-23.154.136.113-0605 [2ms]
   type: ss
-  server: 172.111.38.72
+  server: 23.154.136.113
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-23.154.136.86-0284 [2ms]
+  type: ss
+  server: 23.154.136.86
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-45.86.51.18-0153 [2ms]
+  type: ss
+  server: 45.86.51.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - type: trojan
-  name: 🇨🇦 CA加拿大丨yoyapai.com (8) [6ms]
+  name: 🇨🇦 CA加拿大丨yoyapai.com (8) [2ms]
   server: 104.18.152.140
   port: 443
   password: humanity
@@ -123,29 +82,15 @@ proxies:
     path: /assignment
     headers:
       Host: www.ignitelimit.com
-- name: 🇺🇸 US-38.107.226.88-0275 [6ms]
+- name: 🇺🇸 US-23.154.136.130-0296 [2ms]
   type: ss
-  server: 38.107.226.88
+  server: 23.154.136.130
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- type: trojan
-  name: 🇺🇸 US美国丨yoyapai.com (4) [6ms]
-  server: 104.16.174.6
-  port: 443
-  password: humanity
-  udp: true
-  tls: true
-  servername: www.ignitelimit.com
-  sni: www.ignitelimit.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /assignment
 - type: vless
-  name: 🇺🇸 US美國丨yoyapai.com (10) [6ms]
+  name: 🇺🇸 US美國丨yoyapai.com (10) [2ms]
   server: 185.193.29.123
   port: 443
   uuid: 1d16c6e0-1bbe-435b-b661-90043fee999c
@@ -159,105 +104,16 @@ proxies:
     path: Telegram-WangCai2🇨🇳
     headers:
       Host: notls.lukongtou.eu.org
-- type: vless
-  name: 🇫🇷 FR法國丨yoyapai.com (3) [6ms]
-  server: 162.159.43.131
-  port: 443
-  uuid: 407ecce0-dc85-465f-89f5-e520e9378baf
-  udp: true
-  tls: true
-  servername: ld.223350.xyz
-  sni: ld.223350.xyz
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: ld.223350.xyz
-- name: 🇺🇸 US-45.86.51.18-0217 [6ms]
+- name: 🇺🇸 US-172.111.38.170-0327 [2ms]
   type: ss
-  server: 45.86.51.18
+  server: 172.111.38.170
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 US-23.154.136.86-0257 [6ms]
-  type: ss
-  server: 23.154.136.86
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-142.202.49.107-0636 [6ms]
-  type: ss
-  server: 142.202.49.107
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-23.154.136.130-0273 [6ms]
-  type: ss
-  server: 23.154.136.130
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-67.220.95.130-0573 [6ms]
-  type: ss
-  server: 67.220.95.130
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- type: vless
-  name: 🇫🇷 FR法國丨yoyapai.com (2) [6ms]
-  server: 162.159.49.145
-  port: 443
-  uuid: 407ecce0-dc85-465f-89f5-e520e9378baf
-  udp: true
-  tls: true
-  servername: ld.223350.xyz
-  sni: ld.223350.xyz
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: ld.223350.xyz
-- type: vless
-  name: 🌐 ❓未知丨yoyapai.com (46) [6ms]
-  server: 199.232.78.120
-  port: 443
-  uuid: 8d2cbffd-43d0-458d-906b-7c54b7b51f38
-  udp: true
-  tls: true
-  servername: cdn.akamai.steamstatic.com
-  sni: cdn.akamai.steamstatic.com
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: fraboijji.global.ssl.fastly.net.
-- type: vless
-  name: 🇸🇬 SG新加坡丨yoyapai.com (2) [6ms]
-  server: 104.21.28.176
-  port: 443
-  uuid: f5f0babe-aea2-4f07-a1fc-3c9820253f49
-  udp: true
-  tls: true
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /Singapore1
-    headers:
-      Host: sg.lovehk.xyz
 - type: trojan
-  name: 🌐 ❓未知丨yoyapai.com (41) [6ms]
-  server: 104.18.152.108
+  name: 🇨🇦 CA加拿大丨yoyapai.com (10) [2ms]
+  server: 104.18.152.204
   port: 443
   password: humanity
   udp: true
@@ -265,11 +121,12 @@ proxies:
   servername: www.ignitelimit.com
   sni: www.ignitelimit.com
   skip-cert-verify: false
+  client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /assignment
 - type: vless
-  name: 🇫🇷 法国丨yoyapai.com [6ms]
+  name: 🇫🇷 法国丨yoyapai.com [2ms]
   server: 199.232.239.2
   port: 443
   uuid: f3ac6161-3592-43ed-82f2-daf9c97806aa
@@ -287,7 +144,23 @@ proxies:
     host: oh4.global.ssl.fastly.net
     mode: packet-up
 - type: vless
-  name: 🇨🇦 CA加拿大丨yoyapai.com [6ms]
+  name: 🇫🇷 FR法國丨yoyapai.com (3) [2ms]
+  server: 162.159.43.131
+  port: 443
+  uuid: 407ecce0-dc85-465f-89f5-e520e9378baf
+  udp: true
+  tls: true
+  servername: ld.223350.xyz
+  sni: ld.223350.xyz
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: ld.223350.xyz
+- type: vless
+  name: 🇨🇦 CA加拿大丨yoyapai.com [2ms]
   server: 162.159.8.42
   port: 443
   uuid: eeb6823c-b926-4ea2-866a-5542edd26e59
@@ -303,44 +176,102 @@ proxies:
     headers:
       Host: t1s1.rittbo.kdns.fr
 - type: vless
-  name: 🇺🇸 US美國丨yoyapai.com (4) [6ms]
-  server: 104.24.9.6
+  name: 🇨🇦 加拿大丨yoyapai.com (2) [2ms]
+  server: 104.21.88.174
+  port: 2052
+  uuid: 81e09a82-fe8d-4393-aefb-747322b20795
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /wss
+    headers:
+      Host: nexo.xelviro.ir
+    v2ray-http-upgrade: true
+- type: trojan
+  name: 🇺🇸 US美國丨yoyapai.com [2ms]
+  server: 104.16.174.22
   port: 443
-  uuid: 407ecce0-dc85-465f-89f5-e520e9378baf
+  password: humanity
   udp: true
   tls: true
-  servername: ld.223350.xyz
-  sni: ld.223350.xyz
+  servername: www.ignitelimit.com
+  sni: www.ignitelimit.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: //assignment
+- name: 🇺🇸 US-172.111.38.72-0286 [2ms]
+  type: ss
+  server: 172.111.38.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- type: trojan
+  name: 🇨🇦 CA加拿大丨yoyapai.com (11) [2ms]
+  server: 104.18.152.208
+  port: 443
+  password: humanity
+  udp: true
+  tls: true
+  servername: www.ignitelimit.com
+  sni: www.ignitelimit.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /assignment
+- type: vless
+  name: 🇺🇸 🗽美國CloudFlare节点丨yoyapai.com [2ms]
+  server: 162.159.81.104
+  port: 80
+  uuid: 4b00d726-e072-429b-997e-f07affea3b7f
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /eyJqdW5rIjoiUEVTdDRlR2hhc0JuYyIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJlZml4IiwicGFuZWxJUHMiOlsiWzI2MDI6ZmM1OTpiMDo2NDo6XSJdfQ
+    headers:
+      Host: icy-darkness-8ff1.farzambia12mo.workers.dev
+- type: vless
+  name: 🇺🇸 US美国丨yoyapai.com (3) [2ms]
+  server: 188.164.248.110
+  port: 443
+  uuid: 13134515-adc7-404b-8d2a-f9ad99e8dcbd
+  udp: true
+  tls: true
+  servername: imanvipreserved.pages.dev
+  sni: imanvipreserved.pages.dev
   skip-cert-verify: false
   client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: ld.223350.xyz
-- type: vless
-  name: 🇨🇦 CA加拿大丨yoyapai.com (14) [6ms]
-  server: 104.17.147.208
-  port: 443
-  uuid: 258ca28a-d982-4a40-b620-7c1c81108060
+      Host: imanvipreserved.pages.dev
+- name: 🇺🇸 US-172.111.38.143-0310 [2ms]
+  type: ss
+  server: 172.111.38.143
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  servername: b.rack.sxsc.dpdns.org
-  sni: b.rack.sxsc.dpdns.org
-  skip-cert-verify: false
-  alpn:
-  - h3
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /?ed=2048
-    headers:
-      Host: b.rack.sxsc.dpdns.org
+- name: 🇺🇸 US-172.111.38.69-0292 [2ms]
+  type: ss
+  server: 172.111.38.69
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - type: vless
-  name: 🇨🇦 CA加拿大丨yoyapai.com (2) [6ms]
-  server: 155.46.167.30
-  port: 8880
-  uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
+  name: 🇺🇸 US美國丨yoyapai.com (13) [2ms]
+  server: 45.131.208.4
+  port: 80
+  uuid: 424fa201-3f94-479e-b533-d5257cf9a207
   udp: true
   tls: false
   skip-cert-verify: false
@@ -348,25 +279,9 @@ proxies:
   ws-opts:
     path: /
     headers:
-      Host: vms.lifetime50.workers.dev
+      Host: floral-thunder-10d3.82-67d.workers.dev
 - type: vless
-  name: 🇺🇸 US美國丨yoyapai.com (8) [6ms]
-  server: 162.159.10.87
-  port: 443
-  uuid: eeb6823c-b926-4ea2-866a-5542edd26e59
-  udp: true
-  tls: true
-  servername: t1s1.rittbo.kdns.fr
-  sni: t1s1.rittbo.kdns.fr
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: t1s1.rittbo.kdns.fr
-- type: vless
-  name: 🇨🇦 CA加拿大丨yoyapai.com (4) [6ms]
+  name: 🇨🇦 CA加拿大丨yoyapai.com (4) [2ms]
   server: 104.21.23.72
   port: 8880
   uuid: 30a88c40-581e-4952-aa4c-8af95686ede0
@@ -379,7 +294,20 @@ proxies:
     headers:
       Host: rapid-lab-95ef.173-74c.workers.dev
 - type: vless
-  name: 🇻🇳 VN越南丨yoyapai.com [6ms]
+  name: 🇨🇦 CA加拿大丨yoyapai.com (2) [2ms]
+  server: 155.46.167.30
+  port: 8880
+  uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: vms.lifetime50.workers.dev
+- type: vless
+  name: 🇻🇳 VN越南丨yoyapai.com [2ms]
   server: 104.27.0.121
   port: 443
   uuid: 30e52776-55ac-3cb4-8d36-e2910f07e2c3
@@ -397,8 +325,22 @@ proxies:
     path: e0d9cd6ea04ecda957b4ca0869e038af
     host: b33ec4a1s226.fuhuovps.xyz
     mode: auto
+- type: trojan
+  name: 🇺🇸 US美国丨yoyapai.com (4) [2ms]
+  server: 104.16.174.6
+  port: 443
+  password: humanity
+  udp: true
+  tls: true
+  servername: www.ignitelimit.com
+  sni: www.ignitelimit.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /assignment
 - type: vless
-  name: '🇺🇸 US美國丨yoyapai.com #3 [6ms]'
+  name: '🇺🇸 US美國丨yoyapai.com #3 [2ms]'
   server: 199.232.78.159
   port: 443
   uuid: 6e2e03e2-4f66-479a-a186-a34d66ca8c91
@@ -414,7 +356,54 @@ proxies:
     headers:
       Host: pan11.global.ssl.fastly.net
 - type: vless
-  name: 🇨🇦 加拿大丨yoyapai.com [6ms]
+  name: 🇺🇸 US美國丨yoyapai.com (9) [2ms]
+  server: 162.159.60.167
+  port: 443
+  uuid: eeb6823c-b926-4ea2-866a-5542edd26e59
+  udp: true
+  tls: true
+  servername: t1s1.rittbo.kdns.fr
+  sni: t1s1.rittbo.kdns.fr
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: t1s1.rittbo.kdns.fr
+- type: trojan
+  name: '🇫🇷 FR法国丨yoyapai.com #2 [2ms]'
+  server: 104.16.174.36
+  port: 443
+  password: humanity
+  udp: true
+  tls: true
+  servername: www.ignitelimit.com
+  sni: www.ignitelimit.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /assignment
+    headers:
+      Host: www.ignitelimit.com
+- type: vless
+  name: 🇺🇸 US美國丨yoyapai.com (4) [2ms]
+  server: 104.24.9.6
+  port: 443
+  uuid: 407ecce0-dc85-465f-89f5-e520e9378baf
+  udp: true
+  tls: true
+  servername: ld.223350.xyz
+  sni: ld.223350.xyz
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: ld.223350.xyz
+- type: vless
+  name: 🇨🇦 加拿大丨yoyapai.com [2ms]
   server: 104.17.121.110
   port: 8880
   uuid: f3d6c244-772a-428f-b8fe-e2d632cd76e4
@@ -428,23 +417,93 @@ proxies:
       Host: svn-panel-team.lorqino.ir
     v2ray-http-upgrade: true
 - type: vless
-  name: 🇺🇸 US美国丨yoyapai.com (3) [6ms]
-  server: 188.164.248.110
+  name: 🇸🇬 SG新加坡丨yoyapai.com (2) [2ms]
+  server: 104.21.28.176
   port: 443
-  uuid: 13134515-adc7-404b-8d2a-f9ad99e8dcbd
+  uuid: f5f0babe-aea2-4f07-a1fc-3c9820253f49
   udp: true
   tls: true
-  servername: imanvipreserved.pages.dev
-  sni: imanvipreserved.pages.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /Singapore1
+    headers:
+      Host: sg.lovehk.xyz
+- type: vless
+  name: 🇺🇸 US美國丨yoyapai.com (8) [3ms]
+  server: 162.159.10.87
+  port: 443
+  uuid: eeb6823c-b926-4ea2-866a-5542edd26e59
+  udp: true
+  tls: true
+  servername: t1s1.rittbo.kdns.fr
+  sni: t1s1.rittbo.kdns.fr
   skip-cert-verify: false
   client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: imanvipreserved.pages.dev
+      Host: t1s1.rittbo.kdns.fr
 - type: vless
-  name: '🇨🇦 CA加拿大丨yoyapai.com #2 [6ms]'
+  name: '🇮🇷 IR伊朗丨yoyapai.com #2 [3ms]'
+  server: 45.131.4.115
+  port: 80
+  uuid: a7b22989-6c1f-4b59-b0f3-0605401813c4
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /eyJqdW5rIjoiQXoydFJwaWM0WSIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=
+    headers:
+      Host: worker3.gigak25604.workers.dev
+- type: vless
+  name: 🌐 ❓未知丨yoyapai.com (45) [3ms]
+  server: 108.162.198.178
+  port: 80
+  uuid: 47fcef29-ab4e-4aa6-932b-d95a18f28a4e
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 8nj2r.2k8t.f88.hh.vavava.kdns.fr
+- type: trojan
+  name: 🇫🇷 FR法国丨yoyapai.com [3ms]
+  server: 104.18.152.152
+  port: 443
+  password: humanity
+  udp: true
+  tls: true
+  servername: www.ignitelimit.com
+  sni: www.ignitelimit.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /assignment
+- type: vless
+  name: 🇫🇷 FR法國丨yoyapai.com (2) [3ms]
+  server: 162.159.49.145
+  port: 443
+  uuid: 407ecce0-dc85-465f-89f5-e520e9378baf
+  udp: true
+  tls: true
+  servername: ld.223350.xyz
+  sni: ld.223350.xyz
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: ld.223350.xyz
+- type: vless
+  name: '🇨🇦 CA加拿大丨yoyapai.com #2 [3ms]'
   server: 104.26.2.173
   port: 443
   uuid: 4d10c997-4781-4cd9-82c3-15453523e12c
@@ -460,37 +519,8 @@ proxies:
     headers:
       Host: support.zoom.us.yxls.eu.cc
 - type: trojan
-  name: 🇨🇦 CA加拿大丨yoyapai.com (10) [6ms]
-  server: 104.18.152.204
-  port: 443
-  password: humanity
-  udp: true
-  tls: true
-  servername: www.ignitelimit.com
-  sni: www.ignitelimit.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /assignment
-- type: trojan
-  name: 🇨🇦 CA加拿大丨yoyapai.com (5) [6ms]
-  server: 104.18.152.225
-  port: 443
-  password: humanity
-  udp: true
-  tls: true
-  servername: www.ignitelimit.com
-  sni: www.ignitelimit.com
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /assignment
-    headers:
-      Host: www.ignitelimit.com
-- type: trojan
-  name: 🇫🇷 FR法国丨yoyapai.com [6ms]
-  server: 104.18.152.152
+  name: 🇹🇷 TR土耳其丨yoyapai.com [3ms]
+  server: 86.38.214.205
   port: 443
   password: humanity
   udp: true
@@ -503,22 +533,7 @@ proxies:
   ws-opts:
     path: /assignment
 - type: vless
-  name: 🇺🇸 US美國丨yoyapai.com (2) [6ms]
-  server: 108.162.194.135
-  port: 443
-  uuid: 659a9075-d5ab-4fd2-bf34-b37043fae832
-  udp: true
-  tls: true
-  servername: nbhhh.mrcool.kdns.fr
-  sni: nbhhh.mrcool.kdns.fr
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: nbhhh.mrcool.kdns.fr
-- type: vless
-  name: 🇩🇪 德国丨yoyapai.com [7ms]
+  name: 🇩🇪 德国丨yoyapai.com [3ms]
   server: 104.18.12.149
   port: 443
   uuid: afcc2147-1350-4155-9ec0-95c4ba4be847
@@ -536,38 +551,8 @@ proxies:
     host: fran.sarzamiiinahang.ir
     mode: auto
 - type: trojan
-  name: 🇺🇸 US美國丨yoyapai.com [7ms]
-  server: 104.16.174.22
-  port: 443
-  password: humanity
-  udp: true
-  tls: true
-  servername: www.ignitelimit.com
-  sni: www.ignitelimit.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: //assignment
-- type: vless
-  name: 🇺🇸 US美國丨yoyapai.com (9) [7ms]
-  server: 162.159.60.167
-  port: 443
-  uuid: eeb6823c-b926-4ea2-866a-5542edd26e59
-  udp: true
-  tls: true
-  servername: t1s1.rittbo.kdns.fr
-  sni: t1s1.rittbo.kdns.fr
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: t1s1.rittbo.kdns.fr
-- type: trojan
-  name: '🇫🇷 FR法国丨yoyapai.com #2 [7ms]'
-  server: 104.16.174.36
+  name: 🇨🇦 CA加拿大丨yoyapai.com (5) [3ms]
+  server: 104.18.152.225
   port: 443
   password: humanity
   udp: true
@@ -581,8 +566,21 @@ proxies:
     headers:
       Host: www.ignitelimit.com
 - type: trojan
-  name: 🇨🇦 CA加拿大丨yoyapai.com (11) [7ms]
-  server: 104.18.152.208
+  name: 🌐 ❓未知丨yoyapai.com (41) [3ms]
+  server: 104.18.152.108
+  port: 443
+  password: humanity
+  udp: true
+  tls: true
+  servername: www.ignitelimit.com
+  sni: www.ignitelimit.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /assignment
+- type: trojan
+  name: '🇫🇷 FR法國丨yoyapai.com (2) #2 [3ms]'
+  server: 104.18.152.77
   port: 443
   password: humanity
   udp: true
@@ -595,63 +593,22 @@ proxies:
   ws-opts:
     path: /assignment
 - type: vless
-  name: 🌐 ❓未知丨yoyapai.com (45) [7ms]
-  server: 108.162.198.178
-  port: 80
-  uuid: 47fcef29-ab4e-4aa6-932b-d95a18f28a4e
+  name: 🇺🇸 US美國丨yoyapai.com (2) [3ms]
+  server: 108.162.194.135
+  port: 443
+  uuid: 659a9075-d5ab-4fd2-bf34-b37043fae832
   udp: true
-  tls: false
+  tls: true
+  servername: nbhhh.mrcool.kdns.fr
+  sni: nbhhh.mrcool.kdns.fr
   skip-cert-verify: false
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: 8nj2r.2k8t.f88.hh.vavava.kdns.fr
-- type: trojan
-  name: 🇨🇦 CA加拿大丨yoyapai.com (12) [7ms]
-  server: 104.18.152.133
-  port: 443
-  password: humanity
-  udp: true
-  tls: true
-  servername: www.ignitelimit.com
-  sni: www.ignitelimit.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /assignment
-- type: trojan
-  name: 🇨🇦 CA加拿大丨yoyapai.com (9) [7ms]
-  server: 104.16.174.44
-  port: 443
-  password: humanity
-  udp: true
-  tls: true
-  servername: www.ignitelimit.com
-  sni: www.ignitelimit.com
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /assignment
-    headers:
-      Host: www.ignitelimit.com
-- type: trojan
-  name: '🇫🇷 FR法國丨yoyapai.com #2 [7ms]'
-  server: 104.18.152.50
-  port: 443
-  password: humanity
-  udp: true
-  tls: true
-  servername: www.ignitelimit.com
-  sni: www.ignitelimit.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /assignment
+      Host: nbhhh.mrcool.kdns.fr
 - type: vless
-  name: 🌐 ❓免費節點丨yoyapai.com [7ms]
+  name: 🌐 ❓免費節點丨yoyapai.com [3ms]
   server: 45.40.150.4
   port: 80
   uuid: 72c2b7cc-fcd9-494f-8a2e-21dcd062ff11
@@ -664,76 +621,7 @@ proxies:
     headers:
       Host: holy-breeze-0bac.47-dec.workers.dev
 - type: vless
-  name: 🇨🇦 加拿大丨yoyapai.com (2) [7ms]
-  server: 104.21.88.174
-  port: 2052
-  uuid: 81e09a82-fe8d-4393-aefb-747322b20795
-  udp: true
-  tls: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /wss
-    headers:
-      Host: nexo.xelviro.ir
-    v2ray-http-upgrade: true
-- type: vless
-  name: 🇺🇸 US美國丨yoyapai.com (13) [7ms]
-  server: 45.131.208.4
-  port: 80
-  uuid: 424fa201-3f94-479e-b533-d5257cf9a207
-  udp: true
-  tls: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: floral-thunder-10d3.82-67d.workers.dev
-- type: vless
-  name: 🇨🇦 CA加拿大丨yoyapai.com (3) [7ms]
-  server: 104.21.23.72
-  port: 8880
-  uuid: f4e6476f-40d0-40cb-841f-cc2f6909ff20
-  udp: true
-  tls: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /pyip=ProxyIP.SG.CMLiussss.net
-    headers:
-      Host: calm-haze-d105.21-7cd.workers.dev
-- type: vless
-  name: 🇨🇦 CA加拿大丨yoyapai.com (13) [7ms]
-  server: 104.21.70.21
-  port: 8080
-  uuid: a8b1d666-d3ba-4b17-90c4-ba7514c74f78
-  udp: true
-  tls: false
-  servername: xstack.mahanfixe.workers.dev
-  sni: xstack.mahanfixe.workers.dev
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /xiron
-    headers:
-      Host: xstack.mahanfixe.workers.dev
-- type: vless
-  name: 🌐 ❓未知丨yoyapai.com (59) [7ms]
-  server: 104.17.136.102
-  port: 2087
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  udp: true
-  tls: true
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: rezanoori4295.pages.dev
-- type: vless
-  name: 🇨🇦 加拿大丨yoyapai.com (3) [7ms]
+  name: 🇨🇦 加拿大丨yoyapai.com (3) [3ms]
   server: 104.17.121.110
   port: 8880
   uuid: c0a7e427-1034-485a-b5c7-4449bd04b28d
@@ -747,7 +635,21 @@ proxies:
       Host: svn-panel-team.lorqino.ir
     v2ray-http-upgrade: true
 - type: trojan
-  name: 🇨🇦 CA加拿大丨yoyapai.com (6) [7ms]
+  name: 🇨🇦 CA加拿大丨yoyapai.com (12) [3ms]
+  server: 104.18.152.133
+  port: 443
+  password: humanity
+  udp: true
+  tls: true
+  servername: www.ignitelimit.com
+  sni: www.ignitelimit.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /assignment
+- type: trojan
+  name: 🇨🇦 CA加拿大丨yoyapai.com (6) [3ms]
   server: 104.18.152.219
   port: 443
   password: humanity
@@ -761,7 +663,80 @@ proxies:
   ws-opts:
     path: /assignment
 - type: vless
-  name: 🌐 ❓未知丨yoyapai.com (62) [7ms]
+  name: 🌐 ❓未知丨yoyapai.com (46) [3ms]
+  server: 199.232.78.120
+  port: 443
+  uuid: 8d2cbffd-43d0-458d-906b-7c54b7b51f38
+  udp: true
+  tls: true
+  servername: cdn.akamai.steamstatic.com
+  sni: cdn.akamai.steamstatic.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: fraboijji.global.ssl.fastly.net.
+- type: vless
+  name: 🇨🇦 CA加拿大丨yoyapai.com (13) [3ms]
+  server: 104.21.70.21
+  port: 8080
+  uuid: a8b1d666-d3ba-4b17-90c4-ba7514c74f78
+  udp: true
+  tls: false
+  servername: xstack.mahanfixe.workers.dev
+  sni: xstack.mahanfixe.workers.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /xiron
+    headers:
+      Host: xstack.mahanfixe.workers.dev
+- type: trojan
+  name: '🇫🇷 FR法國丨yoyapai.com #2 [3ms]'
+  server: 104.18.152.50
+  port: 443
+  password: humanity
+  udp: true
+  tls: true
+  servername: www.ignitelimit.com
+  sni: www.ignitelimit.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /assignment
+- name: 🇺🇸 US-15.204.247.206-5853 [3ms]
+  type: ss
+  server: 15.204.247.206
+  port: 4444
+  cipher: aes-256-gcm
+  password: pKEW8JPByTVTLtM
+  udp: true
+- name: 🇺🇸 US-38.107.226.107-0301 [3ms]
+  type: ss
+  server: 38.107.226.107
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- type: trojan
+  name: 🇨🇦 CA加拿大丨yoyapai.com (9) [3ms]
+  server: 104.16.174.44
+  port: 443
+  password: humanity
+  udp: true
+  tls: true
+  servername: www.ignitelimit.com
+  sni: www.ignitelimit.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /assignment
+    headers:
+      Host: www.ignitelimit.com
+- type: vless
+  name: 🌐 ❓未知丨yoyapai.com (62) [4ms]
   server: 172.67.74.177
   port: 2083
   uuid: bba95b1f-f48c-454b-897b-a6c6bc307df1
@@ -776,28 +751,39 @@ proxies:
     path: /
     headers:
       Host: edge.yzkvm.top
-- name: 🇺🇸 US-38.107.226.107-0575 [7ms]
-  type: ss
-  server: 38.107.226.107
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - type: vless
-  name: '🇮🇷 IR伊朗丨yoyapai.com #2 [8ms]'
-  server: 45.131.4.115
-  port: 80
-  uuid: a7b22989-6c1f-4b59-b0f3-0605401813c4
+  name: 🇨🇦 CA加拿大丨yoyapai.com (3) [4ms]
+  server: 104.21.23.72
+  port: 8880
+  uuid: f4e6476f-40d0-40cb-841f-cc2f6909ff20
   udp: true
   tls: false
   skip-cert-verify: false
   network: ws
   ws-opts:
-    path: /eyJqdW5rIjoiQXoydFJwaWM0WSIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=
+    path: /pyip=ProxyIP.SG.CMLiussss.net
     headers:
-      Host: worker3.gigak25604.workers.dev
+      Host: calm-haze-d105.21-7cd.workers.dev
 - type: vless
-  name: 🇰🇷 KR韩國丨yoyapai.com [8ms]
+  name: 🇨🇦 CA加拿大丨yoyapai.com (14) [4ms]
+  server: 104.17.147.208
+  port: 443
+  uuid: 258ca28a-d982-4a40-b620-7c1c81108060
+  udp: true
+  tls: true
+  servername: b.rack.sxsc.dpdns.org
+  sni: b.rack.sxsc.dpdns.org
+  skip-cert-verify: false
+  alpn:
+  - h3
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /?ed=2048
+    headers:
+      Host: b.rack.sxsc.dpdns.org
+- type: vless
+  name: 🇰🇷 KR韩國丨yoyapai.com [4ms]
   server: 104.17.144.29
   port: 8880
   uuid: 81d55675-8570-4b40-9a77-3125339a0f86
@@ -809,109 +795,97 @@ proxies:
     path: /pyip=ProxyIP.KR.CMLiussss.net
     headers:
       Host: spring-sound-8d8e.36-9ff.workers.dev
-- name: 🇺🇸 US-38.107.226.111-0635 [9ms]
-  type: ss
-  server: 38.107.226.111
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- type: vless
+  name: 🌐 ❓未知丨yoyapai.com (59) [4ms]
+  server: 104.17.136.102
+  port: 2087
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
   udp: true
-- name: 🇺🇸 US-169.197.141.139-0300 [11ms]
-  type: ss
-  server: 169.197.141.139
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  tls: true
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: rezanoori4295.pages.dev
+- type: vless
+  name: 🌐 LK斯里兰卡丨yoyapai.com [5ms]
+  server: support.zoom.us
+  port: 80
+  uuid: fcdb24e3-5e66-4c45-b89e-ac9441f4dcda
   udp: true
-- name: 🇺🇸 US-66.163.123.20-0570 [11ms]
-  type: ss
-  server: 66.163.123.20
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-67.220.85.149-0569 [11ms]
-  type: ss
-  server: 67.220.85.149
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-38.91.100.216-0307 [11ms]
-  type: ss
-  server: 38.91.100.216
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-169.197.141.52-0574 [11ms]
-  type: ss
-  server: 169.197.141.52
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-138.197.89.234-0244 [11ms]
+  tls: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.sahanwickramasinghe.me
+- name: 🇺🇸 US-138.197.89.234-0234 [7ms]
   type: ss
   server: 138.197.89.234
   port: 28960
   cipher: chacha20-ietf-poly1305
   password: DZRy4Q3QH0jUGfKFl2jDCZ
   udp: true
-- name: 🇺🇸 US-38.91.101.204-0604 [11ms]
-  type: ss
-  server: 38.91.101.204
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-216.106.183.96-0578 [11ms]
-  type: ss
-  server: 216.106.183.96
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-38.91.100.114-0640 [12ms]
-  type: ss
-  server: 38.91.100.114
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-193.151.163.18-0137 [12ms]
+- name: 🇺🇸 US-193.151.163.18-0143 [7ms]
   type: ss
   server: 193.151.163.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 US-198.98.53.130-5384 [12ms]
+- name: 🇺🇸 US-38.91.100.216-0330 [7ms]
   type: ss
-  server: 198.98.53.130
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: eDfN7SODQceIOmIAbtJJtK
-  udp: true
-- name: 🇺🇸 US-169.197.141.74-0309 [12ms]
-  type: ss
-  server: 169.197.141.74
+  server: 38.91.100.216
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 US-67.220.85.175-0318 [12ms]
+- name: 🇺🇸 US-216.106.183.96-0309 [7ms]
   type: ss
-  server: 67.220.85.175
+  server: 216.106.183.96
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-38.91.101.225-0607 [7ms]
+  type: ss
+  server: 38.91.101.225
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-169.197.141.52-0302 [8ms]
+  type: ss
+  server: 169.197.141.52
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - type: vless
-  name: '🇺🇸 美國丨yoyapai.com #2 [13ms]'
+  name: 🇺🇸 US美國丨yoyapai.com (3) [8ms]
+  server: support.zoom.us
+  port: 443
+  uuid: 6680846a-8a57-4dfd-9a0e-63209cfc8535
+  udp: true
+  tls: true
+  servername: support.zoom.us.yxls.eu.cc
+  sni: support.zoom.us.yxls.eu.cc
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /sg-amz
+    headers:
+      Host: support.zoom.us.yxls.eu.cc
+- type: vless
+  name: 🇬🇷 希腊丨yoyapai.com [8ms]
   server: 88.218.44.4
-  port: 8443
+  port: 993
   uuid: 7c74b0e4-f132-5583-4692-622a7d6b71a4
+  flow: xtls-rprx-vision
   udp: true
   tls: true
   servername: dl.google.com
@@ -920,18 +894,15 @@ proxies:
   client-fingerprint: chrome
   reality-opts:
     public-key: Rt2wltCWOxIroFggNWMudZDBJXls8DsF4icaWqxKDk8
-  network: grpc
-  grpc-opts:
-    grpc-service-name: TunService
-- name: 🇺🇸 US-169.197.141.57-0271 [13ms]
+- name: 🇺🇸 US-172.111.38.94-0318 [8ms]
   type: ss
-  server: 169.197.141.57
+  server: 172.111.38.94
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - type: vless
-  name: 🇩🇪 德國丨yoyapai.com (2) [14ms]
+  name: 🇩🇪 德國丨yoyapai.com (2) [9ms]
   server: 88.218.44.4
   port: 443
   uuid: 7c74b0e4-f132-5583-4692-622a7d6b71a4
@@ -948,11 +919,10 @@ proxies:
     path: /
     mode: auto
 - type: vless
-  name: 🇬🇷 希腊丨yoyapai.com [15ms]
+  name: '🇺🇸 美國丨yoyapai.com #2 [10ms]'
   server: 88.218.44.4
-  port: 993
+  port: 8443
   uuid: 7c74b0e4-f132-5583-4692-622a7d6b71a4
-  flow: xtls-rprx-vision
   udp: true
   tls: true
   servername: dl.google.com
@@ -961,49 +931,67 @@ proxies:
   client-fingerprint: chrome
   reality-opts:
     public-key: Rt2wltCWOxIroFggNWMudZDBJXls8DsF4icaWqxKDk8
-- type: vless
-  name: 🌐 LK斯里兰卡丨yoyapai.com [17ms]
-  server: support.zoom.us
-  port: 80
-  uuid: fcdb24e3-5e66-4c45-b89e-ac9441f4dcda
+  network: grpc
+  grpc-opts:
+    grpc-service-name: TunService
+- name: 🇺🇸 US-23.175.145.172-0598 [12ms]
+  type: ss
+  server: 23.175.145.172
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.sahanwickramasinghe.me
-- name: 🇺🇸 US-152.233.17.98-0132 [17ms]
+- name: 🇺🇸 US-152.233.17.98-0154 [14ms]
   type: ss
   server: 152.233.17.98
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 US-152.233.17.88-0138 [18ms]
+- name: 🇺🇸 US-152.233.17.88-0155 [14ms]
   type: ss
   server: 152.233.17.88
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇦 CA-51.79.85.185-0473 [19ms]
+- name: 🇺🇸 US-62.169.132.9-0158 [15ms]
   type: ss
-  server: 51.79.85.185
-  port: 8118
+  server: 62.169.132.9
+  port: 19999
   cipher: aes-256-gcm
-  password: cdBIDV42DCwnfIN
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇦 CA-51.222.12.127-0474 [19ms]
+- name: 🇨🇦 CA-51.222.12.127-0485 [15ms]
   type: ss
   server: 51.222.12.127
   port: 445
   cipher: aes-256-gcm
   password: zDNVedRFPQexG9v
   udp: true
+- name: 🇺🇸 US-149.40.57.134-0268 [15ms]
+  type: ss
+  server: 149.40.57.134
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-149.40.57.133-0339 [16ms]
+  type: ss
+  server: 149.40.57.133
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-23.175.145.21-0610 [16ms]
+  type: ss
+  server: 23.175.145.21
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - type: vless
-  name: '🇺🇸 US美國丨yoyapai.com (2) #3 [21ms]'
+  name: '🇺🇸 US美國丨yoyapai.com (2) #3 [18ms]'
   server: 3.170.185.91
   port: 80
   uuid: 89c3b66f-c849-4602-a5a8-84b6f06af478
@@ -1015,12 +1003,110 @@ proxies:
     path: /
     headers:
       Host: d2pwbkmfr5lxa4.cloudfront.net
-- name: 🇺🇸 US-15.204.247.206-5385 [21ms]
+- name: 🇺🇸 US-38.128.66.32-0263 [18ms]
   type: ss
-  server: 15.204.247.206
-  port: 4444
+  server: 38.128.66.32
+  port: 19999
   cipher: aes-256-gcm
-  password: pKEW8JPByTVTLtM
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-216.106.178.169-0317 [19ms]
+  type: ss
+  server: 216.106.178.169
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-162.251.60.45-0298 [19ms]
+  type: ss
+  server: 162.251.60.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-38.64.138.119-0611 [19ms]
+  type: ss
+  server: 38.64.138.119
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-40.27.216.63-1854 [19ms]
+  type: ss
+  server: 40.27.216.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-216.106.178.224-0308 [20ms]
+  type: ss
+  server: 216.106.178.224
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-40.27.216.9-0159 [20ms]
+  type: ss
+  server: 40.27.216.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-62.169.132.209-0164 [21ms]
+  type: ss
+  server: 62.169.132.209
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇦 CA-178.93.212.45-0626 [21ms]
+  type: ss
+  server: 178.93.212.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇦 CA-178.93.212.72-0256 [21ms]
+  type: ss
+  server: 178.93.212.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-40.27.216.45-0663 [21ms]
+  type: ss
+  server: 40.27.216.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-207.210.125.36-0160 [21ms]
+  type: ss
+  server: 207.210.125.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-176.116.32.18-0150 [22ms]
+  type: ss
+  server: 176.116.32.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-157.254.251.18-0635 [22ms]
+  type: ss
+  server: 157.254.251.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-67.220.71.124-0258 [22ms]
+  type: ss
+  server: 67.220.71.124
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - type: vless
   name: 🇹🇭 泰国丨yoyapai.com [22ms]
@@ -1038,287 +1124,182 @@ proxies:
     path: /
     headers:
       Host: d1yxsk0zprgivr.cloudfront.net
-- name: 🇺🇸 US-38.128.66.160-0582 [22ms]
-  type: ss
-  server: 38.128.66.160
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-67.220.73.211-0572 [22ms]
-  type: ss
-  server: 67.220.73.211
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-216.106.178.169-0269 [22ms]
-  type: ss
-  server: 216.106.178.169
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-38.64.138.103-0638 [23ms]
-  type: ss
-  server: 38.64.138.103
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-162.251.61.109-0287 [23ms]
-  type: ss
-  server: 162.251.61.109
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-38.128.66.32-0256 [23ms]
-  type: ss
-  server: 38.128.66.32
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-38.64.138.196-0605 [23ms]
-  type: ss
-  server: 38.64.138.196
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-38.128.66.47-0281 [23ms]
-  type: ss
-  server: 38.128.66.47
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-38.64.138.25-0328 [23ms]
-  type: ss
-  server: 38.64.138.25
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-149.40.57.138-0221 [23ms]
-  type: ss
-  server: 149.40.57.138
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-162.251.60.45-0301 [23ms]
-  type: ss
-  server: 162.251.60.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-162.251.61.239-0295 [24ms]
-  type: ss
-  server: 162.251.61.239
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-38.128.66.211-0306 [24ms]
-  type: ss
-  server: 38.128.66.211
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-67.220.71.124-0184 [25ms]
-  type: ss
-  server: 67.220.71.124
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-207.210.125.36-0133 [25ms]
-  type: ss
-  server: 207.210.125.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-67.220.71.29-0237 [25ms]
-  type: ss
-  server: 67.220.71.29
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-216.106.178.224-0577 [25ms]
-  type: ss
-  server: 216.106.178.224
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-67.220.71.53-0215 [25ms]
+- name: 🇺🇸 US-67.220.71.53-0265 [22ms]
   type: ss
   server: 67.220.71.53
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 US-40.27.216.9-0637 [26ms]
+- name: 🇺🇸 US-40.27.216.54-1852 [22ms]
   type: ss
-  server: 40.27.216.9
+  server: 40.27.216.54
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 US-176.116.32.18-0140 [26ms]
-  type: ss
-  server: 176.116.32.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-149.40.57.133-0319 [26ms]
-  type: ss
-  server: 149.40.57.133
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-62.169.132.209-0136 [26ms]
-  type: ss
-  server: 62.169.132.209
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-193.151.160.18-0141 [26ms]
-  type: ss
-  server: 193.151.160.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇦 CA-178.93.212.189-0131 [26ms]
+- name: 🇨🇦 CA-178.93.212.189-0162 [23ms]
   type: ss
   server: 178.93.212.189
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 US-193.151.160.9-0139 [26ms]
+- name: 🇨🇦 CA-178.93.212.171-1849 [23ms]
   type: ss
-  server: 193.151.160.9
+  server: 178.93.212.171
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 US-38.91.107.188-0264 [27ms]
+- name: 🇨🇦 CA-178.93.212.144-1851 [23ms]
   type: ss
-  server: 38.91.107.188
+  server: 178.93.212.144
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 US-67.220.74.86-0227 [27ms]
+- name: 🇺🇸 US-149.40.57.138-0270 [23ms]
   type: ss
-  server: 67.220.74.86
+  server: 149.40.57.138
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 US-38.110.1.135-0261 [27ms]
-  type: ss
-  server: 38.110.1.135
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-162.251.62.38-0608 [27ms]
-  type: ss
-  server: 162.251.62.38
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-38.91.107.244-0310 [27ms]
-  type: ss
-  server: 38.91.107.244
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-162.251.62.31-0239 [27ms]
-  type: ss
-  server: 162.251.62.31
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-169.197.140.160-0603 [27ms]
-  type: ss
-  server: 169.197.140.160
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-38.64.138.108-0606 [27ms]
-  type: ss
-  server: 38.64.138.108
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-199.189.85.67-0298 [28ms]
-  type: ss
-  server: 199.189.85.67
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇦 CA-137.184.174.93-0249 [29ms]
+- name: 🇨🇦 CA-137.184.174.93-5855 [24ms]
   type: ss
   server: 137.184.174.93
   port: 8080
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
   udp: true
-- name: 🇺🇸 US-23.108.41.71-0143 [29ms]
+- name: 🇺🇸 US-162.251.62.31-0279 [27ms]
   type: ss
-  server: 23.108.41.71
+  server: 162.251.62.31
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 US-142.214.215.218-0241 [29ms]
+- name: 🇺🇸 US-193.151.160.18-0145 [27ms]
+  type: ss
+  server: 193.151.160.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-38.91.107.244-0307 [27ms]
+  type: ss
+  server: 38.91.107.244
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-38.110.1.135-0304 [27ms]
+  type: ss
+  server: 38.110.1.135
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-162.251.62.38-0306 [27ms]
+  type: ss
+  server: 162.251.62.38
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-67.220.74.86-0187 [27ms]
+  type: ss
+  server: 67.220.74.86
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-193.151.160.9-0147 [27ms]
+  type: ss
+  server: 193.151.160.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-38.91.107.188-0271 [28ms]
+  type: ss
+  server: 38.91.107.188
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-216.106.182.85-0297 [28ms]
+  type: ss
+  server: 216.106.182.85
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-142.214.215.218-0233 [29ms]
   type: ss
   server: 142.214.215.218
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 US-149.40.57.134-0258 [29ms]
+- name: 🇺🇸 US-176.116.35.18-0599 [30ms]
   type: ss
-  server: 149.40.57.134
+  server: 176.116.35.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 US-162.211.120.107-0283 [30ms]
+- name: 🇺🇸 US-23.108.41.71-0151 [30ms]
   type: ss
-  server: 162.211.120.107
+  server: 23.108.41.71
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 US-173.232.182.90-0579 [31ms]
+- name: 🇺🇸 US-38.68.134.94-0255 [31ms]
   type: ss
-  server: 173.232.182.90
+  server: 38.68.134.94
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 US_15|155KB/s [31ms]
+- name: 🇺🇸 US-167.88.62.68-0283 [31ms]
+  type: ss
+  server: 167.88.62.68
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-167.88.62.69-0183 [31ms]
+  type: ss
+  server: 167.88.62.69
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-38.68.134.29-0218 [32ms]
+  type: ss
+  server: 38.68.134.29
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-68.67.199.108-0141 [32ms]
+  type: ss
+  server: 68.67.199.108
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-68.67.199.171-0633 [32ms]
+  type: ss
+  server: 68.67.199.171
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US_15|155KB/s [32ms]
   type: vless
   server: 173.232.182.115
   port: 52014
@@ -1332,150 +1313,120 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   udp: true
-- name: 🇺🇸 US-67.220.74.193-0602 [31ms]
-  type: ss
-  server: 67.220.74.193
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-84.20.27.183-0142 [31ms]
-  type: ss
-  server: 84.20.27.183
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-38.68.134.94-0251 [31ms]
-  type: ss
-  server: 38.68.134.94
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-167.88.62.68-0229 [31ms]
-  type: ss
-  server: 167.88.62.68
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-216.122.186.18-0134 [31ms]
-  type: ss
-  server: 216.122.186.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-38.68.134.29-0212 [31ms]
-  type: ss
-  server: 38.68.134.29
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-172.111.36.105-0206 [32ms]
-  type: ss
-  server: 172.111.36.105
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-167.88.62.69-0209 [32ms]
-  type: ss
-  server: 167.88.62.69
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-38.121.43.38-0192 [32ms]
-  type: ss
-  server: 38.121.43.38
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-38.121.43.231-0242 [32ms]
-  type: ss
-  server: 38.121.43.231
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-172.111.36.189-0210 [32ms]
-  type: ss
-  server: 172.111.36.189
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-38.121.43.181-0231 [32ms]
-  type: ss
-  server: 38.121.43.181
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-92.113.194.9-0130 [32ms]
-  type: ss
-  server: 92.113.194.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-172.111.36.151-0226 [32ms]
-  type: ss
-  server: 172.111.36.151
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-38.22.17.129-0179 [32ms]
-  type: ss
-  server: 38.22.17.129
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-167.88.63.15-0607 [32ms]
+- name: 🇺🇸 US-167.88.63.15-0216 [32ms]
   type: ss
   server: 167.88.63.15
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 US-68.67.199.108-0135 [32ms]
+- name: 🇺🇸 US-172.111.36.189-0225 [32ms]
   type: ss
-  server: 68.67.199.108
+  server: 172.111.36.189
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- type: vless
-  name: 🇺🇸 US美國丨yoyapai.com (3) [33ms]
-  server: support.zoom.us
-  port: 443
-  uuid: 6680846a-8a57-4dfd-9a0e-63209cfc8535
-  udp: true
-  tls: true
-  servername: support.zoom.us.yxls.eu.cc
-  sni: support.zoom.us.yxls.eu.cc
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /sg-amz
-    headers:
-      Host: support.zoom.us.yxls.eu.cc
-- name: 🇺🇸 US-208.110.83.234-0639 [34ms]
+- name: 🇺🇸 US-38.121.43.231-0241 [32ms]
   type: ss
-  server: 208.110.83.234
+  server: 38.121.43.231
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-172.111.36.151-0236 [33ms]
+  type: ss
+  server: 172.111.36.151
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-172.111.36.105-0252 [33ms]
+  type: ss
+  server: 172.111.36.105
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-216.122.186.18-0142 [33ms]
+  type: ss
+  server: 216.122.186.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-68.67.199.225-0661 [33ms]
+  type: ss
+  server: 68.67.199.225
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-38.121.43.181-0249 [33ms]
+  type: ss
+  server: 38.121.43.181
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-38.121.43.38-0227 [33ms]
+  type: ss
+  server: 38.121.43.38
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-38.22.17.129-0170 [33ms]
+  type: ss
+  server: 38.22.17.129
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-84.20.27.183-0156 [35ms]
+  type: ss
+  server: 84.20.27.183
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-92.113.194.9-0148 [36ms]
+  type: ss
+  server: 92.113.194.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-76.9.109.45-0662 [39ms]
+  type: ss
+  server: 76.9.109.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-66.163.114.236-0242 [39ms]
+  type: ss
+  server: 66.163.114.236
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-76.9.109.63-0602 [40ms]
+  type: ss
+  server: 76.9.109.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-76.9.109.18-0146 [42ms]
+  type: ss
+  server: 76.9.109.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - type: trojan
-  name: 🇺🇸 美國丨yoyapai.com [39ms]
+  name: 🇺🇸 美國丨yoyapai.com [49ms]
   server: www.ignitelimit.com
   port: 443
   password: humanity
@@ -1485,43 +1436,64 @@ proxies:
   network: ws
   ws-opts:
     path: /assignment
-- name: 🇺🇸 US-66.163.114.236-0278 [43ms]
-  type: ss
-  server: 66.163.114.236
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-67.220.70.102-0315 [51ms]
+- name: 🇺🇸 US-67.220.70.102-0320 [52ms]
   type: ss
   server: 67.220.70.102
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 US-95.215.201.18-0144 [51ms]
+- name: 🇺🇸 US-95.215.201.18-0157 [52ms]
   type: ss
   server: 95.215.201.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 US-173.244.56.6-0228 [53ms]
+- name: 🇺🇸 US-173.244.56.6-0172 [54ms]
   type: ss
   server: 173.244.56.6
   port: 443
   cipher: aes-128-gcm
   password: shadowsocks
   udp: true
-- name: 🇺🇸 US-173.244.56.9-0222 [54ms]
+- name: 🇺🇸 US-173.244.56.9-0163 [54ms]
   type: ss
   server: 173.244.56.9
   port: 443
   cipher: aes-128-gcm
   password: shadowsocks
   udp: true
+- name: 🇺🇸 US-84.20.18.99-0149 [56ms]
+  type: ss
+  server: 84.20.18.99
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-158.173.4.209-0601 [57ms]
+  type: ss
+  server: 158.173.4.209
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇲🇽 MX-151.242.20.36-0659 [58ms]
+  type: ss
+  server: 151.242.20.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-158.173.6.9-0161 [60ms]
+  type: ss
+  server: 158.173.6.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - type: vmess
-  name: 🇺🇸 US美国丨yoyapai.com (2) [57ms]
+  name: 🇺🇸 US美国丨yoyapai.com (2) [60ms]
   server: 158.173.4.208
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -1532,74 +1504,7 @@ proxies:
   servername: xmfhlpy.com
   sni: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇺🇸 US-158.173.6.9-0581 [59ms]
-  type: ss
-  server: 158.173.6.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-137.184.89.151-0146 [60ms]
-  type: ss
-  server: 137.184.89.151
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US_16|151KB/s [61ms]
-  type: vmess
-  server: 176.126.194.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: false
-  udp: true
-- name: 🇺🇸 US-169.197.142.68-0232 [63ms]
-  type: ss
-  server: 169.197.142.68
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-45.86.49.9-0609 [63ms]
-  type: ss
-  server: 45.86.49.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-185.116.172.18-0234 [67ms]
-  type: ss
-  server: 185.116.172.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US_2|188KB/s|R002-260618 [68ms]
-  port: 443
-  server: 137.175.22.84
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-- name: 🇺🇸 US-176.116.34.18-0151 [68ms]
-  type: ss
-  server: 176.116.34.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-176.126.194.45-0601 [70ms]
-  type: ss
-  server: 176.126.194.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US_14|128KB/s [70ms]
+- name: 🇺🇸 US_14|128KB/s [60ms]
   type: vmess
   server: 176.126.194.24
   port: 11371
@@ -1609,189 +1514,109 @@ proxies:
   tls: true
   skip-cert-verify: false
   udp: true
-- name: 🇺🇸 US-15.204.106.165-0270 [71ms]
+- name: 🇺🇸 US-179.255.132.69-5887 [60ms]
+  type: trojan
+  server: 179.255.132.69
+  port: 443
+  password: humanity
+  sni: 179.255.132.69
+  udp: true
+- name: 🇺🇸 US-45.86.50.9-0603 [61ms]
   type: ss
-  server: 15.204.106.165
+  server: 45.86.50.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 US-188.208.51.18-0230 [73ms]
+- name: 🇺🇸 US_16|151KB/s [62ms]
+  type: vmess
+  server: 176.126.194.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  udp: true
+- name: 🇺🇸 US-176.126.194.45-0152 [62ms]
+  type: ss
+  server: 176.126.194.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-45.86.49.9-0185 [63ms]
+  type: ss
+  server: 45.86.49.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-169.197.142.68-0276 [64ms]
+  type: ss
+  server: 169.197.142.68
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-137.184.89.151-0165 [64ms]
+  type: ss
+  server: 137.184.89.151
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-188.208.51.18-0281 [65ms]
   type: ss
   server: 188.208.51.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇪🇸 ES-5.188.181.201-7520 [74ms]
+- name: 🇺🇸 US-167.88.61.163-0600 [66ms]
   type: ss
-  server: 5.188.181.201
-  port: 9030
-  cipher: aes-256-cfb
-  password: GeregetR8cvQHzYr
-  udp: true
-- name: 🇪🇸 ES-5.188.181.201-5307 [74ms]
-  type: ss
-  server: 5.188.181.201
-  port: 9040
-  cipher: aes-256-cfb
-  password: p9z5BVADH2YFs3MN
-  udp: true
-- name: 🇪🇸 ES-5.188.181.201-5309 [74ms]
-  type: ss
-  server: 5.188.181.201
-  port: 9011
-  cipher: aes-256-cfb
-  password: M3t2ZEQcMGRWBjRa
-  udp: true
-- name: 🇪🇸 ES-5.188.181.201-5311 [74ms]
-  type: ss
-  server: 5.188.181.201
-  port: 9027
-  cipher: aes-256-cfb
-  password: EXN3S3eQpjE7EJu8
-  udp: true
-- name: 🇪🇸 ES-5.188.181.201-5310 [74ms]
-  type: ss
-  server: 5.188.181.201
-  port: 9019
-  cipher: aes-256-cfb
-  password: GA9KzeEgvfxNrgmM
-  udp: true
-- name: 🇪🇸 ES-5.188.181.201-5312 [74ms]
-  type: ss
-  server: 5.188.181.201
-  port: 9003
-  cipher: aes-256-cfb
-  password: JdmRK9gMEqFgs8nP
-  udp: true
-- name: 🇪🇸 ES-5.188.181.201-5301 [74ms]
-  type: ss
-  server: 5.188.181.201
-  port: 9042
-  cipher: aes-256-cfb
-  password: S7KwUu7yBy58S3Ga
-  udp: true
-- name: 🇪🇸 ES-5.188.181.201-5303 [74ms]
-  type: ss
-  server: 5.188.181.201
-  port: 9001
-  cipher: aes-256-cfb
-  password: UkXRsXvR6buDMG2Y
-  udp: true
-- name: 🇪🇸 ES-5.188.181.201-5304 [74ms]
-  type: ss
-  server: 5.188.181.201
-  port: 9037
-  cipher: aes-256-cfb
-  password: TN2YqghxeFDKZfLU
-  udp: true
-- name: 🇪🇸 ES-5.188.181.201-5305 [74ms]
-  type: ss
-  server: 5.188.181.201
-  port: 9041
-  cipher: aes-256-cfb
-  password: U6qnYRhfyDmn8sgn
-  udp: true
-- name: 🇬🇧 GB-185.176.206.9-0145 [83ms]
-  type: ss
-  server: 185.176.206.9
+  server: 167.88.61.163
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇬🇧 GB-38.114.120.191-0510 [83ms]
+- name: 🇺🇸 US-185.122.130.9-0658 [67ms]
   type: ss
-  server: 38.114.120.191
+  server: 185.122.130.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇬🇧 GB-66.163.117.245-0511 [83ms]
-  type: ss
-  server: 66.163.117.245
+- name: 🇺🇸 US_2|188KB/s|R002-260618 [67ms]
   port: 443
-  cipher: chacha20-ietf-poly1305
-  password: n87cM0Lv7Y3T
+  server: 137.175.22.84
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
   udp: true
-- name: 🇬🇧 GB-172.99.190.64-0509 [83ms]
+- name: 🇺🇸 US-185.116.172.18-0257 [67ms]
   type: ss
-  server: 172.99.190.64
+  server: 185.116.172.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇬🇧 GB-142.202.51.22-0322 [83ms]
+- name: 🇺🇸 US-176.116.34.18-0186 [67ms]
   type: ss
-  server: 142.202.51.22
+  server: 176.116.34.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇬🇧 GB-149.7.16.30-0633 [83ms]
+- name: 🇺🇸 US-15.204.106.165-0290 [69ms]
   type: ss
-  server: 149.7.16.30
+  server: 15.204.106.165
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇬🇧 GB-149.7.16.66-0508 [83ms]
-  type: ss
-  server: 149.7.16.66
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 GB-198.244.201.129-0512 [83ms]
-  type: ss
-  server: 198.244.201.129
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 GB-198.244.202.215-0308 [84ms]
-  type: ss
-  server: 198.244.202.215
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 GB-38.114.120.221-0515 [84ms]
-  type: ss
-  server: 38.114.120.221
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 GB-172.99.190.149-0600 [86ms]
-  type: ss
-  server: 172.99.190.149
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 GB-172.99.190.13-0634 [86ms]
-  type: ss
-  server: 172.99.190.13
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇪🇸 ES-5.188.181.201-5302 [87ms]
-  type: ss
-  server: 5.188.181.201
-  port: 9005
-  cipher: aes-256-cfb
-  password: ZET59LF6DvCC8KVt
-  udp: true
-- name: 🇬🇧 GB-146.70.61.37-0236 [87ms]
-  type: ss
-  server: 146.70.61.37
-  port: 8080
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  udp: true
-- name: 🇺🇸 US_10|135KB/s [88ms]
+- name: 🇺🇸 US_10|135KB/s [74ms]
   port: 443
   server: fan.596189.xyz
   tls: true
@@ -1799,85 +1624,667 @@ proxies:
   username: bnVsbDpudWxs
   sni: fan.596189.xyz
   udp: true
-- name: 🇳🇱 NL-108.181.124.226-5298 [88ms]
+- name: 🇬🇧 GB-66.163.117.245-0539 [75ms]
   type: ss
-  server: 108.181.124.226
+  server: 66.163.117.245
   port: 443
   cipher: chacha20-ietf-poly1305
-  password: 6daLqV3AjUb3
+  password: n87cM0Lv7Y3T
   udp: true
-- name: 🇩🇪 DE-151.242.31.162-0316 [89ms]
+- name: 🇬🇧 GB-185.176.206.9-0285 [75ms]
   type: ss
-  server: 151.242.31.162
+  server: 185.176.206.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇳🇱 NL-109.201.152.181-0213 [89ms]
+- name: 🇬🇧 GB-149.7.16.30-0533 [75ms]
   type: ss
-  server: 109.201.152.181
+  server: 149.7.16.30
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 GB-38.114.120.221-0543 [75ms]
+  type: ss
+  server: 38.114.120.221
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 GB-158.173.134.9-0167 [76ms]
+  type: ss
+  server: 158.173.134.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 GB-142.202.51.22-0300 [76ms]
+  type: ss
+  server: 142.202.51.22
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 GB-149.7.16.66-0536 [76ms]
+  type: ss
+  server: 149.7.16.66
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 GB-38.114.120.191-0538 [76ms]
+  type: ss
+  server: 38.114.120.191
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 GB-198.244.201.129-0540 [76ms]
+  type: ss
+  server: 198.244.201.129
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 GB-198.244.202.215-0325 [76ms]
+  type: ss
+  server: 198.244.202.215
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 GB-172.99.190.13-0532 [77ms]
+  type: ss
+  server: 172.99.190.13
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇪🇸 ES-5.188.181.201-5758 [78ms]
+  type: ss
+  server: 5.188.181.201
+  port: 9054
+  cipher: aes-256-cfb
+  password: VcFuyXvND2yQWSFY
+  udp: true
+- name: 🇪🇸 ES-5.188.181.201-5760 [78ms]
+  type: ss
+  server: 5.188.181.201
+  port: 9019
+  cipher: aes-256-cfb
+  password: GA9KzeEgvfxNrgmM
+  udp: true
+- name: 🇪🇸 ES-5.188.181.201-5764 [79ms]
+  type: ss
+  server: 5.188.181.201
+  port: 9029
+  cipher: aes-256-cfb
+  password: dU3DSNS8wYPXzEKw
+  udp: true
+- name: 🇪🇸 ES-5.188.181.201-5767 [79ms]
+  type: ss
+  server: 5.188.181.201
+  port: 9027
+  cipher: aes-256-cfb
+  password: EXN3S3eQpjE7EJu8
+  udp: true
+- name: 🇪🇸 ES-5.188.181.201-5765 [79ms]
+  type: ss
+  server: 5.188.181.201
+  port: 9041
+  cipher: aes-256-cfb
+  password: U6qnYRhfyDmn8sgn
+  udp: true
+- name: 🇪🇸 ES-5.188.181.201-5759 [79ms]
+  type: ss
+  server: 5.188.181.201
+  port: 9042
+  cipher: aes-256-cfb
+  password: S7KwUu7yBy58S3Ga
+  udp: true
+- name: 🇪🇸 ES-5.188.181.201-5761 [79ms]
+  type: ss
+  server: 5.188.181.201
+  port: 9001
+  cipher: aes-256-cfb
+  password: UkXRsXvR6buDMG2Y
+  udp: true
+- name: 🇪🇸 ES-5.188.181.201-5888 [79ms]
+  type: ss
+  server: 5.188.181.201
+  port: 9040
+  cipher: aes-256-cfb
+  password: p9z5BVADH2YFs3MN
+  udp: true
+- name: 🇪🇸 ES-5.188.181.201-7997 [79ms]
+  type: ss
+  server: 5.188.181.201
+  port: 9030
+  cipher: aes-256-cfb
+  password: GeregetR8cvQHzYr
+  udp: true
+- name: 🇫🇷 FR-178.92.58.36-0173 [81ms]
+  type: ss
+  server: 178.92.58.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 GB-141.98.101.182-5778 [81ms]
+  type: ss
+  server: 141.98.101.182
   port: 443
-  cipher: aes-128-cfb
+  cipher: aes-128-gcm
   password: shadowsocks
   udp: true
-- name: 🇩🇪 DE-185.176.204.18-0195 [89ms]
+- name: 🇬🇧 GB-141.98.101.181-0545 [82ms]
   type: ss
-  server: 185.176.204.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  server: 141.98.101.181
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
   udp: true
-- name: 🇫🇷 FR-23.162.152.22-0260 [89ms]
-  type: ss
-  server: 23.162.152.22
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 FR-38.109.228.110-0503 [89ms]
-  type: ss
-  server: 38.109.228.110
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 DE-64.204.147.117-0488 [89ms]
-  type: ss
-  server: 64.204.147.117
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 FR-167.17.64.27-0302 [89ms]
-  type: ss
-  server: 167.17.64.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 FR-38.109.228.210-0501 [89ms]
-  type: ss
-  server: 38.109.228.210
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 FR-167.17.64.175-0506 [89ms]
-  type: ss
-  server: 167.17.64.175
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇪 AE-151.241.19.36-0163 [90ms]
+- name: 🇦🇪 AE-151.241.19.36-0220 [82ms]
   type: ss
   server: 151.241.19.36
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇬🇧 GB-141.98.101.178-5779 [82ms]
+  type: ss
+  server: 141.98.101.178
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- name: 🇺🇸 US-216.106.186.33-5924 [82ms]
+  type: trojan
+  server: resources.findlocaljobnetworkandbuildcommunityconnections.com
+  port: 443
+  password: f0eb8c92ce8946aaba856569cff1a16b
+  sni: resources.findlocaljobnetworkandbuildcommunityconnections.com
+  udp: true
+- name: 🇳🇱 NL-109.201.152.181-0312 [82ms]
+  type: ss
+  server: 109.201.152.181
+  port: 443
+  cipher: aes-128-cfb
+  password: shadowsocks
+  udp: true
+- name: 🇬🇧 GB-141.98.101.179-5780 [82ms]
+  type: ss
+  server: 141.98.101.179
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- name: 🇫🇷 FR-38.109.228.110-0526 [84ms]
+  type: ss
+  server: 38.109.228.110
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 FR-38.109.228.210-0524 [84ms]
+  type: ss
+  server: 38.109.228.210
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 FR-167.17.64.22-0303 [84ms]
+  type: ss
+  server: 167.17.64.22
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 FR-38.109.228.162-0522 [84ms]
+  type: ss
+  server: 38.109.228.162
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 FR-167.17.64.175-0529 [84ms]
+  type: ss
+  server: 167.17.64.175
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇪 BE-82.152.192.250-0174 [85ms]
+  type: ss
+  server: 82.152.192.250
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇪 AE-151.241.19.29-0205 [85ms]
+  type: ss
+  server: 151.241.19.29
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 FR-167.17.64.27-0527 [85ms]
+  type: ss
+  server: 167.17.64.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 FR-172.99.189.142-0313 [85ms]
+  type: ss
+  server: 172.99.189.142
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇱 NL-108.181.122.170-0223 [85ms]
+  type: ss
+  server: 108.181.122.170
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: CJmTCCx7Ltud
+  udp: true
+- name: 🇩🇪 DE-156.67.120.205-0571 [85ms]
+  type: ss
+  server: 156.67.120.205
+  port: 51628
+  cipher: chacha20-ietf-poly1305
+  password: 29ZZXVa34x7sC48w9FKQ54UKHiJJGTVgKFppBRgviLrVCAYVVyKZdD3obbpjCyk31V5b2G2d7xzqmaPBFdcheCVB9UQ4ZghF
+  udp: true
+- name: 🇫🇷 FR-167.17.64.87-0520 [86ms]
+  type: ss
+  server: 167.17.64.87
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇱 NL-217.217.212.36-0168 [86ms]
+  type: ss
+  server: 217.217.212.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇱 NL-89.222.112.197-0329 [86ms]
+  type: ss
+  server: 89.222.112.197
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇱 NL-108.181.124.226-5756 [87ms]
+  type: ss
+  server: 108.181.124.226
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: 6daLqV3AjUb3
+  udp: true
+- name: 🇺🇦 UA-188.191.111.29-0221 [87ms]
+  type: ss
+  server: 188.191.111.29
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 DE-185.176.204.18-0169 [88ms]
+  type: ss
+  server: 185.176.204.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 DE-64.204.147.207-0657 [88ms]
+  type: ss
+  server: 64.204.147.207
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - type: vless
-  name: 🇷🇺 俄羅斯丨yoyapai.com [90ms]
+  name: 🇦🇪 阿拉伯联合酋长国丨yoyapai.com [88ms]
+  server: 217.60.193.4
+  port: 443
+  uuid: 5dc56757-458e-4df2-9e71-2a14ce47e8af
+  udp: true
+  tls: true
+  servername: ddc-akn.astralweb.tech
+  sni: ddc-akn.astralweb.tech
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🇩🇪 DE-151.242.31.36-0253 [88ms]
+  type: ss
+  server: 151.242.31.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 DE-151.242.31.189-0656 [89ms]
+  type: ss
+  server: 151.242.31.189
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- type: vless
+  name: 🇮🇷 IR伊朗丨yoyapai.com [89ms]
+  server: 217.60.193.1
+  port: 443
+  uuid: 5c192fd7-ef98-4112-a20c-129108fcd7e9
+  udp: true
+  tls: true
+  servername: ddc-akn.astralweb.tech
+  sni: ddc-akn.astralweb.tech
+  skip-cert-verify: false
+  client-fingerprint: firefox
+- name: 🇩🇪 DE-151.242.31.144-0627 [89ms]
+  type: ss
+  server: 151.242.31.144
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 DE-64.204.147.126-0628 [89ms]
+  type: ss
+  server: 64.204.147.126
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 DE-151.242.31.153-0500 [89ms]
+  type: ss
+  server: 151.242.31.153
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 DE-64.204.147.9-0248 [89ms]
+  type: ss
+  server: 64.204.147.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 DE-64.204.147.99-1847 [89ms]
+  type: ss
+  server: 64.204.147.99
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇪🇬 EG-87.83.235.9-0214 [89ms]
+  type: ss
+  server: 87.83.235.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 DE-151.242.31.171-0505 [89ms]
+  type: ss
+  server: 151.242.31.171
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇪 IE-151.245.149.18-0229 [89ms]
+  type: ss
+  server: 151.245.149.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 DE-64.204.147.225-0278 [90ms]
+  type: ss
+  server: 64.204.147.225
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 DE-178.208.179.9-0247 [90ms]
+  type: ss
+  server: 178.208.179.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇸 IS-158.173.199.9-0230 [90ms]
+  type: ss
+  server: 158.173.199.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇲🇩 MD-158.173.196.82-0211 [90ms]
+  type: ss
+  server: 158.173.196.82
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 GB-82.153.62.136-1853 [90ms]
+  type: ss
+  server: 82.153.62.136
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 FR-23.162.152.22-0525 [90ms]
+  type: ss
+  server: 23.162.152.22
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇲🇩 MD-158.173.196.73-0166 [90ms]
+  type: ss
+  server: 158.173.196.73
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 GB-82.153.62.81-0629 [90ms]
+  type: ss
+  server: 82.153.62.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇪🇸 ES-93.177.115.81-0515 [91ms]
+  type: ss
+  server: 93.177.115.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- type: vless
+  name: '🇺🇸 US美國丨yoyapai.com (2) #2 [91ms]'
+  server: 167.82.101.251
+  port: 443
+  uuid: d27a232b-de94-4204-9bae-b0c243c6b93c
+  udp: true
+  tls: true
+  servername: default.ssl.fastly.net
+  sni: default.ssl.fastly.net
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: newip.global.ssl.fastly.neT.
+- name: 🇩🇪 DE-62.60.217.179-1147 [91ms]
+  type: vmess
+  server: 62.60.217.179
+  port: 7777
+  uuid: 27848739-7e62-4138-9fd3-938a63964b6b
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /Q61sS17DDeoyPIpT8hezRjnHxXeQobbfiuuolOY
+    headers:
+      Host: 62.60.217.179
+  udp: true
+- name: 🇬🇧 GB-82.153.62.163-0191 [91ms]
+  type: ss
+  server: 82.153.62.163
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 DE-152.233.20.225-0331 [91ms]
+  type: ss
+  server: 152.233.20.225
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 DE-64.204.147.117-0273 [91ms]
+  type: ss
+  server: 64.204.147.117
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 GB-82.153.62.190-0262 [91ms]
+  type: ss
+  server: 82.153.62.190
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇪🇸 ES-93.177.115.45-0513 [92ms]
+  type: ss
+  server: 93.177.115.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 IT-57.131.27.21-0305 [92ms]
+  type: ss
+  server: 57.131.27.21
+  port: 8388
+  cipher: aes-256-gcm
+  password: itzvpn@321
+  udp: true
+- name: 🇩🇪 DE-158.173.140.209-0246 [92ms]
+  type: ss
+  server: 158.173.140.209
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 GB-82.153.62.108-0171 [92ms]
+  type: ss
+  server: 82.153.62.108
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 GB-82.38.31.187-0202 [93ms]
+  type: ss
+  server: 82.38.31.187
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇬🇧 GB-82.38.31.66-0328 [93ms]
+  type: ss
+  server: 82.38.31.66
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+- name: 🇬🇧 GB-82.38.31.202-0192 [93ms]
+  type: ss
+  server: 82.38.31.202
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇬🇧 GB-82.38.31.207-0579 [93ms]
+  type: ss
+  server: 82.38.31.207
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇳🇱 NL-95.155.131.99-0208 [93ms]
+  type: ss
+  server: 95.155.131.99
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 DE-64.204.147.153-0316 [93ms]
+  type: ss
+  server: 64.204.147.153
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 GB-82.38.31.190-5784 [93ms]
+  type: ss
+  server: 82.38.31.190
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇬🇧 GB-82.38.31.208-0228 [93ms]
+  type: ss
+  server: 82.38.31.208
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇬🇧 GB-82.38.31.46-0575 [93ms]
+  type: ss
+  server: 82.38.31.46
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+- name: 🇬🇧 GB-82.38.31.206-0195 [93ms]
+  type: ss
+  server: 82.38.31.206
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇬🇧 GB-82.38.31.176-5781 [94ms]
+  type: ss
+  server: 82.38.31.176
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇩🇪 DE-209.250.236.93-8207 [94ms]
+  type: trojan
+  server: 209.250.236.93
+  port: 443
+  password: Cl150MQWlG
+  sni: 209.250.236.93
+  udp: true
+- name: 🇬🇧 GB-82.38.31.181-0184 [94ms]
+  type: ss
+  server: 82.38.31.181
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇳🇱 NL-193.29.139.223-0201 [94ms]
+  type: ss
+  server: 193.29.139.223
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- type: vless
+  name: 🇷🇺 俄羅斯丨yoyapai.com [94ms]
   server: 109.120.176.37
   port: 443
   uuid: 10a6b923-e349-4594-92bb-d81a6245aaec
@@ -1892,563 +2299,704 @@ proxies:
     path: /download.php
     headers:
       Host: sertraline.adaspoloandco.com
-- name: 🇫🇷 FR-38.109.228.144-0500 [90ms]
+- name: 🇨🇭 CH-178.94.213.18-0486 [95ms]
   type: ss
-  server: 38.109.228.144
+  server: 178.94.213.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇫🇷 FR-172.99.189.142-0325 [90ms]
-  type: ss
-  server: 172.99.189.142
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 FR-167.17.64.22-0274 [90ms]
-  type: ss
-  server: 167.17.64.22
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 FR-167.17.64.128-0299 [90ms]
-  type: ss
-  server: 167.17.64.128
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 GB-82.153.62.163-0630 [91ms]
-  type: ss
-  server: 82.153.62.163
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 DE-151.242.31.171-0320 [91ms]
-  type: ss
-  server: 151.242.31.171
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 DE-178.208.179.9-0487 [91ms]
-  type: ss
-  server: 178.208.179.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇳🇱 NL-89.222.112.197-0296 [91ms]
-  type: ss
-  server: 89.222.112.197
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 DE-156.67.120.205-0543 [91ms]
-  type: ss
-  server: 156.67.120.205
-  port: 51628
-  cipher: chacha20-ietf-poly1305
-  password: 29ZZXVa34x7sC48w9FKQ54UKHiJJGTVgKFppBRgviLrVCAYVVyKZdD3obbpjCyk31V5b2G2d7xzqmaPBFdcheCVB9UQ4ZghF
-  udp: true
-- name: 🇩🇪 DE-64.204.147.9-0489 [91ms]
-  type: ss
-  server: 64.204.147.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇪 BE-82.152.192.250-0150 [91ms]
-  type: ss
-  server: 82.152.192.250
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇦 UA-188.191.111.29-0148 [91ms]
-  type: ss
-  server: 188.191.111.29
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 DE-158.173.140.209-0220 [91ms]
-  type: ss
-  server: 158.173.140.209
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇳🇱 NL-108.181.122.170-0194 [92ms]
-  type: ss
-  server: 108.181.122.170
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: CJmTCCx7Ltud
-  udp: true
-- type: vless
-  name: 🇦🇪 阿拉伯联合酋长国丨yoyapai.com [92ms]
-  server: 217.60.193.4
-  port: 443
-  uuid: 5dc56757-458e-4df2-9e71-2a14ce47e8af
-  udp: true
-  tls: true
-  servername: ddc-akn.astralweb.tech
-  sni: ddc-akn.astralweb.tech
-  skip-cert-verify: false
-  client-fingerprint: chrome
-- name: 🇳🇱 NL-95.155.131.99-0303 [92ms]
-  type: ss
-  server: 95.155.131.99
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 GB-141.98.101.181-0517 [92ms]
-  type: ss
-  server: 141.98.101.181
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-- type: vless
-  name: '🇺🇸 US美國丨yoyapai.com (2) #2 [92ms]'
-  server: 167.82.101.251
-  port: 443
-  uuid: d27a232b-de94-4204-9bae-b0c243c6b93c
-  udp: true
-  tls: true
-  servername: default.ssl.fastly.net
-  sni: default.ssl.fastly.net
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: newip.global.ssl.fastly.neT.
-- name: 🇬🇧 GB-141.98.101.179-0520 [93ms]
-  type: ss
-  server: 141.98.101.179
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-- name: 🇦🇪 AE-151.241.19.29-0147 [93ms]
-  type: ss
-  server: 151.241.19.29
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 GB-141.98.101.178-0518 [93ms]
-  type: ss
-  server: 141.98.101.178
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-- name: 🇪🇬 EG-87.83.235.9-0276 [94ms]
-  type: ss
-  server: 87.83.235.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 GB-141.98.101.182-0519 [94ms]
-  type: ss
-  server: 141.98.101.182
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-- name: 🇩🇪 DE-209.250.236.93-7730 [94ms]
-  type: trojan
-  server: 209.250.236.93
-  port: 443
-  password: Cl150MQWlG
-  sni: 209.250.236.93
-  udp: true
-- name: 🇫🇷 FR-38.109.228.162-0499 [95ms]
-  type: ss
-  server: 38.109.228.162
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇪🇸 ES-93.177.115.9-0205 [96ms]
-  type: ss
-  server: 93.177.115.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇪🇸 ES-93.177.115.18-0631 [96ms]
-  type: ss
-  server: 93.177.115.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇸 IS-158.173.199.9-0526 [96ms]
-  type: ss
-  server: 158.173.199.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇪🇸 ES-93.177.115.45-0632 [96ms]
-  type: ss
-  server: 93.177.115.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇪🇸 ES-93.177.115.81-0324 [96ms]
-  type: ss
-  server: 93.177.115.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇪 IE-151.245.149.18-0218 [96ms]
-  type: ss
-  server: 151.245.149.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 GB-82.38.31.191-0154 [96ms]
-  type: ss
-  server: 82.38.31.191
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇬🇧 GB-82.38.31.202-0225 [97ms]
-  type: ss
-  server: 82.38.31.202
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇬🇧 GB-82.38.31.206-0191 [97ms]
-  type: ss
-  server: 82.38.31.206
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇩🇪 DE-64.204.147.225-0486 [97ms]
-  type: ss
-  server: 64.204.147.225
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇳🇱 NL-193.29.139.198-0204 [97ms]
-  type: ss
-  server: 193.29.139.198
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇩🇪 DE-152.233.20.225-0285 [97ms]
-  type: ss
-  server: 152.233.20.225
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 GB-82.38.31.179-0186 [97ms]
-  type: ss
-  server: 82.38.31.179
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇬🇧 GB-82.38.31.214-0202 [97ms]
-  type: ss
-  server: 82.38.31.214
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- type: vless
-  name: 🇮🇷 IR伊朗丨yoyapai.com [98ms]
-  server: 217.60.193.1
-  port: 443
-  uuid: 5c192fd7-ef98-4112-a20c-129108fcd7e9
-  udp: true
-  tls: true
-  servername: ddc-akn.astralweb.tech
-  sni: ddc-akn.astralweb.tech
-  skip-cert-verify: false
-  client-fingerprint: firefox
-- name: 🇬🇧 GB-82.38.31.208-0159 [98ms]
-  type: ss
-  server: 82.38.31.208
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇨🇭 CH-178.94.213.9-0180 [98ms]
+- name: 🇨🇭 CH-178.94.213.9-0190 [95ms]
   type: ss
   server: 178.94.213.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇬🇧 GB-82.153.233.45-0235 [98ms]
-  type: ss
-  server: 82.153.233.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 GB-82.38.31.193-0170 [98ms]
-  type: ss
-  server: 82.38.31.193
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇬🇧 GB-82.38.31.178-0554 [98ms]
-  type: ss
-  server: 82.38.31.178
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇮🇹 IT-57.131.27.21-0265 [99ms]
-  type: ss
-  server: 57.131.27.21
-  port: 8388
-  cipher: aes-256-gcm
-  password: itzvpn@321
-  udp: true
-- name: 🇬🇧 GB-82.38.31.180-0177 [99ms]
-  type: ss
-  server: 82.38.31.180
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇳🇱 NL-193.29.139.223-0162 [99ms]
-  type: ss
-  server: 193.29.139.223
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇬🇧 GB-82.38.31.66-0291 [99ms]
-  type: ss
-  server: 82.38.31.66
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-- name: 🇬🇧 GB-82.38.31.194-0166 [99ms]
-  type: ss
-  server: 82.38.31.194
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇬🇧 GB-82.38.31.186-0156 [99ms]
-  type: ss
-  server: 82.38.31.186
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇬🇧 GB-82.38.31.218-5403 [99ms]
-  type: ss
-  server: 82.38.31.218
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇬🇧 GB-82.38.31.48-0279 [99ms]
-  type: ss
-  server: 82.38.31.48
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-- name: 🇬🇧 GB-82.38.31.189-0164 [99ms]
-  type: ss
-  server: 82.38.31.189
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇬🇧 GB-82.38.31.210-0188 [99ms]
-  type: ss
-  server: 82.38.31.210
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇬🇧 GB-82.38.31.212-0149 [100ms]
-  type: ss
-  server: 82.38.31.212
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇬🇧 GB-82.38.31.181-0193 [100ms]
-  type: ss
-  server: 82.38.31.181
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇨🇭 CH-186.190.215.60-0475 [100ms]
-  type: ss
-  server: 186.190.215.60
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 GB-82.38.31.187-0197 [100ms]
-  type: ss
-  server: 82.38.31.187
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇬🇧 GB-82.38.31.176-0326 [100ms]
-  type: ss
-  server: 82.38.31.176
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇬🇧 GB-82.38.31.199-0323 [100ms]
-  type: ss
-  server: 82.38.31.199
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇳🇱 NL-193.29.139.168-0153 [100ms]
-  type: ss
-  server: 193.29.139.168
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: QCXDxuDlTTMD7jtgHUjIoj
-  udp: true
-- name: 🇨🇭 CH_1|133KB/s [100ms]
-  type: ss
-  server: 82.153.233.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 GB-82.38.31.205-0158 [100ms]
-  type: ss
-  server: 82.38.31.205
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇨🇭 CH-186.190.215.177-0476 [100ms]
-  type: ss
-  server: 186.190.215.177
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 GB-82.38.31.162-0284 [100ms]
-  type: ss
-  server: 82.38.31.162
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-- name: 🇨🇭 CH-186.190.215.207-0482 [101ms]
-  type: ss
-  server: 186.190.215.207
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH-79.127.184.118-0314 [101ms]
+- name: 🇨🇭 CH-79.127.184.118-0340 [95ms]
   type: ss
   server: 79.127.184.118
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇲🇩 MD-158.173.196.73-0172 [101ms]
-  type: ss
-  server: 158.173.196.73
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇿 CZ-152.233.16.130-0207 [101ms]
-  type: ss
-  server: 152.233.16.130
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇳🇱 NL-193.29.139.147-0196 [101ms]
-  type: ss
-  server: 193.29.139.147
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇬🇧 GB-82.38.31.207-0176 [101ms]
-  type: ss
-  server: 82.38.31.207
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇬🇧 GB-82.38.31.192-5316 [101ms]
-  type: ss
-  server: 82.38.31.192
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇬🇧 GB-82.38.31.217-5333 [101ms]
-  type: ss
-  server: 82.38.31.217
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇬🇧 GB-82.38.31.184-0175 [101ms]
+- name: 🇬🇧 GB-82.38.31.184-0179 [96ms]
   type: ss
   server: 82.38.31.184
   port: 8080
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-- name: 🇮🇹 IT-202.50.253.27-0185 [101ms]
+- name: 🇬🇧 GB-82.38.31.186-0178 [96ms]
+  type: ss
+  server: 82.38.31.186
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- type: vless
+  name: 🇳🇱 NL荷兰丨yoyapai.com (3) [96ms]
+  server: c20s5.portablesubmarines.com
+  port: 443
+  uuid: 85fe968d-fbb5-40dc-8422-30635eccb149
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: portal.citygrainla.com
+  sni: portal.citygrainla.com
+  skip-cert-verify: false
+  client-fingerprint: qq
+  reality-opts:
+    public-key: BlSccfT5tvDIOS7v9VaPd0ulUNhUdvlMjGiNzDNDUHE
+    short-id: 051f20c2344a2dfd
+- name: 🇬🇧 GB-82.38.31.189-0180 [96ms]
+  type: ss
+  server: 82.38.31.189
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇬🇧 GB-82.38.31.35-0332 [96ms]
+  type: ss
+  server: 82.38.31.35
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+- name: 🇬🇧 GB-82.38.31.192-0226 [96ms]
+  type: ss
+  server: 82.38.31.192
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇳🇱 NL-193.29.139.198-0224 [96ms]
+  type: ss
+  server: 193.29.139.198
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇬🇧 GB-82.38.31.49-0319 [96ms]
+  type: ss
+  server: 82.38.31.49
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+- name: 🇬🇧 GB-82.38.31.199-5782 [97ms]
+  type: ss
+  server: 82.38.31.199
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇪🇸 ES-93.177.115.9-0261 [97ms]
+  type: ss
+  server: 93.177.115.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 GB-82.38.31.162-0326 [97ms]
+  type: ss
+  server: 82.38.31.162
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+- name: 🇪🇸 ES-93.177.115.18-0514 [97ms]
+  type: ss
+  server: 93.177.115.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH-79.127.184.104-0498 [97ms]
+  type: ss
+  server: 79.127.184.104
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇮 FI-213.176.92.148-0519 [98ms]
+  type: ss
+  server: 213.176.92.148
+  port: 40647
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+  udp: true
+- name: 🇬🇧 GB-82.153.233.45-0177 [98ms]
+  type: ss
+  server: 82.153.233.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH-79.127.184.75-0496 [98ms]
+  type: ss
+  server: 79.127.184.75
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH_1|133KB/s [98ms]
+  type: ss
+  server: 82.153.233.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH-23.166.88.63-0275 [99ms]
+  type: ss
+  server: 23.166.88.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇿 CZ-152.233.16.130-0219 [99ms]
+  type: ss
+  server: 152.233.16.130
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇱 NL-193.29.139.147-0199 [99ms]
+  type: ss
+  server: 193.29.139.147
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇨🇭 CH-186.190.215.171-0334 [99ms]
+  type: ss
+  server: 186.190.215.171
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH-23.166.88.147-0338 [99ms]
+  type: ss
+  server: 23.166.88.147
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 GB-82.38.31.212-0196 [99ms]
+  type: ss
+  server: 82.38.31.212
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇬🇧 GB-82.38.31.48-0321 [99ms]
+  type: ss
+  server: 82.38.31.48
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+- name: 🇬🇧 GB-82.38.31.210-0193 [99ms]
+  type: ss
+  server: 82.38.31.210
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇬🇧 GB-82.38.31.180-0189 [100ms]
+  type: ss
+  server: 82.38.31.180
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇬🇧 GB-82.38.31.193-0188 [100ms]
+  type: ss
+  server: 82.38.31.193
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇬🇧 GB-82.38.31.218-5769 [100ms]
+  type: ss
+  server: 82.38.31.218
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇬🇧 GB-82.38.31.213-0582 [100ms]
+  type: ss
+  server: 82.38.31.213
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇬🇧 GB-82.38.31.61-0324 [100ms]
+  type: ss
+  server: 82.38.31.61
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+- name: 🇬🇧 GB-82.38.31.178-0583 [100ms]
+  type: ss
+  server: 82.38.31.178
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇬🇧 GB-82.38.31.219-5800 [100ms]
+  type: ss
+  server: 82.38.31.219
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇺🇸 US_17|1.4MB/s [100ms]
+  type: vless
+  server: n8.x99999999x-s.kdns.fr
+  port: 443
+  uuid: 9f0ae76a-6afb-4ac4-b545-1a25f01d594e
+  tls: true
+  skip-cert-verify: false
+  servername: n8.x99999999x-s.kdns.fr
+  client-fingerprint: chrome
+  udp: true
+- name: 🇬🇧 GB-178.83.185.156-0335 [100ms]
+  type: ss
+  server: 178.83.185.156
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+- name: 🇬🇧 GB-82.38.31.201-0198 [100ms]
+  type: ss
+  server: 82.38.31.201
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇳🇱 NL-193.29.139.168-0176 [100ms]
+  type: ss
+  server: 193.29.139.168
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: QCXDxuDlTTMD7jtgHUjIoj
+  udp: true
+- name: 🇬🇧 GB-82.38.31.216-0204 [100ms]
+  type: ss
+  server: 82.38.31.216
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇨🇭 CH-23.166.88.65-0336 [100ms]
+  type: ss
+  server: 23.166.88.65
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 IT-202.50.253.54-0206 [100ms]
+  type: ss
+  server: 202.50.253.54
+  port: 2999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH-186.190.215.60-0488 [100ms]
+  type: ss
+  server: 186.190.215.60
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 IT-202.50.253.108-0554 [100ms]
+  type: ss
+  server: 202.50.253.108
+  port: 2999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH-186.190.215.207-0323 [101ms]
+  type: ss
+  server: 186.190.215.207
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- type: ss
+  name: 🇳🇱 NL荷兰丨yoyapai.com [101ms]
+  server: 202.50.253.63
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: 🇨🇭 CH-23.166.88.127-0251 [101ms]
+  type: ss
+  server: 23.166.88.127
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- type: vless
+  name: 🇩🇪 DE德国丨yoyapai.com (11) [101ms]
+  server: base.hosamobenl.co.uk
+  port: 443
+  uuid: 667016ca-f02e-4b5f-bfc3-3d8ed81e9bec
+  udp: true
+  tls: true
+  servername: base.hosamobenl.co.uk
+  sni: base.hosamobenl.co.uk
+  skip-cert-verify: false
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+- name: 🇨🇭 CH-186.190.215.177-0333 [101ms]
+  type: ss
+  server: 186.190.215.177
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- type: ss
+  name: 🌐 ❓未知丨yoyapai.com (4) [101ms]
+  server: 202.50.253.27
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: 🇺🇸 US_1|149KB/s [102ms]
+  type: vless
+  server: s9.taiwan-3.ccwu.cc
+  port: 443
+  uuid: 7f7170aa-567b-49d6-af23-9b9eec82a0bb
+  tls: true
+  skip-cert-verify: false
+  servername: s9.taiwan-3.ccwu.cc
+  client-fingerprint: chrome
+  udp: true
+- type: ss
+  name: 🇮🇹 IT意大利丨yoyapai.com (8) [102ms]
+  server: 202.50.253.99
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- type: ss
+  name: 🇮🇹 IT意大利丨yoyapai.com (13) [102ms]
+  server: 202.50.253.81
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: 🇮🇹 IT-202.50.253.119-0250 [102ms]
+  type: ss
+  server: 202.50.253.119
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- type: ss
+  name: 🌐 ❓未知丨yoyapai.com (2) [102ms]
+  server: 202.50.253.18
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: 🇮🇹 IT-202.50.253.27-0288 [102ms]
   type: ss
   server: 202.50.253.27
   port: 2999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇬🇧 GB-82.110.60.9-0198 [101ms]
+- name: 🇮🇹 IT-202.50.253.45-0213 [102ms]
+  type: ss
+  server: 202.50.253.45
+  port: 2999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- type: ss
+  name: 🇩🇪 DE德国丨yoyapai.com [102ms]
+  server: 202.50.253.72
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- type: ss
+  name: 🇮🇹 IT意大利丨yoyapai.com (2) [102ms]
+  server: 202.50.253.45
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: 🇮🇹 IT-202.50.253.128-0245 [102ms]
+  type: ss
+  server: 202.50.253.128
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- type: ss
+  name: 🌐 ❓未知丨yoyapai.com (5) [102ms]
+  server: 202.50.253.36
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: 🇬🇧 GB-82.38.31.191-0181 [102ms]
+  type: ss
+  server: 82.38.31.191
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇬🇧 GB-82.110.60.9-0209 [103ms]
   type: ss
   server: 82.110.60.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- type: ss
+  name: 🇮🇹 IT意大利丨yoyapai.com (7) [103ms]
+  server: 202.50.253.54
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- type: ss
+  name: 🇮🇹 IT意大利丨yoyapai.com [103ms]
+  server: 202.50.253.90
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: 🇬🇧 GB-82.38.31.217-0212 [103ms]
+  type: ss
+  server: 82.38.31.217
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇬🇧 GB-82.38.31.203-0194 [103ms]
+  type: ss
+  server: 82.38.31.203
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇬🇧 GB-82.38.31.205-0182 [103ms]
+  type: ss
+  server: 82.38.31.205
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇮🇹 IT-202.50.253.18-0630 [103ms]
+  type: ss
+  server: 202.50.253.18
+  port: 2999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇹 AT-152.53.1.57-0477 [103ms]
+  type: ss
+  server: 152.53.1.57
+  port: 8388
+  cipher: chacha20-ietf-poly1305
+  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
+  udp: true
+- name: 🇬🇧 GB-82.38.31.62-0322 [103ms]
+  type: ss
+  server: 82.38.31.62
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+- name: 🇬🇧 GB-82.38.31.214-0203 [103ms]
+  type: ss
+  server: 82.38.31.214
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇬🇧 GB-82.38.31.47-0315 [103ms]
+  type: ss
+  server: 82.38.31.47
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+- name: 🇺🇸 US_12|184KB/s [104ms]
+  port: 443
+  server: fan.226278.xyz
+  tls: true
+  type: http
+  sni: fan.226278.xyz
+  udp: true
+- name: 🇫🇷 FR-54.37.131.126-1156 [105ms]
+  type: vmess
+  server: 54.37.131.126
+  port: 80
+  uuid: d6f852a4-7eee-4d79-bca6-824e52193ba1
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: google.whatsapp.snapp.torob.basalam.hesanid8.ir.
+  udp: true
+- name: 🇺🇦 UA-185.164.175.81-0272 [106ms]
+  type: ss
+  server: 185.164.175.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇭🇷 HR-82.47.142.9-0267 [106ms]
+  type: ss
+  server: 82.47.142.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 SE-45.159.13.9-0222 [107ms]
+  type: ss
+  server: 45.159.13.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 SE-138.199.55.243-0311 [107ms]
+  type: ss
+  server: 138.199.55.243
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇵🇱 PL-178.95.224.9-0232 [107ms]
+  type: ss
+  server: 178.95.224.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 GB-82.38.31.194-0197 [108ms]
+  type: ss
+  server: 82.38.31.194
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
 - type: vless
-  name: 🇫🇷 FR法國丨yoyapai.com (7) [102ms]
+  name: 🇯🇵 JP日本丨yoyapai.com [108ms]
+  server: 2.27.27.64
+  port: 443
+  uuid: 94d2d711-76e5-4d82-a3c9-4f06fd5558c8
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: jp.musicwave.net
+  sni: jp.musicwave.net
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: qBtxq4RZxDLCJT8i48iaGMhacv8MOI0yhIFiuwYJm08
+    short-id: 825d392c67e4
+- type: vmess
+  name: 🇪🇸 ES西班牙丨yoyapai.com [108ms]
+  server: 151.247.78.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇪🇸 ES-108.181.121.170-0337 [110ms]
+  type: ss
+  server: 108.181.121.170
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: qItG8SueYQcP
+  udp: true
+- name: 🇵🇹 PT-185.231.233.146-0291 [110ms]
+  type: ss
+  server: 185.231.233.146
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇮 FI-107.149.35.18-0235 [110ms]
+  type: ss
+  server: 107.149.35.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇪 AE-151.247.88.27-0590 [113ms]
+  type: ss
+  server: 151.247.88.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇬 BG-82.22.99.9-0244 [114ms]
+  type: ss
+  server: 82.22.99.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR-103.14.27.77-0254 [115ms]
+  type: ss
+  server: 103.14.27.77
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇷🇺 RU-130.49.189.158-0476 [120ms]
+  type: ss
+  server: 130.49.189.158
+  port: 43558
+  cipher: chacha20-ietf-poly1305
+  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
+  udp: true
+- name: 🇺🇦 UA-178.94.237.9-0239 [121ms]
+  type: ss
+  server: 178.94.237.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- type: vless
+  name: 🇫🇷 FR法國丨yoyapai.com (7) [122ms]
   server: store.ubi.com
   port: 443
   uuid: eeb6823c-b926-4ea2-866a-5542edd26e59
@@ -2463,452 +3011,8 @@ proxies:
     path: /
     headers:
       Host: t1s1.rittbo.kdns.fr
-- type: ss
-  name: 🇮🇹 IT意大利丨yoyapai.com (13) [102ms]
-  server: 202.50.253.81
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- name: 🇬🇧 GB-82.38.31.47-0292 [102ms]
-  type: ss
-  server: 82.38.31.47
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-- type: ss
-  name: 🇮🇹 IT意大利丨yoyapai.com (7) [102ms]
-  server: 202.50.253.54
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- type: ss
-  name: 🇮🇹 IT意大利丨yoyapai.com [102ms]
-  server: 202.50.253.90
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- name: 🇺🇦 UA-185.164.175.81-0167 [102ms]
-  type: ss
-  server: 185.164.175.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 GB-82.38.31.203-0157 [102ms]
-  type: ss
-  server: 82.38.31.203
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- type: ss
-  name: 🇩🇪 DE德国丨yoyapai.com [102ms]
-  server: 202.50.253.72
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- type: ss
-  name: 🇳🇱 NL荷兰丨yoyapai.com [102ms]
-  server: 202.50.253.63
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- name: 🇮🇹 IT-202.50.253.119-0208 [102ms]
-  type: ss
-  server: 202.50.253.119
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- type: ss
-  name: 🇮🇹 IT意大利丨yoyapai.com (2) [102ms]
-  server: 202.50.253.45
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- name: 🇬🇧 GB-82.38.31.46-0294 [102ms]
-  type: ss
-  server: 82.38.31.46
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-- name: 🇨🇭 CH-23.166.88.127-0223 [102ms]
-  type: ss
-  server: 23.166.88.127
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 GB-82.38.31.190-0169 [102ms]
-  type: ss
-  server: 82.38.31.190
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇬🇧 GB-178.83.185.156-0289 [102ms]
-  type: ss
-  server: 178.83.185.156
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-- name: 🇬🇧 GB-82.38.31.219-5404 [102ms]
-  type: ss
-  server: 82.38.31.219
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇬🇧 GB-82.38.31.201-0152 [102ms]
-  type: ss
-  server: 82.38.31.201
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇬🇧 GB-82.38.31.62-0288 [102ms]
-  type: ss
-  server: 82.38.31.62
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-- name: 🇬🇧 GB-82.38.31.35-0282 [103ms]
-  type: ss
-  server: 82.38.31.35
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-- name: 🇨🇭 CH-23.166.88.65-0286 [103ms]
-  type: ss
-  server: 23.166.88.65
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 GB-82.38.31.61-0293 [103ms]
-  type: ss
-  server: 82.38.31.61
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-- name: 🇮🇹 IT-202.50.253.45-0201 [103ms]
-  type: ss
-  server: 202.50.253.45
-  port: 2999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 GB-82.38.31.216-0155 [104ms]
-  type: ss
-  server: 82.38.31.216
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇨🇭 CH-79.127.184.104-0484 [104ms]
-  type: ss
-  server: 79.127.184.104
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- type: ss
-  name: 🌐 ❓未知丨yoyapai.com (5) [104ms]
-  server: 202.50.253.36
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- type: ss
-  name: 🇮🇹 IT意大利丨yoyapai.com (8) [105ms]
-  server: 202.50.253.99
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- name: 🇬🇧 GB-82.38.31.213-0190 [105ms]
-  type: ss
-  server: 82.38.31.213
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- type: ss
-  name: 🌐 ❓未知丨yoyapai.com (2) [105ms]
-  server: 202.50.253.18
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- name: 🇦🇹 AT-152.53.1.57-0467 [105ms]
-  type: ss
-  server: 152.53.1.57
-  port: 8388
-  cipher: chacha20-ietf-poly1305
-  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
-  udp: true
-- name: 🇬🇧 GB-82.38.31.49-0280 [106ms]
-  type: ss
-  server: 82.38.31.49
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-- type: vmess
-  name: 🇪🇸 ES西班牙丨yoyapai.com [107ms]
-  server: 151.247.78.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  cipher: auto
-  alterId: 0
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  sni: xmfhlpy.com
-  skip-cert-verify: false
 - type: vless
-  name: 🇯🇵 JP日本丨yoyapai.com [107ms]
-  server: 2.27.27.64
-  port: 443
-  uuid: 94d2d711-76e5-4d82-a3c9-4f06fd5558c8
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: jp.musicwave.net
-  sni: jp.musicwave.net
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: qBtxq4RZxDLCJT8i48iaGMhacv8MOI0yhIFiuwYJm08
-    short-id: 825d392c67e4
-- name: 🇨🇭 CH-23.166.88.147-0290 [108ms]
-  type: ss
-  server: 23.166.88.147
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇪🇸 ES-108.181.121.170-0304 [109ms]
-  type: ss
-  server: 108.181.121.170
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: qItG8SueYQcP
-  udp: true
-- name: 🇨🇭 CH-79.127.184.75-2464 [109ms]
-  type: ss
-  server: 79.127.184.75
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH-23.166.88.63-0246 [109ms]
-  type: ss
-  server: 23.166.88.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- type: vless
-  name: 🌐 ❓未知丨yoyapai.com (51) [110ms]
-  server: api.ferrin.uk
-  port: 443
-  uuid: 7d1a74fd-8a38-4a29-863f-5da53a9e557e
-  udp: true
-  tls: true
-  servername: 7d1a74fd.ferrin.uk
-  sni: 7d1a74fd.ferrin.uk
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /es
-    mode: stream-one
-- name: 🇫🇮 FI-107.149.35.18-0183 [110ms]
-  type: ss
-  server: 107.149.35.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE-138.199.55.243-0267 [111ms]
-  type: ss
-  server: 138.199.55.243
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇭🇷 HR-82.47.142.9-0187 [112ms]
-  type: ss
-  server: 82.47.142.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- type: ss
-  name: 🌐 ❓未知丨yoyapai.com (4) [113ms]
-  server: 202.50.253.27
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- name: 🇺🇸 US_12|184KB/s [113ms]
-  port: 443
-  server: fan.226278.xyz
-  tls: true
-  type: http
-  sni: fan.226278.xyz
-  udp: true
-- name: 🇵🇱 PL-178.95.224.9-0560 [113ms]
-  type: ss
-  server: 178.95.224.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- type: vless
-  name: 🇩🇪 DE德国丨yoyapai.com (11) [114ms]
-  server: base.hosamobenl.co.uk
-  port: 443
-  uuid: 667016ca-f02e-4b5f-bfc3-3d8ed81e9bec
-  udp: true
-  tls: true
-  servername: base.hosamobenl.co.uk
-  sni: base.hosamobenl.co.uk
-  skip-cert-verify: false
-  alpn:
-  - http/1.1
-  client-fingerprint: chrome
-- name: 🇸🇪 SE-45.159.13.9-0211 [115ms]
-  type: ss
-  server: 45.159.13.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US_17|1.4MB/s [117ms]
-  type: vless
-  server: n8.x99999999x-s.kdns.fr
-  port: 443
-  uuid: 9f0ae76a-6afb-4ac4-b545-1a25f01d594e
-  tls: true
-  skip-cert-verify: false
-  servername: n8.x99999999x-s.kdns.fr
-  client-fingerprint: chrome
-  udp: true
-- name: 🇫🇮 FI-213.176.92.148-0498 [118ms]
-  type: ss
-  server: 213.176.92.148
-  port: 40647
-  cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
-  udp: true
-- name: 🇧🇬 BG-82.22.99.9-0471 [119ms]
-  type: ss
-  server: 82.22.99.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇷 BR-103.14.27.77-0472 [119ms]
-  type: ss
-  server: 103.14.27.77
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇷🇺 RU-130.49.189.158-0465 [121ms]
-  type: ss
-  server: 130.49.189.158
-  port: 43558
-  cipher: chacha20-ietf-poly1305
-  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
-  udp: true
-- name: 🇵🇹 PT-185.231.233.146-0277 [122ms]
-  type: ss
-  server: 185.231.233.146
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇦 UA-178.94.237.9-0199 [123ms]
-  type: ss
-  server: 178.94.237.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇸 IS-45.133.192.254-0321 [125ms]
-  type: ss
-  server: 45.133.192.254
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- type: vless
-  name: 🇳🇱 NL荷兰丨yoyapai.com (3) [125ms]
-  server: c20s5.portablesubmarines.com
-  port: 443
-  uuid: 85fe968d-fbb5-40dc-8422-30635eccb149
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: portal.citygrainla.com
-  sni: portal.citygrainla.com
-  skip-cert-verify: false
-  client-fingerprint: qq
-  reality-opts:
-    public-key: BlSccfT5tvDIOS7v9VaPd0ulUNhUdvlMjGiNzDNDUHE
-    short-id: 051f20c2344a2dfd
-- type: vless
-  name: 🇮🇱 IL以色列丨yoyapai.com [131ms]
-  server: 136.148.208.221
-  port: 443
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: 8a2e72t.nl20.h1clayd.shop
-  sni: 8a2e72t.nl20.h1clayd.shop
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: VZS639V1i-35g7VXb9EoTYL-Srm7858sxcvFAunncmA
-    short-id: 8d0d0679f42ffd98
-- type: vless
-  name: 🇲🇩 MD摩尔多瓦丨yoyapai.com [140ms]
+  name: 🇲🇩 MD摩尔多瓦丨yoyapai.com [127ms]
   server: 89.35.14.34
   port: 443
   uuid: 2f35965a-9a9b-45fd-ba32-987296dfb6be
@@ -2924,15 +3028,65 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: app.v1.PushService
-- name: 🇹🇼 TW-136.176.200.9-0189 [149ms]
+- name: 🇳🇱 NL-78.142.194.98-5892 [129ms]
+  type: trojan
+  server: nl-1.tr202607.com
+  port: 443
+  password: LSS6HLnp7IeEEJUcox
+  sni: nl-1.tr202607.com
+  udp: true
+- type: vless
+  name: 🇮🇱 IL以色列丨yoyapai.com [130ms]
+  server: 136.148.208.221
+  port: 443
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: 8a2e72t.nl20.h1clayd.shop
+  sni: 8a2e72t.nl20.h1clayd.shop
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: VZS639V1i-35g7VXb9EoTYL-Srm7858sxcvFAunncmA
+    short-id: 8d0d0679f42ffd98
+- name: 🇩🇪 DE-79.127.141.119-0511 [133ms]
   type: ss
-  server: 136.176.200.9
+  server: 79.127.141.119
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - type: vless
-  name: 🇪🇸 ES西班牙丨yoyapai.com (2) [151ms]
+  name: 🌐 ❓未知丨yoyapai.com (51) [134ms]
+  server: api.ferrin.uk
+  port: 443
+  uuid: 7d1a74fd-8a38-4a29-863f-5da53a9e557e
+  udp: true
+  tls: true
+  servername: 7d1a74fd.ferrin.uk
+  sni: 7d1a74fd.ferrin.uk
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /es
+    mode: stream-one
+- type: vless
+  name: 🇺🇸 US美国丨yoyapai.com [138ms]
+  server: www.speedtest.net
+  port: 443
+  uuid: d4733e5a-5850-4523-942e-f28f82ebf4a9
+  udp: true
+  tls: true
+  servername: party-5cn.pages.dev
+  sni: party-5cn.pages.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+- type: vless
+  name: 🇪🇸 ES西班牙丨yoyapai.com (2) [142ms]
   server: 196.196.148.85
   port: 443
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
@@ -2945,7 +3099,21 @@ proxies:
   reality-opts:
     public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
     short-id: 361d0dd59c70516f
-- name: 🇯🇵 JP-168.110.63.247-5462 [152ms]
+- name: 🇹🇼 TW-136.176.200.9-0237 [150ms]
+  type: ss
+  server: 136.176.200.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇹🇼 TW-136.176.200.18-5912 [150ms]
+  type: ss
+  server: 136.176.200.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇯🇵 JP-168.110.63.247-1158 [157ms]
   type: vmess
   server: 168.110.63.247
   port: 8081
@@ -2955,10 +3123,11 @@ proxies:
   network: ws
   ws-opts:
     path: /vless
-    headers: {}
+    headers:
+      Host: 168.110.63.247
   udp: true
 - type: ss
-  name: 🇯🇵 JP日本丨yoyapai.com (4) [152ms]
+  name: 🇯🇵 JP日本丨yoyapai.com (4) [158ms]
   server: 47.91.15.175
   port: 5555
   password: '123456'
@@ -2966,76 +3135,182 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
-- name: 🇦🇷 AR-89.40.166.9-0224 [153ms]
+- name: 🇦🇷 AR-89.40.166.9-0260 [160ms]
   type: ss
   server: 89.40.166.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇦🇷 AR-149.22.83.129-0311 [153ms]
-  type: ss
-  server: 149.22.83.129
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- type: vless
-  name: 🇺🇸 US美国丨yoyapai.com [162ms]
-  server: www.speedtest.net
-  port: 443
-  uuid: d4733e5a-5850-4523-942e-f28f82ebf4a9
-  udp: true
-  tls: true
-  servername: party-5cn.pages.dev
-  sni: party-5cn.pages.dev
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-- name: 🇯🇵 JP-163.8.44.9-0238 [162ms]
+- name: 🇯🇵 JP-163.8.44.9-0240 [170ms]
   type: ss
   server: 163.8.44.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇯🇵 JP-18.179.6.184-5357 [169ms]
+- name: 🇰🇷 KR-158.247.253.243-5916 [180ms]
   type: trojan
-  server: v2jp.k1.ssnss.live
-  port: 44184
-  password: d050aca3-9df2-4461-90ec-92373c1d7636
-  sni: v2jp.k1.ssnss.live
+  server: 158.247.253.243
+  port: 443
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  sni: 158.247.253.243
   udp: true
-- name: 🇰🇷 KR-132.145.80.230-1117 [172ms]
-  type: vmess
-  server: 132.145.80.230
-  port: 80
-  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /cctv13.m3u8
-    headers:
-      Host: kr02.a0a.xyz
-  udp: true
-- name: 🇦🇺 AU-158.173.18.209-0263 [185ms]
+- name: 🇳🇿 NZ-151.241.36.9-0660 [183ms]
   type: ss
-  server: 158.173.18.209
+  server: 151.241.36.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇯🇵 JP-94.177.131.173-0253 [188ms]
+- name: 🇯🇵 JP-94.177.131.173-0280 [189ms]
   type: trojan
   server: logical-kodiak.otter826.click
   port: 443
   password: UX82473651
   sni: logical-kodiak.otter826.click
   udp: true
+- name: 🇦🇺 AU-158.173.18.209-0259 [190ms]
+  type: ss
+  server: 158.173.18.209
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇭🇰 HK-156.245.232.239-5826 [200ms]
+  type: vmess
+  server: 156.245.232.239
+  port: 35043
+  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
+    headers: {}
+  udp: true
+- name: 🇭🇰 HK-151.247.44.9-0269 [206ms]
+  type: ss
+  server: 151.247.44.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇯🇵 JP-84.247.155.196-5905 [208ms]
+  type: ss
+  server: 84.247.155.196
+  port: 443
+  cipher: aes-256-gcm
+  password: 3eOFeNssde7PYYMv
+  udp: true
+- name: 🇯🇵 JP-84.247.155.196-5906 [211ms]
+  type: ss
+  server: 84.247.155.196
+  port: 80
+  cipher: aes-256-gcm
+  password: 3eOFeNssde7PYYMv
+  udp: true
+- name: 🇿🇦 ZA-102.133.165.160-0615 [216ms]
+  type: ss
+  server: 102.133.165.160
+  port: 16233
+  cipher: chacha20-ietf-poly1305
+  password: Xsy8Ox4yOV3xLlpxtjzs3X
+  udp: true
+- name: 🇿🇦 ZA-102.37.156.224-0614 [216ms]
+  type: ss
+  server: 102.37.156.224
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: aduB9HGxQHjA2SBMRjkHX6
+  udp: true
+- name: 🇸🇬 SG-149.88.106.74-0299 [218ms]
+  type: ss
+  server: 149.88.106.74
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇬 SG-149.88.107.47-0287 [219ms]
+  type: ss
+  server: 149.88.107.47
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - type: vless
-  name: 🇫🇮 FI芬兰丨yoyapai.com [196ms]
+  name: 🇸🇬 SG新加坡丨yoyapai.com [219ms]
+  server: 103.25.202.102
+  port: 443
+  uuid: a853e120-3570-462b-aec1-e8f3d4f92d24
+  udp: true
+  tls: true
+  servername: asia.csmaster.site
+  sni: asia.csmaster.site
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: asia.csmaster.site
+- name: 🇸🇬 SG-149.88.106.73-0289 [219ms]
+  type: ss
+  server: 149.88.106.73
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇬 SG-149.88.107.74-0264 [219ms]
+  type: ss
+  server: 149.88.107.74
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇬 SG-158.173.142.9-0277 [219ms]
+  type: ss
+  server: 158.173.142.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇬 SG-8.222.172.146-1148 [220ms]
+  type: vmess
+  server: 8.222.172.146
+  port: 54327
+  uuid: 8a3d03bc-9b35-43b4-d901-c8531f2bbc6d
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /pages
+    headers:
+      Host: 8.222.172.146
+  udp: true
+- name: 🌐 ❓Other_4|353KB/s [223ms]
+  type: vless
+  server: 87191.sdwan.digitaldashcloud.com
+  port: 50175
+  uuid: 32ef06ac-b5ba-4b6a-9fd7-a9b486c657ac
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  servername: api.adidas.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: v1uQwWk-IO_5A4jLeLv1wTEFjxtq8UVZc2uRj58To3U
+    short-id: 39f91686f6377b
+  udp: true
+- name: 🇲🇾 MY-152.233.3.33-0294 [224ms]
+  type: ss
+  server: 152.233.3.33
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- type: vless
+  name: 🇫🇮 FI芬兰丨yoyapai.com [237ms]
   server: frfx.pafaktalaei.ir
   port: 443
   uuid: a5bb02b7-0a54-44dc-af05-dc2633d5abd4
@@ -3052,8 +3327,33 @@ proxies:
     path: /connect-v1
     host: frfx.pafaktalaei.ir
     mode: auto
+- name: 🇻🇳 VN-123.31.38.177-0613 [237ms]
+  type: ss
+  server: 123.31.38.177
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇹🇼 TW_1|135KB/s|M001-260618 [240ms]
+  password: exaxgqkKkd0TAMrCxeonWg==
+  port: 1443
+  server: twmoon1-cdn-route.couldflare-cdn.com
+  skip-cert-verify: false
+  sni: twmoon1-cdn-route.couldflare-cdn.com
+  sub_tag: M001-260618
+  tls: true
+  type: http
+  udp: true
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+- name: 🇹🇭 TH_2|161KB/s [243ms]
+  password: 7b2958
+  port: 42000
+  server: 103.13.213.185
+  type: socks5
+  username: usercd7b
+  udp: true
 - type: vless
-  name: 🌐 ❓未知丨yoyapai.com (63) [207ms]
+  name: 🌐 ❓未知丨yoyapai.com (63) [247ms]
   server: saas.sin.fan
   port: 2096
   uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
@@ -3068,221 +3368,15 @@ proxies:
     path: /p
     headers:
       Host: vp8.1145678.xyz
-- name: 🇭🇰 HK-151.247.44.9-0243 [208ms]
-  type: ss
-  server: 151.247.44.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇭🇰 HK-156.245.232.239-5425 [209ms]
-  type: vmess
-  server: 156.245.232.239
-  port: 35043
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /
-    headers: {}
-  udp: true
-- type: vless
-  name: 🇦🇪 AE阿联酋丨yoyapai.com [210ms]
-  server: ide.vipvirtualnet.eu
-  port: 9990
-  uuid: 89573ddc-bc74-49d3-a1bf-96c293d07cea
-  udp: true
-  tls: true
-  servername: ide.vipvirtualnet.eu
-  sni: ide.vipvirtualnet.eu
-  skip-cert-verify: false
-  alpn:
-  - h2
-  - http/1.1
-  - h3
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: Aparat-stream
-- name: 🇯🇵 JP-84.247.155.196-5362 [213ms]
-  type: ss
-  server: 84.247.155.196
-  port: 80
-  cipher: aes-256-gcm
-  password: 3eOFeNssde7PYYMv
-  udp: true
-- name: 🇿🇦 ZA-102.133.165.160-0313 [215ms]
-  type: ss
-  server: 102.133.165.160
-  port: 16233
-  cipher: chacha20-ietf-poly1305
-  password: Xsy8Ox4yOV3xLlpxtjzs3X
-  udp: true
-- name: 🇿🇦 ZA-102.37.156.224-0312 [216ms]
-  type: ss
-  server: 102.37.156.224
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: aduB9HGxQHjA2SBMRjkHX6
-  udp: true
-- name: 🇹🇼 TW-61.224.123.18-0593 [217ms]
-  type: trojan
-  server: zhilegelian444.bpca2026.top
-  port: 443
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  sni: zhilegelian444.bpca2026.top
-  udp: true
-- name: 🇯🇵 JP-84.247.155.196-5363 [217ms]
-  type: ss
-  server: 84.247.155.196
-  port: 443
-  cipher: aes-256-gcm
-  password: 3eOFeNssde7PYYMv
-  udp: true
-- name: 🇸🇬 SG-149.88.106.73-0259 [218ms]
-  type: ss
-  server: 149.88.106.73
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇬 SG-158.173.142.9-1416 [218ms]
-  type: ss
-  server: 158.173.142.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇬 SG-149.88.107.47-0268 [218ms]
-  type: ss
-  server: 149.88.107.47
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇬 SG-149.88.107.74-0248 [219ms]
-  type: ss
-  server: 149.88.107.74
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- type: vless
-  name: 🇸🇬 SG新加坡丨yoyapai.com [220ms]
-  server: 103.25.202.102
-  port: 443
-  uuid: a853e120-3570-462b-aec1-e8f3d4f92d24
-  udp: true
-  tls: true
-  servername: asia.csmaster.site
-  sni: asia.csmaster.site
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: asia.csmaster.site
-- name: 🇹🇼 TW_1|135KB/s|M001-260618 [221ms]
-  password: exaxgqkKkd0TAMrCxeonWg==
-  port: 1443
-  server: twmoon1-cdn-route.couldflare-cdn.com
-  skip-cert-verify: false
-  sni: twmoon1-cdn-route.couldflare-cdn.com
-  sub_tag: M001-260618
-  tls: true
-  type: http
-  udp: true
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-- name: 🇺🇸 US_1|149KB/s [222ms]
-  type: vless
-  server: s9.taiwan-3.ccwu.cc
-  port: 443
-  uuid: 7f7170aa-567b-49d6-af23-9b9eec82a0bb
-  tls: true
-  skip-cert-verify: false
-  servername: s9.taiwan-3.ccwu.cc
-  client-fingerprint: chrome
-  udp: true
-- name: 🇸🇬 SG-149.88.106.74-0266 [222ms]
-  type: ss
-  server: 149.88.106.74
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇹🇭 TH-158.173.247.130-0305 [222ms]
-  type: ss
-  server: 158.173.247.130
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇲🇾 MY-152.233.3.33-0255 [227ms]
-  type: ss
-  server: 152.233.3.33
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 DE-79.127.141.119-0491 [240ms]
-  type: ss
-  server: 79.127.141.119
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🌐 ❓Other_4|353KB/s [247ms]
-  type: vless
-  server: 87191.sdwan.digitaldashcloud.com
-  port: 50175
-  uuid: 32ef06ac-b5ba-4b6a-9fd7-a9b486c657ac
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  servername: api.adidas.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: v1uQwWk-IO_5A4jLeLv1wTEFjxtq8UVZc2uRj58To3U
-    short-id: 39f91686f6377b
-  udp: true
-- name: 🇹🇭 TH_2|161KB/s [248ms]
-  password: 7b2958
+- name: 🇹🇭 TH_1|267KB/s [247ms]
+  password: VAwyJQX0iKMJiyCw5UVK9wGH
   port: 42000
-  server: 103.13.213.185
+  server: 103.14.164.126
   type: socks5
-  username: usercd7b
+  username: route164JIa2CBPxfy
   udp: true
 - type: vless
-  name: 🇺🇸 US美國丨yoyapai.com (11) [249ms]
-  server: 18.239.134.69
-  port: 80
-  uuid: f55ce6cc-3f6b-40fc-9e3b-abe26db17009
-  udp: true
-  tls: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: d2e1v87ko56lyw.cloudfront.net:assets.opensignal.com
-- name: 🇬🇧 GB_1|990KB/s [250ms]
-  type: vless
-  server: 08027.sdwan.digitaldashcloud.com
-  port: 5457
-  uuid: 32ef06ac-b5ba-4b6a-9fd7-a9b486c657ac
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  servername: api.adidas.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 8Ct9wBZLha-ePZMWbSau9ViKgbwlCgEsbGMjNnoVDzw
-    short-id: 9da3779ceafd
-  udp: true
-- type: vless
-  name: 🇫🇷 FR法國丨yoyapai.com (5) [254ms]
+  name: 🇫🇷 FR法國丨yoyapai.com (5) [251ms]
   server: cloudflare-ip.mofashi.ltd
   port: 443
   uuid: eeb6823c-b926-4ea2-866a-5542edd26e59
@@ -3298,7 +3392,20 @@ proxies:
     headers:
       Host: t1s1.rittbo.kdns.fr
 - type: vless
-  name: 🇹🇭 Thailand泰国丨yoyapai.com [255ms]
+  name: 🇺🇸 US美國丨yoyapai.com (11) [253ms]
+  server: 18.239.134.69
+  port: 80
+  uuid: f55ce6cc-3f6b-40fc-9e3b-abe26db17009
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: d2e1v87ko56lyw.cloudfront.net:assets.opensignal.com
+- type: vless
+  name: 🇹🇭 Thailand泰国丨yoyapai.com [257ms]
   server: 18.239.134.69
   port: 80
   uuid: de27291c-15a9-4256-9ba7-ad517569877e
@@ -3311,69 +3418,8 @@ proxies:
     path: /
     headers:
       Host: d2e1v87ko56lyw.cloudfront.net:assets.opensignal.com
-- name: 🇻🇳 VN-123.31.38.177-0329 [256ms]
-  type: ss
-  server: 123.31.38.177
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇹🇭 TH_1|267KB/s [272ms]
-  password: VAwyJQX0iKMJiyCw5UVK9wGH
-  port: 42000
-  server: 103.14.164.126
-  type: socks5
-  username: route164JIa2CBPxfy
-  udp: true
-- type: vless
-  name: 🇫🇷 FR法國丨yoyapai.com [367ms]
-  server: yx.cloudflare.182682.xyz
-  port: 443
-  uuid: eeb6823c-b926-4ea2-866a-5542edd26e59
-  udp: true
-  tls: true
-  servername: t1s1.rittbo.kdns.fr
-  sni: t1s1.rittbo.kdns.fr
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: t1s1.rittbo.kdns.fr
-- type: vless
-  name: 🇫🇷 FR法國丨yoyapai.com (4) [396ms]
-  server: cf.130519.xyz
-  port: 443
-  uuid: eeb6823c-b926-4ea2-866a-5542edd26e59
-  udp: true
-  tls: true
-  servername: t1s1.rittbo.kdns.fr
-  sni: t1s1.rittbo.kdns.fr
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: t1s1.rittbo.kdns.fr
 - type: vmess
-  name: 🇺🇸 US美國 [536ms]
-  server: cindy52.ceoiii.com
-  port: 36803
-  uuid: a6ab6513-6ec3-327f-a068-b89fe72954b8
-  cipher: auto
-  alterId: 0
-  udp: true
-  tls: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-    headers:
-      Host: ajax.microsoft.com
-- type: vmess
-  name: 🇨🇦 CA加拿大 [631ms]
+  name: 🇨🇦 CA加拿大 [332ms]
   server: hk2.998998.best
   port: 443
   uuid: 5504eaa8-1395-402f-8e0e-75ecd762e627
@@ -3390,7 +3436,7 @@ proxies:
     headers:
       Host: server15.9966338.xyz
 - type: vmess
-  name: 🇰🇷 KR韩国 [672ms]
+  name: 🇰🇷 KR韩国 [357ms]
   server: dp8yk.xiaoyan.io
   port: 16616
   uuid: 904f0569-8695-466f-97cf-0de2face1b46
@@ -3404,8 +3450,125 @@ proxies:
     path: /
     headers:
       Host: f9309cc88637c26f552a1a64fb311cae.mobgslb.tbcache.com
+- name: 🇹🇼 TW-61.224.99.240-0619 [402ms]
+  type: trojan
+  server: zhilegelian444.bpca2026.top
+  port: 443
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  sni: zhilegelian444.bpca2026.top
+  udp: true
 - type: vless
-  name: 🇺🇸 US美國丨yoyapai.com (7) [740ms]
+  name: 🇫🇷 FR法國丨yoyapai.com (4) [402ms]
+  server: cf.130519.xyz
+  port: 443
+  uuid: eeb6823c-b926-4ea2-866a-5542edd26e59
+  udp: true
+  tls: true
+  servername: t1s1.rittbo.kdns.fr
+  sni: t1s1.rittbo.kdns.fr
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: t1s1.rittbo.kdns.fr
+- type: vless
+  name: 🇦🇪 AE阿联酋丨yoyapai.com [431ms]
+  server: ide.vipvirtualnet.eu
+  port: 9990
+  uuid: 89573ddc-bc74-49d3-a1bf-96c293d07cea
+  udp: true
+  tls: true
+  servername: ide.vipvirtualnet.eu
+  sni: ide.vipvirtualnet.eu
+  skip-cert-verify: false
+  alpn:
+  - h2
+  - http/1.1
+  - h3
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: Aparat-stream
+- type: vless
+  name: 🇫🇷 FR法國丨yoyapai.com (6) [451ms]
+  server: cf.877774.xyz
+  port: 443
+  uuid: eeb6823c-b926-4ea2-866a-5542edd26e59
+  udp: true
+  tls: true
+  servername: t1s1.rittbo.kdns.fr
+  sni: t1s1.rittbo.kdns.fr
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: t1s1.rittbo.kdns.fr
+- type: vless
+  name: 🇫🇷 FR法國丨yoyapai.com [457ms]
+  server: yx.cloudflare.182682.xyz
+  port: 443
+  uuid: eeb6823c-b926-4ea2-866a-5542edd26e59
+  udp: true
+  tls: true
+  servername: t1s1.rittbo.kdns.fr
+  sni: t1s1.rittbo.kdns.fr
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: t1s1.rittbo.kdns.fr
+- name: 🇬🇧 GB_1|990KB/s [529ms]
+  type: vless
+  server: 08027.sdwan.digitaldashcloud.com
+  port: 5457
+  uuid: 32ef06ac-b5ba-4b6a-9fd7-a9b486c657ac
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  servername: api.adidas.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 8Ct9wBZLha-ePZMWbSau9ViKgbwlCgEsbGMjNnoVDzw
+    short-id: 9da3779ceafd
+  udp: true
+- type: vmess
+  name: 🇺🇸 US美國 [611ms]
+  server: cindy52.ceoiii.com
+  port: 36803
+  uuid: a6ab6513-6ec3-327f-a068-b89fe72954b8
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: ajax.microsoft.com
+- type: vmess
+  name: 🇲🇽 墨西哥 [633ms]
+  server: cindy50.ceoiii.com
+  port: 36801
+  uuid: a6ab6513-6ec3-327f-a068-b89fe72954b8
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: ajax.microsoft.com
+- type: vless
+  name: 🇺🇸 US美國丨yoyapai.com (7) [785ms]
   server: cf.090227.xyz
   port: 443
   uuid: eeb6823c-b926-4ea2-866a-5542edd26e59
@@ -3420,15 +3583,8 @@ proxies:
     path: /
     headers:
       Host: t1s1.rittbo.kdns.fr
-- name: 🇭🇰 HK-38.207.142.92-0522 [761ms]
-  type: ss
-  server: 38.207.142.92
-  port: 3443
-  cipher: chacha20-ietf-poly1305
-  password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM
-  udp: true
 - type: vless
-  name: 🇹🇭 TH泰國丨yoyapai.com (2) [763ms]
+  name: 🇹🇭 TH泰國丨yoyapai.com (2) [860ms]
   server: www.true.th
   port: 80
   uuid: 63ae5b68-f6f8-432e-b440-d975053cfbc2
@@ -3441,7 +3597,7 @@ proxies:
     headers:
       Host: d16l6nb4do0zu4.cloudfront.net
 - type: vmess
-  name: 🇹🇭 TH泰国 [768ms]
+  name: 🇹🇭 TH泰国 [866ms]
   server: www.true.th
   port: 80
   uuid: a150d554-e962-4632-829f-ee583ada3f95
@@ -3456,7 +3612,7 @@ proxies:
     headers:
       Host: d7pu5mzr9c4b0.cloudfront.net
 - type: vless
-  name: 🇹🇭 TH泰國丨yoyapai.com [771ms]
+  name: 🇹🇭 TH泰國丨yoyapai.com [869ms]
   server: www.true.th
   port: 443
   uuid: 7ce54bb3-d612-4aa7-be08-089d3c461d53
@@ -3472,7 +3628,7 @@ proxies:
     headers:
       Host: d1yxsk0zprgivr.cloudfront.net
 - type: vless
-  name: 🇺🇸 美國節點丨yoyapai.com [779ms]
+  name: 🇺🇸 美國節點丨yoyapai.com [878ms]
   server: www.true.th
   port: 80
   uuid: 89c3b66f-c849-4602-a5a8-84b6f06af478
@@ -3486,37 +3642,19 @@ proxies:
     path: /
     headers:
       Host: d2pwbkmfr5lxa4.cloudfront.net
-- type: vless
-  name: 🇫🇷 FR法國丨yoyapai.com (6) [831ms]
-  server: cf.877774.xyz
-  port: 443
-  uuid: eeb6823c-b926-4ea2-866a-5542edd26e59
-  udp: true
-  tls: true
-  servername: t1s1.rittbo.kdns.fr
-  sni: t1s1.rittbo.kdns.fr
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: t1s1.rittbo.kdns.fr
-- type: vmess
-  name: 🇲🇽 墨西哥 [1081ms]
-  server: cindy50.ceoiii.com
-  port: 36801
-  uuid: a6ab6513-6ec3-327f-a068-b89fe72954b8
-  cipher: auto
+- name: 🇰🇷 KR-132.145.80.230-1144 [2243ms]
+  type: vmess
+  server: 132.145.80.230
+  port: 80
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
   alterId: 0
-  udp: true
-  tls: false
-  skip-cert-verify: false
+  cipher: auto
   network: ws
   ws-opts:
-    path: /hls/cctv5phd.m3u8
+    path: /cctv13.m3u8
     headers:
-      Host: ajax.microsoft.com
+      Host: kr02.a0a.xyz
+  udp: true
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -3684,49 +3822,50 @@ proxy-groups:
   proxies:
   - ⚡ 低延迟优选
   - ♻️ 自动选择
-  - 🇺🇸 美国 · 137
-  - 🇬🇧 英国 · 61
-  - 🇫🇷 法国 · 23
-  - 🇨🇦 加拿大 · 22
+  - 🇺🇸 美国 · 133
+  - 🇬🇧 英国 · 62
+  - 🇨🇦 加拿大 · 25
+  - 🇫🇷 法国 · 24
+  - 🇩🇪 德国 · 24
   - 🌐 其他 · 18
-  - 🇪🇸 西班牙 · 18
-  - 🇩🇪 德国 · 16
-  - 🇨🇭 瑞士 · 12
-  - 🇳🇱 荷兰 · 11
-  - 🇮🇹 意大利 · 9
-  - 🇹🇭 泰国 · 8
-  - 🇯🇵 日本 · 8
-  - 🇸🇬 新加坡 · 7
-  - 🇦🇪 阿联酋 · 3
+  - 🇪🇸 西班牙 · 16
+  - 🇨🇭 瑞士 · 14
+  - 🇳🇱 荷兰 · 13
+  - 🇮🇹 意大利 · 13
+  - 🇸🇬 新加坡 · 8
+  - 🇹🇭 泰国 · 7
+  - 🇯🇵 日本 · 7
+  - 🇦🇪 阿联酋 · 4
+  - 🇹🇼 台湾 · 4
   - 🇺🇦 乌克兰 · 3
+  - 🇲🇩 摩尔多瓦 · 3
   - 🇫🇮 芬兰 · 3
-  - 🇹🇼 台湾 · 3
-  - 🇭🇰 香港 · 3
+  - 🇰🇷 韩国 · 3
   - 🇻🇳 越南 · 2
   - 🇮🇷 伊朗 · 2
+  - 🇲🇽 墨西哥 · 2
   - 🇷🇺 俄罗斯 · 2
-  - 🇮🇸 冰岛 · 2
-  - 🇲🇩 摩尔多瓦 · 2
   - 🇸🇪 瑞典 · 2
-  - 🇦🇷 阿根廷 · 2
-  - 🇰🇷 韩国 · 2
+  - 🇭🇰 香港 · 2
   - 🇿🇦 南非 · 2
   - 🇹🇷 土耳其 · 1
   - 🇬🇷 希腊 · 1
   - 🇧🇪 比利时 · 1
   - 🇪🇬 埃及 · 1
   - 🇮🇪 爱尔兰 · 1
+  - 🇮🇸 冰岛 · 1
   - 🇨🇿 捷克 · 1
   - 🇦🇹 奥地利 · 1
   - 🇭🇷 克罗地亚 · 1
   - 🇵🇱 波兰 · 1
+  - 🇵🇹 葡萄牙 · 1
   - 🇧🇬 保加利亚 · 1
   - 🇧🇷 巴西 · 1
-  - 🇵🇹 葡萄牙 · 1
   - 🇮🇱 以色列 · 1
+  - 🇦🇷 阿根廷 · 1
+  - 🇳🇿 新西兰 · 1
   - 🇦🇺 澳大利亚 · 1
   - 🇲🇾 马来西亚 · 1
-  - 🇲🇽 墨西哥 · 1
   - DIRECT
 - name: ♻️ 自动选择
   type: url-test
@@ -3734,254 +3873,250 @@ proxy-groups:
   interval: 300
   tolerance: 50
   proxies:
-  - 🇺🇸 🗽美國CloudFlare节点丨yoyapai.com [5ms]
-  - 🇬🇧 GB-185.176.206.9-0145 [83ms]
-  - '🇫🇷 FR法國丨yoyapai.com (2) #2 [6ms]'
-  - 🇨🇦 CA加拿大丨yoyapai.com (8) [6ms]
-  - 🌐 ❓未知丨yoyapai.com (46) [6ms]
-  - 🇪🇸 ES-5.188.181.201-7520 [74ms]
-  - 🇩🇪 德国丨yoyapai.com [7ms]
-  - 🇨🇭 CH-178.94.213.9-0180 [98ms]
-  - 🇳🇱 NL-108.181.124.226-5298 [88ms]
-  - 🇮🇹 IT-57.131.27.21-0265 [99ms]
+  - 🇺🇸 US-185.230.230.18-0144 [2ms]
+  - 🇬🇧 GB-66.163.117.245-0539 [75ms]
+  - 🇨🇦 CA加拿大丨yoyapai.com (8) [2ms]
+  - 🇫🇷 法国丨yoyapai.com [2ms]
+  - 🇩🇪 德国丨yoyapai.com [3ms]
+  - 🌐 ❓未知丨yoyapai.com (45) [3ms]
+  - 🇪🇸 ES-5.188.181.201-5758 [78ms]
+  - 🇨🇭 CH-178.94.213.18-0486 [95ms]
+  - 🇳🇱 NL-109.201.152.181-0312 [82ms]
+  - 🇮🇹 IT-57.131.27.21-0305 [92ms]
+  - 🇸🇬 SG新加坡丨yoyapai.com (2) [2ms]
   - 🇹🇭 泰国丨yoyapai.com [22ms]
-  - 🇯🇵 JP日本丨yoyapai.com [107ms]
-  - 🇸🇬 SG新加坡丨yoyapai.com (2) [6ms]
-  - 🇦🇪 AE-151.241.19.36-0163 [90ms]
-  - 🇺🇦 UA-188.191.111.29-0148 [91ms]
-  - 🇫🇮 FI-107.149.35.18-0183 [110ms]
-  - 🇹🇼 TW-136.176.200.9-0189 [149ms]
-  - 🇭🇰 HK-151.247.44.9-0243 [208ms]
-  - 🇻🇳 VN越南丨yoyapai.com [6ms]
-  - '🇮🇷 IR伊朗丨yoyapai.com #2 [8ms]'
-  - 🇷🇺 俄羅斯丨yoyapai.com [90ms]
-  - 🇮🇸 IS-158.173.199.9-0526 [96ms]
-  - 🇲🇩 MD-158.173.196.73-0172 [101ms]
-  - 🇸🇪 SE-138.199.55.243-0267 [111ms]
-  - 🇦🇷 AR-89.40.166.9-0224 [153ms]
-  - 🇰🇷 KR-132.145.80.230-1117 [172ms]
-  - 🇿🇦 ZA-102.133.165.160-0313 [215ms]
-  - 🇹🇷 TR土耳其丨yoyapai.com [6ms]
-  - 🇬🇷 希腊丨yoyapai.com [15ms]
-  - 🇧🇪 BE-82.152.192.250-0150 [91ms]
-  - 🇪🇬 EG-87.83.235.9-0276 [94ms]
-  - 🇮🇪 IE-151.245.149.18-0218 [96ms]
-  - 🇨🇿 CZ-152.233.16.130-0207 [101ms]
-  - 🇦🇹 AT-152.53.1.57-0467 [105ms]
-  - 🇭🇷 HR-82.47.142.9-0187 [112ms]
-  - 🇵🇱 PL-178.95.224.9-0560 [113ms]
-  - 🇧🇬 BG-82.22.99.9-0471 [119ms]
-  - 🇧🇷 BR-103.14.27.77-0472 [119ms]
-  - 🇵🇹 PT-185.231.233.146-0277 [122ms]
-  - 🇮🇱 IL以色列丨yoyapai.com [131ms]
-  - 🇦🇺 AU-158.173.18.209-0263 [185ms]
-  - 🇲🇾 MY-152.233.3.33-0255 [227ms]
-  - 🇲🇽 墨西哥 [1081ms]
-  - 🇺🇸 US-172.111.38.143-0576 [5ms]
-  - 🇬🇧 GB-38.114.120.191-0510 [83ms]
-  - 🇫🇷 FR法國丨yoyapai.com (3) [6ms]
-  - 🇨🇦 CA加拿大丨yoyapai.com [6ms]
-  - 🌐 ❓未知丨yoyapai.com (41) [6ms]
-  - 🇪🇸 ES-5.188.181.201-5307 [74ms]
-  - 🇩🇪 德國丨yoyapai.com (2) [14ms]
-  - 🇨🇭 CH-186.190.215.60-0475 [100ms]
-  - 🇳🇱 NL-109.201.152.181-0213 [89ms]
-  - 🇮🇹 IT-202.50.253.27-0185 [101ms]
-  - 🇹🇭 TH-158.173.247.130-0305 [222ms]
-  - 🇯🇵 JP-168.110.63.247-5462 [152ms]
-  - 🇸🇬 SG-149.88.106.73-0259 [218ms]
-  - 🇦🇪 AE-151.241.19.29-0147 [93ms]
-  - 🇺🇦 UA-185.164.175.81-0167 [102ms]
-  - 🇫🇮 FI-213.176.92.148-0498 [118ms]
-  - 🇹🇼 TW-61.224.123.18-0593 [217ms]
-  - 🇭🇰 HK-156.245.232.239-5425 [209ms]
-  - 🇻🇳 VN-123.31.38.177-0329 [256ms]
-  - 🇮🇷 IR伊朗丨yoyapai.com [98ms]
-  - 🇷🇺 RU-130.49.189.158-0465 [121ms]
-  - 🇮🇸 IS-45.133.192.254-0321 [125ms]
-  - 🇲🇩 MD摩尔多瓦丨yoyapai.com [140ms]
-  - 🇸🇪 SE-45.159.13.9-0211 [115ms]
-  - 🇦🇷 AR-149.22.83.129-0311 [153ms]
-  - 🇰🇷 KR韩国 [672ms]
-  - 🇿🇦 ZA-102.37.156.224-0312 [216ms]
-  - 🇺🇸 US-172.111.38.69-0262 [5ms]
-  - 🇬🇧 GB-66.163.117.245-0511 [83ms]
-  - 🇫🇷 FR法國丨yoyapai.com (2) [6ms]
-  - 🇨🇦 CA加拿大丨yoyapai.com (14) [6ms]
-  - 🌐 ❓未知丨yoyapai.com (45) [7ms]
-  - 🇪🇸 ES-5.188.181.201-5309 [74ms]
-  - 🇩🇪 DE-151.242.31.162-0316 [89ms]
-  - 🇨🇭 CH_1|133KB/s [100ms]
-  - 🇳🇱 NL-89.222.112.197-0296 [91ms]
-  - 🇮🇹 IT意大利丨yoyapai.com (13) [102ms]
+  - 🇯🇵 JP日本丨yoyapai.com [108ms]
+  - 🇦🇪 AE-151.241.19.36-0220 [82ms]
+  - 🇹🇼 TW-136.176.200.9-0237 [150ms]
+  - 🇺🇦 UA-188.191.111.29-0221 [87ms]
+  - 🇲🇩 MD-158.173.196.82-0211 [90ms]
+  - 🇫🇮 FI-213.176.92.148-0519 [98ms]
+  - 🇰🇷 KR-158.247.253.243-5916 [180ms]
+  - 🇻🇳 VN越南丨yoyapai.com [2ms]
+  - '🇮🇷 IR伊朗丨yoyapai.com #2 [3ms]'
+  - 🇲🇽 MX-151.242.20.36-0659 [58ms]
+  - 🇷🇺 俄羅斯丨yoyapai.com [94ms]
+  - 🇸🇪 SE-45.159.13.9-0222 [107ms]
+  - 🇭🇰 HK-156.245.232.239-5826 [200ms]
+  - 🇿🇦 ZA-102.133.165.160-0615 [216ms]
+  - 🇹🇷 TR土耳其丨yoyapai.com [3ms]
+  - 🇬🇷 希腊丨yoyapai.com [8ms]
+  - 🇧🇪 BE-82.152.192.250-0174 [85ms]
+  - 🇪🇬 EG-87.83.235.9-0214 [89ms]
+  - 🇮🇪 IE-151.245.149.18-0229 [89ms]
+  - 🇮🇸 IS-158.173.199.9-0230 [90ms]
+  - 🇨🇿 CZ-152.233.16.130-0219 [99ms]
+  - 🇦🇹 AT-152.53.1.57-0477 [103ms]
+  - 🇭🇷 HR-82.47.142.9-0267 [106ms]
+  - 🇵🇱 PL-178.95.224.9-0232 [107ms]
+  - 🇵🇹 PT-185.231.233.146-0291 [110ms]
+  - 🇧🇬 BG-82.22.99.9-0244 [114ms]
+  - 🇧🇷 BR-103.14.27.77-0254 [115ms]
+  - 🇮🇱 IL以色列丨yoyapai.com [130ms]
+  - 🇦🇷 AR-89.40.166.9-0260 [160ms]
+  - 🇳🇿 NZ-151.241.36.9-0660 [183ms]
+  - 🇦🇺 AU-158.173.18.209-0259 [190ms]
+  - 🇲🇾 MY-152.233.3.33-0294 [224ms]
+  - 🇺🇸 US-23.154.136.113-0605 [2ms]
+  - 🇬🇧 GB-185.176.206.9-0285 [75ms]
+  - 🇨🇦 CA加拿大丨yoyapai.com (10) [2ms]
+  - 🇫🇷 FR法國丨yoyapai.com (3) [2ms]
+  - 🇩🇪 德國丨yoyapai.com (2) [9ms]
+  - 🌐 ❓未知丨yoyapai.com (41) [3ms]
+  - 🇪🇸 ES-5.188.181.201-5760 [78ms]
+  - 🇨🇭 CH-178.94.213.9-0190 [95ms]
+  - 🇳🇱 NL-108.181.122.170-0223 [85ms]
+  - 🇮🇹 IT-202.50.253.54-0206 [100ms]
+  - 🇸🇬 SG-149.88.106.74-0299 [218ms]
+  - 🇹🇭 TH_2|161KB/s [243ms]
+  - 🇯🇵 JP-168.110.63.247-1158 [157ms]
+  - 🇦🇪 AE-151.241.19.29-0205 [85ms]
+  - 🇹🇼 TW-136.176.200.18-5912 [150ms]
+  - 🇺🇦 UA-185.164.175.81-0272 [106ms]
+  - 🇲🇩 MD-158.173.196.73-0166 [90ms]
+  - 🇫🇮 FI-107.149.35.18-0235 [110ms]
+  - 🇰🇷 KR韩国 [357ms]
+  - 🇻🇳 VN-123.31.38.177-0613 [237ms]
+  - 🇮🇷 IR伊朗丨yoyapai.com [89ms]
+  - 🇲🇽 墨西哥 [633ms]
+  - 🇷🇺 RU-130.49.189.158-0476 [120ms]
+  - 🇸🇪 SE-138.199.55.243-0311 [107ms]
+  - 🇭🇰 HK-151.247.44.9-0269 [206ms]
+  - 🇿🇦 ZA-102.37.156.224-0614 [216ms]
+  - 🇺🇸 US-23.154.136.86-0284 [2ms]
+  - 🇬🇧 GB-149.7.16.30-0533 [75ms]
+  - 🇨🇦 CA加拿大丨yoyapai.com [2ms]
+  - '🇫🇷 FR法国丨yoyapai.com #2 [2ms]'
+  - 🇩🇪 DE-156.67.120.205-0571 [85ms]
+  - 🌐 ❓免費節點丨yoyapai.com [3ms]
+  - 🇪🇸 ES-5.188.181.201-5764 [79ms]
+  - 🇨🇭 CH-79.127.184.118-0340 [95ms]
+  - 🇳🇱 NL-217.217.212.36-0168 [86ms]
+  - 🇮🇹 IT-202.50.253.108-0554 [100ms]
 - name: ⚡ 低延迟优选
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇺🇸 🗽美國CloudFlare节点丨yoyapai.com [5ms]
-  - 🇺🇸 US-172.111.38.143-0576 [5ms]
-  - 🇺🇸 US-172.111.38.69-0262 [5ms]
-  - 🇺🇸 US-185.230.230.18-0182 [5ms]
-  - 🇹🇷 TR土耳其丨yoyapai.com [6ms]
-  - '🇫🇷 FR法國丨yoyapai.com (2) #2 [6ms]'
-  - 🇺🇸 US-172.111.38.72-0272 [6ms]
-  - 🇨🇦 CA加拿大丨yoyapai.com (8) [6ms]
-  - 🇺🇸 US-38.107.226.88-0275 [6ms]
-  - 🇺🇸 US美国丨yoyapai.com (4) [6ms]
-  - 🇺🇸 US美國丨yoyapai.com (10) [6ms]
-  - 🇫🇷 FR法國丨yoyapai.com (3) [6ms]
-  - 🇺🇸 US-45.86.51.18-0217 [6ms]
-  - 🇺🇸 US-23.154.136.86-0257 [6ms]
-  - 🇺🇸 US-142.202.49.107-0636 [6ms]
-  - 🇺🇸 US-23.154.136.130-0273 [6ms]
-  - 🇺🇸 US-67.220.95.130-0573 [6ms]
-  - 🇫🇷 FR法國丨yoyapai.com (2) [6ms]
-  - 🌐 ❓未知丨yoyapai.com (46) [6ms]
-  - 🇸🇬 SG新加坡丨yoyapai.com (2) [6ms]
-  - 🌐 ❓未知丨yoyapai.com (41) [6ms]
-  - 🇫🇷 法国丨yoyapai.com [6ms]
-  - 🇨🇦 CA加拿大丨yoyapai.com [6ms]
-  - 🇺🇸 US美國丨yoyapai.com (4) [6ms]
-  - 🇨🇦 CA加拿大丨yoyapai.com (14) [6ms]
-  - 🇨🇦 CA加拿大丨yoyapai.com (2) [6ms]
-  - 🇺🇸 US美國丨yoyapai.com (8) [6ms]
-  - 🇨🇦 CA加拿大丨yoyapai.com (4) [6ms]
-  - 🇻🇳 VN越南丨yoyapai.com [6ms]
-  - '🇺🇸 US美國丨yoyapai.com #3 [6ms]'
-- name: 🇺🇸 美国 · 137
+  - 🇺🇸 US-185.230.230.18-0144 [2ms]
+  - 🇺🇸 US-23.154.136.113-0605 [2ms]
+  - 🇺🇸 US-23.154.136.86-0284 [2ms]
+  - 🇺🇸 US-45.86.51.18-0153 [2ms]
+  - 🇨🇦 CA加拿大丨yoyapai.com (8) [2ms]
+  - 🇺🇸 US-23.154.136.130-0296 [2ms]
+  - 🇺🇸 US美國丨yoyapai.com (10) [2ms]
+  - 🇺🇸 US-172.111.38.170-0327 [2ms]
+  - 🇨🇦 CA加拿大丨yoyapai.com (10) [2ms]
+  - 🇫🇷 法国丨yoyapai.com [2ms]
+  - 🇫🇷 FR法國丨yoyapai.com (3) [2ms]
+  - 🇨🇦 CA加拿大丨yoyapai.com [2ms]
+  - 🇨🇦 加拿大丨yoyapai.com (2) [2ms]
+  - 🇺🇸 US美國丨yoyapai.com [2ms]
+  - 🇺🇸 US-172.111.38.72-0286 [2ms]
+  - 🇨🇦 CA加拿大丨yoyapai.com (11) [2ms]
+  - 🇺🇸 🗽美國CloudFlare节点丨yoyapai.com [2ms]
+  - 🇺🇸 US美国丨yoyapai.com (3) [2ms]
+  - 🇺🇸 US-172.111.38.143-0310 [2ms]
+  - 🇺🇸 US-172.111.38.69-0292 [2ms]
+  - 🇺🇸 US美國丨yoyapai.com (13) [2ms]
+  - 🇨🇦 CA加拿大丨yoyapai.com (4) [2ms]
+  - 🇨🇦 CA加拿大丨yoyapai.com (2) [2ms]
+  - 🇻🇳 VN越南丨yoyapai.com [2ms]
+  - 🇺🇸 US美国丨yoyapai.com (4) [2ms]
+  - '🇺🇸 US美國丨yoyapai.com #3 [2ms]'
+  - 🇺🇸 US美國丨yoyapai.com (9) [2ms]
+  - '🇫🇷 FR法国丨yoyapai.com #2 [2ms]'
+  - 🇺🇸 US美國丨yoyapai.com (4) [2ms]
+  - 🇨🇦 加拿大丨yoyapai.com [2ms]
+- name: 🇺🇸 美国 · 133
   type: select
   proxies:
-  - 🇺🇸 🗽美國CloudFlare节点丨yoyapai.com [5ms]
-  - 🇺🇸 US-172.111.38.143-0576 [5ms]
-  - 🇺🇸 US-172.111.38.69-0262 [5ms]
-  - 🇺🇸 US-185.230.230.18-0182 [5ms]
-  - 🇺🇸 US-172.111.38.72-0272 [6ms]
-  - 🇺🇸 US-38.107.226.88-0275 [6ms]
-  - 🇺🇸 US美国丨yoyapai.com (4) [6ms]
-  - 🇺🇸 US美國丨yoyapai.com (10) [6ms]
-  - 🇺🇸 US-45.86.51.18-0217 [6ms]
-  - 🇺🇸 US-23.154.136.86-0257 [6ms]
-  - 🇺🇸 US-142.202.49.107-0636 [6ms]
-  - 🇺🇸 US-23.154.136.130-0273 [6ms]
-  - 🇺🇸 US-67.220.95.130-0573 [6ms]
-  - 🇺🇸 US美國丨yoyapai.com (4) [6ms]
-  - 🇺🇸 US美國丨yoyapai.com (8) [6ms]
-  - '🇺🇸 US美國丨yoyapai.com #3 [6ms]'
-  - 🇺🇸 US美国丨yoyapai.com (3) [6ms]
-  - 🇺🇸 US美國丨yoyapai.com (2) [6ms]
-  - 🇺🇸 US美國丨yoyapai.com [7ms]
-  - 🇺🇸 US美國丨yoyapai.com (9) [7ms]
-  - 🇺🇸 US美國丨yoyapai.com (13) [7ms]
-  - 🇺🇸 US-38.107.226.107-0575 [7ms]
-  - 🇺🇸 US-38.107.226.111-0635 [9ms]
-  - 🇺🇸 US-169.197.141.139-0300 [11ms]
-  - 🇺🇸 US-66.163.123.20-0570 [11ms]
-  - 🇺🇸 US-67.220.85.149-0569 [11ms]
-  - 🇺🇸 US-38.91.100.216-0307 [11ms]
-  - 🇺🇸 US-169.197.141.52-0574 [11ms]
-  - 🇺🇸 US-138.197.89.234-0244 [11ms]
-  - 🇺🇸 US-38.91.101.204-0604 [11ms]
-  - 🇺🇸 US-216.106.183.96-0578 [11ms]
-  - 🇺🇸 US-38.91.100.114-0640 [12ms]
-  - 🇺🇸 US-193.151.163.18-0137 [12ms]
-  - 🇺🇸 US-198.98.53.130-5384 [12ms]
-  - 🇺🇸 US-169.197.141.74-0309 [12ms]
-  - 🇺🇸 US-67.220.85.175-0318 [12ms]
-  - '🇺🇸 美國丨yoyapai.com #2 [13ms]'
-  - 🇺🇸 US-169.197.141.57-0271 [13ms]
-  - 🇺🇸 US-152.233.17.98-0132 [17ms]
-  - 🇺🇸 US-152.233.17.88-0138 [18ms]
-  - '🇺🇸 US美國丨yoyapai.com (2) #3 [21ms]'
-  - 🇺🇸 US-15.204.247.206-5385 [21ms]
-  - 🇺🇸 US-38.128.66.160-0582 [22ms]
-  - 🇺🇸 US-67.220.73.211-0572 [22ms]
-  - 🇺🇸 US-216.106.178.169-0269 [22ms]
-  - 🇺🇸 US-38.64.138.103-0638 [23ms]
-  - 🇺🇸 US-162.251.61.109-0287 [23ms]
-  - 🇺🇸 US-38.128.66.32-0256 [23ms]
-  - 🇺🇸 US-38.64.138.196-0605 [23ms]
-  - 🇺🇸 US-38.128.66.47-0281 [23ms]
-  - 🇺🇸 US-38.64.138.25-0328 [23ms]
-  - 🇺🇸 US-149.40.57.138-0221 [23ms]
-  - 🇺🇸 US-162.251.60.45-0301 [23ms]
-  - 🇺🇸 US-162.251.61.239-0295 [24ms]
-  - 🇺🇸 US-38.128.66.211-0306 [24ms]
-  - 🇺🇸 US-67.220.71.124-0184 [25ms]
-  - 🇺🇸 US-207.210.125.36-0133 [25ms]
-  - 🇺🇸 US-67.220.71.29-0237 [25ms]
-  - 🇺🇸 US-216.106.178.224-0577 [25ms]
-  - 🇺🇸 US-67.220.71.53-0215 [25ms]
-  - 🇺🇸 US-40.27.216.9-0637 [26ms]
-  - 🇺🇸 US-176.116.32.18-0140 [26ms]
-  - 🇺🇸 US-149.40.57.133-0319 [26ms]
-  - 🇺🇸 US-62.169.132.209-0136 [26ms]
-  - 🇺🇸 US-193.151.160.18-0141 [26ms]
-  - 🇺🇸 US-193.151.160.9-0139 [26ms]
-  - 🇺🇸 US-38.91.107.188-0264 [27ms]
-  - 🇺🇸 US-67.220.74.86-0227 [27ms]
-  - 🇺🇸 US-38.110.1.135-0261 [27ms]
-  - 🇺🇸 US-162.251.62.38-0608 [27ms]
-  - 🇺🇸 US-38.91.107.244-0310 [27ms]
-  - 🇺🇸 US-162.251.62.31-0239 [27ms]
-  - 🇺🇸 US-169.197.140.160-0603 [27ms]
-  - 🇺🇸 US-38.64.138.108-0606 [27ms]
-  - 🇺🇸 US-199.189.85.67-0298 [28ms]
-  - 🇺🇸 US-23.108.41.71-0143 [29ms]
-  - 🇺🇸 US-142.214.215.218-0241 [29ms]
-  - 🇺🇸 US-149.40.57.134-0258 [29ms]
-  - 🇺🇸 US-162.211.120.107-0283 [30ms]
-  - 🇺🇸 US-173.232.182.90-0579 [31ms]
-  - 🇺🇸 US_15|155KB/s [31ms]
-  - 🇺🇸 US-67.220.74.193-0602 [31ms]
-  - 🇺🇸 US-84.20.27.183-0142 [31ms]
-  - 🇺🇸 US-38.68.134.94-0251 [31ms]
-  - 🇺🇸 US-167.88.62.68-0229 [31ms]
-  - 🇺🇸 US-216.122.186.18-0134 [31ms]
-  - 🇺🇸 US-38.68.134.29-0212 [31ms]
-  - 🇺🇸 US-172.111.36.105-0206 [32ms]
-  - 🇺🇸 US-167.88.62.69-0209 [32ms]
-  - 🇺🇸 US-38.121.43.38-0192 [32ms]
-  - 🇺🇸 US-38.121.43.231-0242 [32ms]
-  - 🇺🇸 US-172.111.36.189-0210 [32ms]
-  - 🇺🇸 US-38.121.43.181-0231 [32ms]
-  - 🇺🇸 US-92.113.194.9-0130 [32ms]
-  - 🇺🇸 US-172.111.36.151-0226 [32ms]
-  - 🇺🇸 US-38.22.17.129-0179 [32ms]
-  - 🇺🇸 US-167.88.63.15-0607 [32ms]
-  - 🇺🇸 US-68.67.199.108-0135 [32ms]
-  - 🇺🇸 US美國丨yoyapai.com (3) [33ms]
-  - 🇺🇸 US-208.110.83.234-0639 [34ms]
-  - 🇺🇸 美國丨yoyapai.com [39ms]
-  - 🇺🇸 US-66.163.114.236-0278 [43ms]
-  - 🇺🇸 US-67.220.70.102-0315 [51ms]
-  - 🇺🇸 US-95.215.201.18-0144 [51ms]
-  - 🇺🇸 US-173.244.56.6-0228 [53ms]
-  - 🇺🇸 US-173.244.56.9-0222 [54ms]
-  - 🇺🇸 US美国丨yoyapai.com (2) [57ms]
-  - 🇺🇸 US-158.173.6.9-0581 [59ms]
-  - 🇺🇸 US-137.184.89.151-0146 [60ms]
-  - 🇺🇸 US_16|151KB/s [61ms]
-  - 🇺🇸 US-169.197.142.68-0232 [63ms]
-  - 🇺🇸 US-45.86.49.9-0609 [63ms]
-  - 🇺🇸 US-185.116.172.18-0234 [67ms]
-  - 🇺🇸 US_2|188KB/s|R002-260618 [68ms]
-  - 🇺🇸 US-176.116.34.18-0151 [68ms]
-  - 🇺🇸 US-176.126.194.45-0601 [70ms]
-  - 🇺🇸 US_14|128KB/s [70ms]
-  - 🇺🇸 US-15.204.106.165-0270 [71ms]
-  - 🇺🇸 US-188.208.51.18-0230 [73ms]
-  - 🇺🇸 US_10|135KB/s [88ms]
-  - '🇺🇸 US美國丨yoyapai.com (2) #2 [92ms]'
-  - 🇺🇸 US_12|184KB/s [113ms]
-  - 🇺🇸 US_17|1.4MB/s [117ms]
-  - 🇺🇸 US美国丨yoyapai.com [162ms]
-  - 🇺🇸 US_1|149KB/s [222ms]
-  - 🇺🇸 US美國丨yoyapai.com (11) [249ms]
-  - 🇺🇸 US美國 [536ms]
-  - 🇺🇸 US美國丨yoyapai.com (7) [740ms]
-  - 🇺🇸 美國節點丨yoyapai.com [779ms]
+  - 🇺🇸 US-185.230.230.18-0144 [2ms]
+  - 🇺🇸 US-23.154.136.113-0605 [2ms]
+  - 🇺🇸 US-23.154.136.86-0284 [2ms]
+  - 🇺🇸 US-45.86.51.18-0153 [2ms]
+  - 🇺🇸 US-23.154.136.130-0296 [2ms]
+  - 🇺🇸 US美國丨yoyapai.com (10) [2ms]
+  - 🇺🇸 US-172.111.38.170-0327 [2ms]
+  - 🇺🇸 US美國丨yoyapai.com [2ms]
+  - 🇺🇸 US-172.111.38.72-0286 [2ms]
+  - 🇺🇸 🗽美國CloudFlare节点丨yoyapai.com [2ms]
+  - 🇺🇸 US美国丨yoyapai.com (3) [2ms]
+  - 🇺🇸 US-172.111.38.143-0310 [2ms]
+  - 🇺🇸 US-172.111.38.69-0292 [2ms]
+  - 🇺🇸 US美國丨yoyapai.com (13) [2ms]
+  - 🇺🇸 US美国丨yoyapai.com (4) [2ms]
+  - '🇺🇸 US美國丨yoyapai.com #3 [2ms]'
+  - 🇺🇸 US美國丨yoyapai.com (9) [2ms]
+  - 🇺🇸 US美國丨yoyapai.com (4) [2ms]
+  - 🇺🇸 US美國丨yoyapai.com (8) [3ms]
+  - 🇺🇸 US美國丨yoyapai.com (2) [3ms]
+  - 🇺🇸 US-15.204.247.206-5853 [3ms]
+  - 🇺🇸 US-38.107.226.107-0301 [3ms]
+  - 🇺🇸 US-138.197.89.234-0234 [7ms]
+  - 🇺🇸 US-193.151.163.18-0143 [7ms]
+  - 🇺🇸 US-38.91.100.216-0330 [7ms]
+  - 🇺🇸 US-216.106.183.96-0309 [7ms]
+  - 🇺🇸 US-38.91.101.225-0607 [7ms]
+  - 🇺🇸 US-169.197.141.52-0302 [8ms]
+  - 🇺🇸 US美國丨yoyapai.com (3) [8ms]
+  - 🇺🇸 US-172.111.38.94-0318 [8ms]
+  - '🇺🇸 美國丨yoyapai.com #2 [10ms]'
+  - 🇺🇸 US-23.175.145.172-0598 [12ms]
+  - 🇺🇸 US-152.233.17.98-0154 [14ms]
+  - 🇺🇸 US-152.233.17.88-0155 [14ms]
+  - 🇺🇸 US-62.169.132.9-0158 [15ms]
+  - 🇺🇸 US-149.40.57.134-0268 [15ms]
+  - 🇺🇸 US-149.40.57.133-0339 [16ms]
+  - 🇺🇸 US-23.175.145.21-0610 [16ms]
+  - '🇺🇸 US美國丨yoyapai.com (2) #3 [18ms]'
+  - 🇺🇸 US-38.128.66.32-0263 [18ms]
+  - 🇺🇸 US-216.106.178.169-0317 [19ms]
+  - 🇺🇸 US-162.251.60.45-0298 [19ms]
+  - 🇺🇸 US-38.64.138.119-0611 [19ms]
+  - 🇺🇸 US-40.27.216.63-1854 [19ms]
+  - 🇺🇸 US-216.106.178.224-0308 [20ms]
+  - 🇺🇸 US-40.27.216.9-0159 [20ms]
+  - 🇺🇸 US-62.169.132.209-0164 [21ms]
+  - 🇺🇸 US-40.27.216.45-0663 [21ms]
+  - 🇺🇸 US-207.210.125.36-0160 [21ms]
+  - 🇺🇸 US-176.116.32.18-0150 [22ms]
+  - 🇺🇸 US-157.254.251.18-0635 [22ms]
+  - 🇺🇸 US-67.220.71.124-0258 [22ms]
+  - 🇺🇸 US-67.220.71.53-0265 [22ms]
+  - 🇺🇸 US-40.27.216.54-1852 [22ms]
+  - 🇺🇸 US-149.40.57.138-0270 [23ms]
+  - 🇺🇸 US-162.251.62.31-0279 [27ms]
+  - 🇺🇸 US-193.151.160.18-0145 [27ms]
+  - 🇺🇸 US-38.91.107.244-0307 [27ms]
+  - 🇺🇸 US-38.110.1.135-0304 [27ms]
+  - 🇺🇸 US-162.251.62.38-0306 [27ms]
+  - 🇺🇸 US-67.220.74.86-0187 [27ms]
+  - 🇺🇸 US-193.151.160.9-0147 [27ms]
+  - 🇺🇸 US-38.91.107.188-0271 [28ms]
+  - 🇺🇸 US-216.106.182.85-0297 [28ms]
+  - 🇺🇸 US-142.214.215.218-0233 [29ms]
+  - 🇺🇸 US-176.116.35.18-0599 [30ms]
+  - 🇺🇸 US-23.108.41.71-0151 [30ms]
+  - 🇺🇸 US-38.68.134.94-0255 [31ms]
+  - 🇺🇸 US-167.88.62.68-0283 [31ms]
+  - 🇺🇸 US-167.88.62.69-0183 [31ms]
+  - 🇺🇸 US-38.68.134.29-0218 [32ms]
+  - 🇺🇸 US-68.67.199.108-0141 [32ms]
+  - 🇺🇸 US-68.67.199.171-0633 [32ms]
+  - 🇺🇸 US_15|155KB/s [32ms]
+  - 🇺🇸 US-167.88.63.15-0216 [32ms]
+  - 🇺🇸 US-172.111.36.189-0225 [32ms]
+  - 🇺🇸 US-38.121.43.231-0241 [32ms]
+  - 🇺🇸 US-172.111.36.151-0236 [33ms]
+  - 🇺🇸 US-172.111.36.105-0252 [33ms]
+  - 🇺🇸 US-216.122.186.18-0142 [33ms]
+  - 🇺🇸 US-68.67.199.225-0661 [33ms]
+  - 🇺🇸 US-38.121.43.181-0249 [33ms]
+  - 🇺🇸 US-38.121.43.38-0227 [33ms]
+  - 🇺🇸 US-38.22.17.129-0170 [33ms]
+  - 🇺🇸 US-84.20.27.183-0156 [35ms]
+  - 🇺🇸 US-92.113.194.9-0148 [36ms]
+  - 🇺🇸 US-76.9.109.45-0662 [39ms]
+  - 🇺🇸 US-66.163.114.236-0242 [39ms]
+  - 🇺🇸 US-76.9.109.63-0602 [40ms]
+  - 🇺🇸 US-76.9.109.18-0146 [42ms]
+  - 🇺🇸 美國丨yoyapai.com [49ms]
+  - 🇺🇸 US-67.220.70.102-0320 [52ms]
+  - 🇺🇸 US-95.215.201.18-0157 [52ms]
+  - 🇺🇸 US-173.244.56.6-0172 [54ms]
+  - 🇺🇸 US-173.244.56.9-0163 [54ms]
+  - 🇺🇸 US-84.20.18.99-0149 [56ms]
+  - 🇺🇸 US-158.173.4.209-0601 [57ms]
+  - 🇺🇸 US-158.173.6.9-0161 [60ms]
+  - 🇺🇸 US美国丨yoyapai.com (2) [60ms]
+  - 🇺🇸 US_14|128KB/s [60ms]
+  - 🇺🇸 US-179.255.132.69-5887 [60ms]
+  - 🇺🇸 US-45.86.50.9-0603 [61ms]
+  - 🇺🇸 US_16|151KB/s [62ms]
+  - 🇺🇸 US-176.126.194.45-0152 [62ms]
+  - 🇺🇸 US-45.86.49.9-0185 [63ms]
+  - 🇺🇸 US-169.197.142.68-0276 [64ms]
+  - 🇺🇸 US-137.184.89.151-0165 [64ms]
+  - 🇺🇸 US-188.208.51.18-0281 [65ms]
+  - 🇺🇸 US-167.88.61.163-0600 [66ms]
+  - 🇺🇸 US-185.122.130.9-0658 [67ms]
+  - 🇺🇸 US_2|188KB/s|R002-260618 [67ms]
+  - 🇺🇸 US-185.116.172.18-0257 [67ms]
+  - 🇺🇸 US-176.116.34.18-0186 [67ms]
+  - 🇺🇸 US-15.204.106.165-0290 [69ms]
+  - 🇺🇸 US_10|135KB/s [74ms]
+  - 🇺🇸 US-216.106.186.33-5924 [82ms]
+  - '🇺🇸 US美國丨yoyapai.com (2) #2 [91ms]'
+  - 🇺🇸 US_17|1.4MB/s [100ms]
+  - 🇺🇸 US_1|149KB/s [102ms]
+  - 🇺🇸 US_12|184KB/s [104ms]
+  - 🇺🇸 US美国丨yoyapai.com [138ms]
+  - 🇺🇸 US美國丨yoyapai.com (11) [253ms]
+  - 🇺🇸 US美國 [611ms]
+  - 🇺🇸 US美國丨yoyapai.com (7) [785ms]
+  - 🇺🇸 美國節點丨yoyapai.com [878ms]
   - 🇺🇸 US_3|589KB/s
   - 🇺🇸 US_4|289KB/s
   - 🇺🇸 US_5|370KB/s
@@ -3991,435 +4126,460 @@ proxy-groups:
   - 🇺🇸 US_11|164KB/s
   - 🇺🇸 US_13|135KB/s
   - DIRECT
-- name: 🇬🇧 英国 · 61
+- name: 🇬🇧 英国 · 62
   type: select
   proxies:
-  - 🇬🇧 GB-185.176.206.9-0145 [83ms]
-  - 🇬🇧 GB-38.114.120.191-0510 [83ms]
-  - 🇬🇧 GB-66.163.117.245-0511 [83ms]
-  - 🇬🇧 GB-172.99.190.64-0509 [83ms]
-  - 🇬🇧 GB-142.202.51.22-0322 [83ms]
-  - 🇬🇧 GB-149.7.16.30-0633 [83ms]
-  - 🇬🇧 GB-149.7.16.66-0508 [83ms]
-  - 🇬🇧 GB-198.244.201.129-0512 [83ms]
-  - 🇬🇧 GB-198.244.202.215-0308 [84ms]
-  - 🇬🇧 GB-38.114.120.221-0515 [84ms]
-  - 🇬🇧 GB-172.99.190.149-0600 [86ms]
-  - 🇬🇧 GB-172.99.190.13-0634 [86ms]
-  - 🇬🇧 GB-146.70.61.37-0236 [87ms]
-  - 🇬🇧 GB-82.153.62.163-0630 [91ms]
-  - 🇬🇧 GB-141.98.101.181-0517 [92ms]
-  - 🇬🇧 GB-141.98.101.179-0520 [93ms]
-  - 🇬🇧 GB-141.98.101.178-0518 [93ms]
-  - 🇬🇧 GB-141.98.101.182-0519 [94ms]
-  - 🇬🇧 GB-82.38.31.191-0154 [96ms]
-  - 🇬🇧 GB-82.38.31.202-0225 [97ms]
-  - 🇬🇧 GB-82.38.31.206-0191 [97ms]
-  - 🇬🇧 GB-82.38.31.179-0186 [97ms]
-  - 🇬🇧 GB-82.38.31.214-0202 [97ms]
-  - 🇬🇧 GB-82.38.31.208-0159 [98ms]
-  - 🇬🇧 GB-82.153.233.45-0235 [98ms]
-  - 🇬🇧 GB-82.38.31.193-0170 [98ms]
-  - 🇬🇧 GB-82.38.31.178-0554 [98ms]
-  - 🇬🇧 GB-82.38.31.180-0177 [99ms]
-  - 🇬🇧 GB-82.38.31.66-0291 [99ms]
-  - 🇬🇧 GB-82.38.31.194-0166 [99ms]
-  - 🇬🇧 GB-82.38.31.186-0156 [99ms]
-  - 🇬🇧 GB-82.38.31.218-5403 [99ms]
-  - 🇬🇧 GB-82.38.31.48-0279 [99ms]
-  - 🇬🇧 GB-82.38.31.189-0164 [99ms]
-  - 🇬🇧 GB-82.38.31.210-0188 [99ms]
-  - 🇬🇧 GB-82.38.31.212-0149 [100ms]
-  - 🇬🇧 GB-82.38.31.181-0193 [100ms]
-  - 🇬🇧 GB-82.38.31.187-0197 [100ms]
-  - 🇬🇧 GB-82.38.31.176-0326 [100ms]
-  - 🇬🇧 GB-82.38.31.199-0323 [100ms]
-  - 🇬🇧 GB-82.38.31.205-0158 [100ms]
-  - 🇬🇧 GB-82.38.31.162-0284 [100ms]
-  - 🇬🇧 GB-82.38.31.207-0176 [101ms]
-  - 🇬🇧 GB-82.38.31.192-5316 [101ms]
-  - 🇬🇧 GB-82.38.31.217-5333 [101ms]
-  - 🇬🇧 GB-82.38.31.184-0175 [101ms]
-  - 🇬🇧 GB-82.110.60.9-0198 [101ms]
-  - 🇬🇧 GB-82.38.31.47-0292 [102ms]
-  - 🇬🇧 GB-82.38.31.203-0157 [102ms]
-  - 🇬🇧 GB-82.38.31.46-0294 [102ms]
-  - 🇬🇧 GB-82.38.31.190-0169 [102ms]
-  - 🇬🇧 GB-178.83.185.156-0289 [102ms]
-  - 🇬🇧 GB-82.38.31.219-5404 [102ms]
-  - 🇬🇧 GB-82.38.31.201-0152 [102ms]
-  - 🇬🇧 GB-82.38.31.62-0288 [102ms]
-  - 🇬🇧 GB-82.38.31.35-0282 [103ms]
-  - 🇬🇧 GB-82.38.31.61-0293 [103ms]
-  - 🇬🇧 GB-82.38.31.216-0155 [104ms]
-  - 🇬🇧 GB-82.38.31.213-0190 [105ms]
-  - 🇬🇧 GB-82.38.31.49-0280 [106ms]
-  - 🇬🇧 GB_1|990KB/s [250ms]
+  - 🇬🇧 GB-66.163.117.245-0539 [75ms]
+  - 🇬🇧 GB-185.176.206.9-0285 [75ms]
+  - 🇬🇧 GB-149.7.16.30-0533 [75ms]
+  - 🇬🇧 GB-38.114.120.221-0543 [75ms]
+  - 🇬🇧 GB-158.173.134.9-0167 [76ms]
+  - 🇬🇧 GB-142.202.51.22-0300 [76ms]
+  - 🇬🇧 GB-149.7.16.66-0536 [76ms]
+  - 🇬🇧 GB-38.114.120.191-0538 [76ms]
+  - 🇬🇧 GB-198.244.201.129-0540 [76ms]
+  - 🇬🇧 GB-198.244.202.215-0325 [76ms]
+  - 🇬🇧 GB-172.99.190.13-0532 [77ms]
+  - 🇬🇧 GB-141.98.101.182-5778 [81ms]
+  - 🇬🇧 GB-141.98.101.181-0545 [82ms]
+  - 🇬🇧 GB-141.98.101.178-5779 [82ms]
+  - 🇬🇧 GB-141.98.101.179-5780 [82ms]
+  - 🇬🇧 GB-82.153.62.136-1853 [90ms]
+  - 🇬🇧 GB-82.153.62.81-0629 [90ms]
+  - 🇬🇧 GB-82.153.62.163-0191 [91ms]
+  - 🇬🇧 GB-82.153.62.190-0262 [91ms]
+  - 🇬🇧 GB-82.153.62.108-0171 [92ms]
+  - 🇬🇧 GB-82.38.31.187-0202 [93ms]
+  - 🇬🇧 GB-82.38.31.66-0328 [93ms]
+  - 🇬🇧 GB-82.38.31.202-0192 [93ms]
+  - 🇬🇧 GB-82.38.31.207-0579 [93ms]
+  - 🇬🇧 GB-82.38.31.190-5784 [93ms]
+  - 🇬🇧 GB-82.38.31.208-0228 [93ms]
+  - 🇬🇧 GB-82.38.31.46-0575 [93ms]
+  - 🇬🇧 GB-82.38.31.206-0195 [93ms]
+  - 🇬🇧 GB-82.38.31.176-5781 [94ms]
+  - 🇬🇧 GB-82.38.31.181-0184 [94ms]
+  - 🇬🇧 GB-82.38.31.184-0179 [96ms]
+  - 🇬🇧 GB-82.38.31.186-0178 [96ms]
+  - 🇬🇧 GB-82.38.31.189-0180 [96ms]
+  - 🇬🇧 GB-82.38.31.35-0332 [96ms]
+  - 🇬🇧 GB-82.38.31.192-0226 [96ms]
+  - 🇬🇧 GB-82.38.31.49-0319 [96ms]
+  - 🇬🇧 GB-82.38.31.199-5782 [97ms]
+  - 🇬🇧 GB-82.38.31.162-0326 [97ms]
+  - 🇬🇧 GB-82.153.233.45-0177 [98ms]
+  - 🇬🇧 GB-82.38.31.212-0196 [99ms]
+  - 🇬🇧 GB-82.38.31.48-0321 [99ms]
+  - 🇬🇧 GB-82.38.31.210-0193 [99ms]
+  - 🇬🇧 GB-82.38.31.180-0189 [100ms]
+  - 🇬🇧 GB-82.38.31.193-0188 [100ms]
+  - 🇬🇧 GB-82.38.31.218-5769 [100ms]
+  - 🇬🇧 GB-82.38.31.213-0582 [100ms]
+  - 🇬🇧 GB-82.38.31.61-0324 [100ms]
+  - 🇬🇧 GB-82.38.31.178-0583 [100ms]
+  - 🇬🇧 GB-82.38.31.219-5800 [100ms]
+  - 🇬🇧 GB-178.83.185.156-0335 [100ms]
+  - 🇬🇧 GB-82.38.31.201-0198 [100ms]
+  - 🇬🇧 GB-82.38.31.216-0204 [100ms]
+  - 🇬🇧 GB-82.38.31.191-0181 [102ms]
+  - 🇬🇧 GB-82.110.60.9-0209 [103ms]
+  - 🇬🇧 GB-82.38.31.217-0212 [103ms]
+  - 🇬🇧 GB-82.38.31.203-0194 [103ms]
+  - 🇬🇧 GB-82.38.31.205-0182 [103ms]
+  - 🇬🇧 GB-82.38.31.62-0322 [103ms]
+  - 🇬🇧 GB-82.38.31.214-0203 [103ms]
+  - 🇬🇧 GB-82.38.31.47-0315 [103ms]
+  - 🇬🇧 GB-82.38.31.194-0197 [108ms]
+  - 🇬🇧 GB_1|990KB/s [529ms]
   - DIRECT
-- name: 🇫🇷 法国 · 23
+- name: 🇨🇦 加拿大 · 25
   type: select
   proxies:
-  - '🇫🇷 FR法國丨yoyapai.com (2) #2 [6ms]'
-  - 🇫🇷 FR法國丨yoyapai.com (3) [6ms]
-  - 🇫🇷 FR法國丨yoyapai.com (2) [6ms]
-  - 🇫🇷 法国丨yoyapai.com [6ms]
-  - 🇫🇷 FR法国丨yoyapai.com [6ms]
-  - '🇫🇷 FR法国丨yoyapai.com #2 [7ms]'
-  - '🇫🇷 FR法國丨yoyapai.com #2 [7ms]'
-  - 🇫🇷 FR-23.162.152.22-0260 [89ms]
-  - 🇫🇷 FR-38.109.228.110-0503 [89ms]
-  - 🇫🇷 FR-167.17.64.27-0302 [89ms]
-  - 🇫🇷 FR-38.109.228.210-0501 [89ms]
-  - 🇫🇷 FR-167.17.64.175-0506 [89ms]
-  - 🇫🇷 FR-38.109.228.144-0500 [90ms]
-  - 🇫🇷 FR-172.99.189.142-0325 [90ms]
-  - 🇫🇷 FR-167.17.64.22-0274 [90ms]
-  - 🇫🇷 FR-167.17.64.128-0299 [90ms]
-  - 🇫🇷 FR-38.109.228.162-0499 [95ms]
-  - 🇫🇷 FR法國丨yoyapai.com (7) [102ms]
-  - 🇫🇷 FR法國丨yoyapai.com (5) [254ms]
-  - 🇫🇷 FR法國丨yoyapai.com [367ms]
-  - 🇫🇷 FR法國丨yoyapai.com (4) [396ms]
-  - 🇫🇷 FR法國丨yoyapai.com (6) [831ms]
+  - 🇨🇦 CA加拿大丨yoyapai.com (8) [2ms]
+  - 🇨🇦 CA加拿大丨yoyapai.com (10) [2ms]
+  - 🇨🇦 CA加拿大丨yoyapai.com [2ms]
+  - 🇨🇦 加拿大丨yoyapai.com (2) [2ms]
+  - 🇨🇦 CA加拿大丨yoyapai.com (11) [2ms]
+  - 🇨🇦 CA加拿大丨yoyapai.com (4) [2ms]
+  - 🇨🇦 CA加拿大丨yoyapai.com (2) [2ms]
+  - 🇨🇦 加拿大丨yoyapai.com [2ms]
+  - '🇨🇦 CA加拿大丨yoyapai.com #2 [3ms]'
+  - 🇨🇦 CA加拿大丨yoyapai.com (5) [3ms]
+  - 🇨🇦 加拿大丨yoyapai.com (3) [3ms]
+  - 🇨🇦 CA加拿大丨yoyapai.com (12) [3ms]
+  - 🇨🇦 CA加拿大丨yoyapai.com (6) [3ms]
+  - 🇨🇦 CA加拿大丨yoyapai.com (13) [3ms]
+  - 🇨🇦 CA加拿大丨yoyapai.com (9) [3ms]
+  - 🇨🇦 CA加拿大丨yoyapai.com (3) [4ms]
+  - 🇨🇦 CA加拿大丨yoyapai.com (14) [4ms]
+  - 🇨🇦 CA-51.222.12.127-0485 [15ms]
+  - 🇨🇦 CA-178.93.212.45-0626 [21ms]
+  - 🇨🇦 CA-178.93.212.72-0256 [21ms]
+  - 🇨🇦 CA-178.93.212.189-0162 [23ms]
+  - 🇨🇦 CA-178.93.212.171-1849 [23ms]
+  - 🇨🇦 CA-178.93.212.144-1851 [23ms]
+  - 🇨🇦 CA-137.184.174.93-5855 [24ms]
+  - 🇨🇦 CA加拿大 [332ms]
+  - DIRECT
+- name: 🇫🇷 法国 · 24
+  type: select
+  proxies:
+  - 🇫🇷 法国丨yoyapai.com [2ms]
+  - 🇫🇷 FR法國丨yoyapai.com (3) [2ms]
+  - '🇫🇷 FR法国丨yoyapai.com #2 [2ms]'
+  - 🇫🇷 FR法国丨yoyapai.com [3ms]
+  - 🇫🇷 FR法國丨yoyapai.com (2) [3ms]
+  - '🇫🇷 FR法國丨yoyapai.com (2) #2 [3ms]'
+  - '🇫🇷 FR法國丨yoyapai.com #2 [3ms]'
+  - 🇫🇷 FR-178.92.58.36-0173 [81ms]
+  - 🇫🇷 FR-38.109.228.110-0526 [84ms]
+  - 🇫🇷 FR-38.109.228.210-0524 [84ms]
+  - 🇫🇷 FR-167.17.64.22-0303 [84ms]
+  - 🇫🇷 FR-38.109.228.162-0522 [84ms]
+  - 🇫🇷 FR-167.17.64.175-0529 [84ms]
+  - 🇫🇷 FR-167.17.64.27-0527 [85ms]
+  - 🇫🇷 FR-172.99.189.142-0313 [85ms]
+  - 🇫🇷 FR-167.17.64.87-0520 [86ms]
+  - 🇫🇷 FR-23.162.152.22-0525 [90ms]
+  - 🇫🇷 FR-54.37.131.126-1156 [105ms]
+  - 🇫🇷 FR法國丨yoyapai.com (7) [122ms]
+  - 🇫🇷 FR法國丨yoyapai.com (5) [251ms]
+  - 🇫🇷 FR法國丨yoyapai.com (4) [402ms]
+  - 🇫🇷 FR法國丨yoyapai.com (6) [451ms]
+  - 🇫🇷 FR法國丨yoyapai.com [457ms]
   - 🇫🇷 FR_1|402KB/s
   - DIRECT
-- name: 🇨🇦 加拿大 · 22
+- name: 🇩🇪 德国 · 24
   type: select
   proxies:
-  - 🇨🇦 CA加拿大丨yoyapai.com (8) [6ms]
-  - 🇨🇦 CA加拿大丨yoyapai.com [6ms]
-  - 🇨🇦 CA加拿大丨yoyapai.com (14) [6ms]
-  - 🇨🇦 CA加拿大丨yoyapai.com (2) [6ms]
-  - 🇨🇦 CA加拿大丨yoyapai.com (4) [6ms]
-  - 🇨🇦 加拿大丨yoyapai.com [6ms]
-  - '🇨🇦 CA加拿大丨yoyapai.com #2 [6ms]'
-  - 🇨🇦 CA加拿大丨yoyapai.com (10) [6ms]
-  - 🇨🇦 CA加拿大丨yoyapai.com (5) [6ms]
-  - 🇨🇦 CA加拿大丨yoyapai.com (11) [7ms]
-  - 🇨🇦 CA加拿大丨yoyapai.com (12) [7ms]
-  - 🇨🇦 CA加拿大丨yoyapai.com (9) [7ms]
-  - 🇨🇦 加拿大丨yoyapai.com (2) [7ms]
-  - 🇨🇦 CA加拿大丨yoyapai.com (3) [7ms]
-  - 🇨🇦 CA加拿大丨yoyapai.com (13) [7ms]
-  - 🇨🇦 加拿大丨yoyapai.com (3) [7ms]
-  - 🇨🇦 CA加拿大丨yoyapai.com (6) [7ms]
-  - 🇨🇦 CA-51.79.85.185-0473 [19ms]
-  - 🇨🇦 CA-51.222.12.127-0474 [19ms]
-  - 🇨🇦 CA-178.93.212.189-0131 [26ms]
-  - 🇨🇦 CA-137.184.174.93-0249 [29ms]
-  - 🇨🇦 CA加拿大 [631ms]
+  - 🇩🇪 德国丨yoyapai.com [3ms]
+  - 🇩🇪 德國丨yoyapai.com (2) [9ms]
+  - 🇩🇪 DE-156.67.120.205-0571 [85ms]
+  - 🇩🇪 DE-185.176.204.18-0169 [88ms]
+  - 🇩🇪 DE-64.204.147.207-0657 [88ms]
+  - 🇩🇪 DE-151.242.31.36-0253 [88ms]
+  - 🇩🇪 DE-151.242.31.189-0656 [89ms]
+  - 🇩🇪 DE-151.242.31.144-0627 [89ms]
+  - 🇩🇪 DE-64.204.147.126-0628 [89ms]
+  - 🇩🇪 DE-151.242.31.153-0500 [89ms]
+  - 🇩🇪 DE-64.204.147.9-0248 [89ms]
+  - 🇩🇪 DE-64.204.147.99-1847 [89ms]
+  - 🇩🇪 DE-151.242.31.171-0505 [89ms]
+  - 🇩🇪 DE-64.204.147.225-0278 [90ms]
+  - 🇩🇪 DE-178.208.179.9-0247 [90ms]
+  - 🇩🇪 DE-62.60.217.179-1147 [91ms]
+  - 🇩🇪 DE-152.233.20.225-0331 [91ms]
+  - 🇩🇪 DE-64.204.147.117-0273 [91ms]
+  - 🇩🇪 DE-158.173.140.209-0246 [92ms]
+  - 🇩🇪 DE-64.204.147.153-0316 [93ms]
+  - 🇩🇪 DE-209.250.236.93-8207 [94ms]
+  - 🇩🇪 DE德国丨yoyapai.com (11) [101ms]
+  - 🇩🇪 DE德国丨yoyapai.com [102ms]
+  - 🇩🇪 DE-79.127.141.119-0511 [133ms]
   - DIRECT
 - name: 🌐 其他 · 18
   type: select
   proxies:
-  - 🌐 ❓未知丨yoyapai.com (46) [6ms]
-  - 🌐 ❓未知丨yoyapai.com (41) [6ms]
-  - 🌐 ❓未知丨yoyapai.com (45) [7ms]
-  - 🌐 ❓免費節點丨yoyapai.com [7ms]
-  - 🌐 ❓未知丨yoyapai.com (59) [7ms]
-  - 🌐 ❓未知丨yoyapai.com (62) [7ms]
-  - 🇰🇷 KR韩國丨yoyapai.com [8ms]
-  - 🌐 LK斯里兰卡丨yoyapai.com [17ms]
-  - 🇦🇪 阿拉伯联合酋长国丨yoyapai.com [92ms]
-  - 🌐 ❓未知丨yoyapai.com (5) [104ms]
-  - 🌐 ❓未知丨yoyapai.com (2) [105ms]
-  - 🌐 ❓未知丨yoyapai.com (51) [110ms]
-  - 🌐 ❓未知丨yoyapai.com (4) [113ms]
-  - 🌐 ❓未知丨yoyapai.com (63) [207ms]
-  - 🌐 ❓Other_4|353KB/s [247ms]
+  - 🌐 ❓未知丨yoyapai.com (45) [3ms]
+  - 🌐 ❓未知丨yoyapai.com (41) [3ms]
+  - 🌐 ❓免費節點丨yoyapai.com [3ms]
+  - 🌐 ❓未知丨yoyapai.com (46) [3ms]
+  - 🌐 ❓未知丨yoyapai.com (62) [4ms]
+  - 🇰🇷 KR韩國丨yoyapai.com [4ms]
+  - 🌐 ❓未知丨yoyapai.com (59) [4ms]
+  - 🌐 LK斯里兰卡丨yoyapai.com [5ms]
+  - 🇦🇪 阿拉伯联合酋长国丨yoyapai.com [88ms]
+  - 🌐 ❓未知丨yoyapai.com (4) [101ms]
+  - 🌐 ❓未知丨yoyapai.com (2) [102ms]
+  - 🌐 ❓未知丨yoyapai.com (5) [102ms]
+  - 🌐 ❓未知丨yoyapai.com (51) [134ms]
+  - 🌐 ❓Other_4|353KB/s [223ms]
+  - 🌐 ❓未知丨yoyapai.com (63) [247ms]
   - 🌐 ❓Other_1|187KB/s
   - 🌐 ❓Other_2|425KB/s
   - 🌐 ❓Other_3|158KB/s
   - DIRECT
-- name: 🇪🇸 西班牙 · 18
+- name: 🇪🇸 西班牙 · 16
   type: select
   proxies:
-  - 🇪🇸 ES-5.188.181.201-7520 [74ms]
-  - 🇪🇸 ES-5.188.181.201-5307 [74ms]
-  - 🇪🇸 ES-5.188.181.201-5309 [74ms]
-  - 🇪🇸 ES-5.188.181.201-5311 [74ms]
-  - 🇪🇸 ES-5.188.181.201-5310 [74ms]
-  - 🇪🇸 ES-5.188.181.201-5312 [74ms]
-  - 🇪🇸 ES-5.188.181.201-5301 [74ms]
-  - 🇪🇸 ES-5.188.181.201-5303 [74ms]
-  - 🇪🇸 ES-5.188.181.201-5304 [74ms]
-  - 🇪🇸 ES-5.188.181.201-5305 [74ms]
-  - 🇪🇸 ES-5.188.181.201-5302 [87ms]
-  - 🇪🇸 ES-93.177.115.9-0205 [96ms]
-  - 🇪🇸 ES-93.177.115.18-0631 [96ms]
-  - 🇪🇸 ES-93.177.115.45-0632 [96ms]
-  - 🇪🇸 ES-93.177.115.81-0324 [96ms]
-  - 🇪🇸 ES西班牙丨yoyapai.com [107ms]
-  - 🇪🇸 ES-108.181.121.170-0304 [109ms]
-  - 🇪🇸 ES西班牙丨yoyapai.com (2) [151ms]
+  - 🇪🇸 ES-5.188.181.201-5758 [78ms]
+  - 🇪🇸 ES-5.188.181.201-5760 [78ms]
+  - 🇪🇸 ES-5.188.181.201-5764 [79ms]
+  - 🇪🇸 ES-5.188.181.201-5767 [79ms]
+  - 🇪🇸 ES-5.188.181.201-5765 [79ms]
+  - 🇪🇸 ES-5.188.181.201-5759 [79ms]
+  - 🇪🇸 ES-5.188.181.201-5761 [79ms]
+  - 🇪🇸 ES-5.188.181.201-5888 [79ms]
+  - 🇪🇸 ES-5.188.181.201-7997 [79ms]
+  - 🇪🇸 ES-93.177.115.81-0515 [91ms]
+  - 🇪🇸 ES-93.177.115.45-0513 [92ms]
+  - 🇪🇸 ES-93.177.115.9-0261 [97ms]
+  - 🇪🇸 ES-93.177.115.18-0514 [97ms]
+  - 🇪🇸 ES西班牙丨yoyapai.com [108ms]
+  - 🇪🇸 ES-108.181.121.170-0337 [110ms]
+  - 🇪🇸 ES西班牙丨yoyapai.com (2) [142ms]
   - DIRECT
-- name: 🇩🇪 德国 · 16
+- name: 🇨🇭 瑞士 · 14
   type: select
   proxies:
-  - 🇩🇪 德国丨yoyapai.com [7ms]
-  - 🇩🇪 德國丨yoyapai.com (2) [14ms]
-  - 🇩🇪 DE-151.242.31.162-0316 [89ms]
-  - 🇩🇪 DE-185.176.204.18-0195 [89ms]
-  - 🇩🇪 DE-64.204.147.117-0488 [89ms]
-  - 🇩🇪 DE-151.242.31.171-0320 [91ms]
-  - 🇩🇪 DE-178.208.179.9-0487 [91ms]
-  - 🇩🇪 DE-156.67.120.205-0543 [91ms]
-  - 🇩🇪 DE-64.204.147.9-0489 [91ms]
-  - 🇩🇪 DE-158.173.140.209-0220 [91ms]
-  - 🇩🇪 DE-209.250.236.93-7730 [94ms]
-  - 🇩🇪 DE-64.204.147.225-0486 [97ms]
-  - 🇩🇪 DE-152.233.20.225-0285 [97ms]
-  - 🇩🇪 DE德国丨yoyapai.com [102ms]
-  - 🇩🇪 DE德国丨yoyapai.com (11) [114ms]
-  - 🇩🇪 DE-79.127.141.119-0491 [240ms]
+  - 🇨🇭 CH-178.94.213.18-0486 [95ms]
+  - 🇨🇭 CH-178.94.213.9-0190 [95ms]
+  - 🇨🇭 CH-79.127.184.118-0340 [95ms]
+  - 🇨🇭 CH-79.127.184.104-0498 [97ms]
+  - 🇨🇭 CH-79.127.184.75-0496 [98ms]
+  - 🇨🇭 CH_1|133KB/s [98ms]
+  - 🇨🇭 CH-23.166.88.63-0275 [99ms]
+  - 🇨🇭 CH-186.190.215.171-0334 [99ms]
+  - 🇨🇭 CH-23.166.88.147-0338 [99ms]
+  - 🇨🇭 CH-23.166.88.65-0336 [100ms]
+  - 🇨🇭 CH-186.190.215.60-0488 [100ms]
+  - 🇨🇭 CH-186.190.215.207-0323 [101ms]
+  - 🇨🇭 CH-23.166.88.127-0251 [101ms]
+  - 🇨🇭 CH-186.190.215.177-0333 [101ms]
   - DIRECT
-- name: 🇨🇭 瑞士 · 12
+- name: 🇳🇱 荷兰 · 13
   type: select
   proxies:
-  - 🇨🇭 CH-178.94.213.9-0180 [98ms]
-  - 🇨🇭 CH-186.190.215.60-0475 [100ms]
-  - 🇨🇭 CH_1|133KB/s [100ms]
-  - 🇨🇭 CH-186.190.215.177-0476 [100ms]
-  - 🇨🇭 CH-186.190.215.207-0482 [101ms]
-  - 🇨🇭 CH-79.127.184.118-0314 [101ms]
-  - 🇨🇭 CH-23.166.88.127-0223 [102ms]
-  - 🇨🇭 CH-23.166.88.65-0286 [103ms]
-  - 🇨🇭 CH-79.127.184.104-0484 [104ms]
-  - 🇨🇭 CH-23.166.88.147-0290 [108ms]
-  - 🇨🇭 CH-79.127.184.75-2464 [109ms]
-  - 🇨🇭 CH-23.166.88.63-0246 [109ms]
+  - 🇳🇱 NL-109.201.152.181-0312 [82ms]
+  - 🇳🇱 NL-108.181.122.170-0223 [85ms]
+  - 🇳🇱 NL-217.217.212.36-0168 [86ms]
+  - 🇳🇱 NL-89.222.112.197-0329 [86ms]
+  - 🇳🇱 NL-108.181.124.226-5756 [87ms]
+  - 🇳🇱 NL-95.155.131.99-0208 [93ms]
+  - 🇳🇱 NL-193.29.139.223-0201 [94ms]
+  - 🇳🇱 NL荷兰丨yoyapai.com (3) [96ms]
+  - 🇳🇱 NL-193.29.139.198-0224 [96ms]
+  - 🇳🇱 NL-193.29.139.147-0199 [99ms]
+  - 🇳🇱 NL-193.29.139.168-0176 [100ms]
+  - 🇳🇱 NL荷兰丨yoyapai.com [101ms]
+  - 🇳🇱 NL-78.142.194.98-5892 [129ms]
   - DIRECT
-- name: 🇳🇱 荷兰 · 11
+- name: 🇮🇹 意大利 · 13
   type: select
   proxies:
-  - 🇳🇱 NL-108.181.124.226-5298 [88ms]
-  - 🇳🇱 NL-109.201.152.181-0213 [89ms]
-  - 🇳🇱 NL-89.222.112.197-0296 [91ms]
-  - 🇳🇱 NL-108.181.122.170-0194 [92ms]
-  - 🇳🇱 NL-95.155.131.99-0303 [92ms]
-  - 🇳🇱 NL-193.29.139.198-0204 [97ms]
-  - 🇳🇱 NL-193.29.139.223-0162 [99ms]
-  - 🇳🇱 NL-193.29.139.168-0153 [100ms]
-  - 🇳🇱 NL-193.29.139.147-0196 [101ms]
-  - 🇳🇱 NL荷兰丨yoyapai.com [102ms]
-  - 🇳🇱 NL荷兰丨yoyapai.com (3) [125ms]
-  - DIRECT
-- name: 🇮🇹 意大利 · 9
-  type: select
-  proxies:
-  - 🇮🇹 IT-57.131.27.21-0265 [99ms]
-  - 🇮🇹 IT-202.50.253.27-0185 [101ms]
+  - 🇮🇹 IT-57.131.27.21-0305 [92ms]
+  - 🇮🇹 IT-202.50.253.54-0206 [100ms]
+  - 🇮🇹 IT-202.50.253.108-0554 [100ms]
+  - 🇮🇹 IT意大利丨yoyapai.com (8) [102ms]
   - 🇮🇹 IT意大利丨yoyapai.com (13) [102ms]
-  - 🇮🇹 IT意大利丨yoyapai.com (7) [102ms]
-  - 🇮🇹 IT意大利丨yoyapai.com [102ms]
-  - 🇮🇹 IT-202.50.253.119-0208 [102ms]
+  - 🇮🇹 IT-202.50.253.119-0250 [102ms]
+  - 🇮🇹 IT-202.50.253.27-0288 [102ms]
+  - 🇮🇹 IT-202.50.253.45-0213 [102ms]
   - 🇮🇹 IT意大利丨yoyapai.com (2) [102ms]
-  - 🇮🇹 IT-202.50.253.45-0201 [103ms]
-  - 🇮🇹 IT意大利丨yoyapai.com (8) [105ms]
+  - 🇮🇹 IT-202.50.253.128-0245 [102ms]
+  - 🇮🇹 IT意大利丨yoyapai.com (7) [103ms]
+  - 🇮🇹 IT意大利丨yoyapai.com [103ms]
+  - 🇮🇹 IT-202.50.253.18-0630 [103ms]
   - DIRECT
-- name: 🇹🇭 泰国 · 8
+- name: 🇸🇬 新加坡 · 8
+  type: select
+  proxies:
+  - 🇸🇬 SG新加坡丨yoyapai.com (2) [2ms]
+  - 🇸🇬 SG-149.88.106.74-0299 [218ms]
+  - 🇸🇬 SG-149.88.107.47-0287 [219ms]
+  - 🇸🇬 SG新加坡丨yoyapai.com [219ms]
+  - 🇸🇬 SG-149.88.106.73-0289 [219ms]
+  - 🇸🇬 SG-149.88.107.74-0264 [219ms]
+  - 🇸🇬 SG-158.173.142.9-0277 [219ms]
+  - 🇸🇬 SG-8.222.172.146-1148 [220ms]
+  - DIRECT
+- name: 🇹🇭 泰国 · 7
   type: select
   proxies:
   - 🇹🇭 泰国丨yoyapai.com [22ms]
-  - 🇹🇭 TH-158.173.247.130-0305 [222ms]
-  - 🇹🇭 TH_2|161KB/s [248ms]
-  - 🇹🇭 Thailand泰国丨yoyapai.com [255ms]
-  - 🇹🇭 TH_1|267KB/s [272ms]
-  - 🇹🇭 TH泰國丨yoyapai.com (2) [763ms]
-  - 🇹🇭 TH泰国 [768ms]
-  - 🇹🇭 TH泰國丨yoyapai.com [771ms]
+  - 🇹🇭 TH_2|161KB/s [243ms]
+  - 🇹🇭 TH_1|267KB/s [247ms]
+  - 🇹🇭 Thailand泰国丨yoyapai.com [257ms]
+  - 🇹🇭 TH泰國丨yoyapai.com (2) [860ms]
+  - 🇹🇭 TH泰国 [866ms]
+  - 🇹🇭 TH泰國丨yoyapai.com [869ms]
   - DIRECT
-- name: 🇯🇵 日本 · 8
+- name: 🇯🇵 日本 · 7
   type: select
   proxies:
-  - 🇯🇵 JP日本丨yoyapai.com [107ms]
-  - 🇯🇵 JP-168.110.63.247-5462 [152ms]
-  - 🇯🇵 JP日本丨yoyapai.com (4) [152ms]
-  - 🇯🇵 JP-163.8.44.9-0238 [162ms]
-  - 🇯🇵 JP-18.179.6.184-5357 [169ms]
-  - 🇯🇵 JP-94.177.131.173-0253 [188ms]
-  - 🇯🇵 JP-84.247.155.196-5362 [213ms]
-  - 🇯🇵 JP-84.247.155.196-5363 [217ms]
+  - 🇯🇵 JP日本丨yoyapai.com [108ms]
+  - 🇯🇵 JP-168.110.63.247-1158 [157ms]
+  - 🇯🇵 JP日本丨yoyapai.com (4) [158ms]
+  - 🇯🇵 JP-163.8.44.9-0240 [170ms]
+  - 🇯🇵 JP-94.177.131.173-0280 [189ms]
+  - 🇯🇵 JP-84.247.155.196-5905 [208ms]
+  - 🇯🇵 JP-84.247.155.196-5906 [211ms]
   - DIRECT
-- name: 🇸🇬 新加坡 · 7
+- name: 🇦🇪 阿联酋 · 4
   type: select
   proxies:
-  - 🇸🇬 SG新加坡丨yoyapai.com (2) [6ms]
-  - 🇸🇬 SG-149.88.106.73-0259 [218ms]
-  - 🇸🇬 SG-158.173.142.9-1416 [218ms]
-  - 🇸🇬 SG-149.88.107.47-0268 [218ms]
-  - 🇸🇬 SG-149.88.107.74-0248 [219ms]
-  - 🇸🇬 SG新加坡丨yoyapai.com [220ms]
-  - 🇸🇬 SG-149.88.106.74-0266 [222ms]
+  - 🇦🇪 AE-151.241.19.36-0220 [82ms]
+  - 🇦🇪 AE-151.241.19.29-0205 [85ms]
+  - 🇦🇪 AE-151.247.88.27-0590 [113ms]
+  - 🇦🇪 AE阿联酋丨yoyapai.com [431ms]
   - DIRECT
-- name: 🇦🇪 阿联酋 · 3
+- name: 🇹🇼 台湾 · 4
   type: select
   proxies:
-  - 🇦🇪 AE-151.241.19.36-0163 [90ms]
-  - 🇦🇪 AE-151.241.19.29-0147 [93ms]
-  - 🇦🇪 AE阿联酋丨yoyapai.com [210ms]
+  - 🇹🇼 TW-136.176.200.9-0237 [150ms]
+  - 🇹🇼 TW-136.176.200.18-5912 [150ms]
+  - 🇹🇼 TW_1|135KB/s|M001-260618 [240ms]
+  - 🇹🇼 TW-61.224.99.240-0619 [402ms]
   - DIRECT
 - name: 🇺🇦 乌克兰 · 3
   type: select
   proxies:
-  - 🇺🇦 UA-188.191.111.29-0148 [91ms]
-  - 🇺🇦 UA-185.164.175.81-0167 [102ms]
-  - 🇺🇦 UA-178.94.237.9-0199 [123ms]
+  - 🇺🇦 UA-188.191.111.29-0221 [87ms]
+  - 🇺🇦 UA-185.164.175.81-0272 [106ms]
+  - 🇺🇦 UA-178.94.237.9-0239 [121ms]
+  - DIRECT
+- name: 🇲🇩 摩尔多瓦 · 3
+  type: select
+  proxies:
+  - 🇲🇩 MD-158.173.196.82-0211 [90ms]
+  - 🇲🇩 MD-158.173.196.73-0166 [90ms]
+  - 🇲🇩 MD摩尔多瓦丨yoyapai.com [127ms]
   - DIRECT
 - name: 🇫🇮 芬兰 · 3
   type: select
   proxies:
-  - 🇫🇮 FI-107.149.35.18-0183 [110ms]
-  - 🇫🇮 FI-213.176.92.148-0498 [118ms]
-  - 🇫🇮 FI芬兰丨yoyapai.com [196ms]
+  - 🇫🇮 FI-213.176.92.148-0519 [98ms]
+  - 🇫🇮 FI-107.149.35.18-0235 [110ms]
+  - 🇫🇮 FI芬兰丨yoyapai.com [237ms]
   - DIRECT
-- name: 🇹🇼 台湾 · 3
+- name: 🇰🇷 韩国 · 3
   type: select
   proxies:
-  - 🇹🇼 TW-136.176.200.9-0189 [149ms]
-  - 🇹🇼 TW-61.224.123.18-0593 [217ms]
-  - 🇹🇼 TW_1|135KB/s|M001-260618 [221ms]
-  - DIRECT
-- name: 🇭🇰 香港 · 3
-  type: select
-  proxies:
-  - 🇭🇰 HK-151.247.44.9-0243 [208ms]
-  - 🇭🇰 HK-156.245.232.239-5425 [209ms]
-  - 🇭🇰 HK-38.207.142.92-0522 [761ms]
+  - 🇰🇷 KR-158.247.253.243-5916 [180ms]
+  - 🇰🇷 KR韩国 [357ms]
+  - 🇰🇷 KR-132.145.80.230-1144 [2243ms]
   - DIRECT
 - name: 🇻🇳 越南 · 2
   type: select
   proxies:
-  - 🇻🇳 VN越南丨yoyapai.com [6ms]
-  - 🇻🇳 VN-123.31.38.177-0329 [256ms]
+  - 🇻🇳 VN越南丨yoyapai.com [2ms]
+  - 🇻🇳 VN-123.31.38.177-0613 [237ms]
   - DIRECT
 - name: 🇮🇷 伊朗 · 2
   type: select
   proxies:
-  - '🇮🇷 IR伊朗丨yoyapai.com #2 [8ms]'
-  - 🇮🇷 IR伊朗丨yoyapai.com [98ms]
+  - '🇮🇷 IR伊朗丨yoyapai.com #2 [3ms]'
+  - 🇮🇷 IR伊朗丨yoyapai.com [89ms]
+  - DIRECT
+- name: 🇲🇽 墨西哥 · 2
+  type: select
+  proxies:
+  - 🇲🇽 MX-151.242.20.36-0659 [58ms]
+  - 🇲🇽 墨西哥 [633ms]
   - DIRECT
 - name: 🇷🇺 俄罗斯 · 2
   type: select
   proxies:
-  - 🇷🇺 俄羅斯丨yoyapai.com [90ms]
-  - 🇷🇺 RU-130.49.189.158-0465 [121ms]
-  - DIRECT
-- name: 🇮🇸 冰岛 · 2
-  type: select
-  proxies:
-  - 🇮🇸 IS-158.173.199.9-0526 [96ms]
-  - 🇮🇸 IS-45.133.192.254-0321 [125ms]
-  - DIRECT
-- name: 🇲🇩 摩尔多瓦 · 2
-  type: select
-  proxies:
-  - 🇲🇩 MD-158.173.196.73-0172 [101ms]
-  - 🇲🇩 MD摩尔多瓦丨yoyapai.com [140ms]
+  - 🇷🇺 俄羅斯丨yoyapai.com [94ms]
+  - 🇷🇺 RU-130.49.189.158-0476 [120ms]
   - DIRECT
 - name: 🇸🇪 瑞典 · 2
   type: select
   proxies:
-  - 🇸🇪 SE-138.199.55.243-0267 [111ms]
-  - 🇸🇪 SE-45.159.13.9-0211 [115ms]
+  - 🇸🇪 SE-45.159.13.9-0222 [107ms]
+  - 🇸🇪 SE-138.199.55.243-0311 [107ms]
   - DIRECT
-- name: 🇦🇷 阿根廷 · 2
+- name: 🇭🇰 香港 · 2
   type: select
   proxies:
-  - 🇦🇷 AR-89.40.166.9-0224 [153ms]
-  - 🇦🇷 AR-149.22.83.129-0311 [153ms]
-  - DIRECT
-- name: 🇰🇷 韩国 · 2
-  type: select
-  proxies:
-  - 🇰🇷 KR-132.145.80.230-1117 [172ms]
-  - 🇰🇷 KR韩国 [672ms]
+  - 🇭🇰 HK-156.245.232.239-5826 [200ms]
+  - 🇭🇰 HK-151.247.44.9-0269 [206ms]
   - DIRECT
 - name: 🇿🇦 南非 · 2
   type: select
   proxies:
-  - 🇿🇦 ZA-102.133.165.160-0313 [215ms]
-  - 🇿🇦 ZA-102.37.156.224-0312 [216ms]
+  - 🇿🇦 ZA-102.133.165.160-0615 [216ms]
+  - 🇿🇦 ZA-102.37.156.224-0614 [216ms]
   - DIRECT
 - name: 🇹🇷 土耳其 · 1
   type: select
   proxies:
-  - 🇹🇷 TR土耳其丨yoyapai.com [6ms]
+  - 🇹🇷 TR土耳其丨yoyapai.com [3ms]
   - DIRECT
 - name: 🇬🇷 希腊 · 1
   type: select
   proxies:
-  - 🇬🇷 希腊丨yoyapai.com [15ms]
+  - 🇬🇷 希腊丨yoyapai.com [8ms]
   - DIRECT
 - name: 🇧🇪 比利时 · 1
   type: select
   proxies:
-  - 🇧🇪 BE-82.152.192.250-0150 [91ms]
+  - 🇧🇪 BE-82.152.192.250-0174 [85ms]
   - DIRECT
 - name: 🇪🇬 埃及 · 1
   type: select
   proxies:
-  - 🇪🇬 EG-87.83.235.9-0276 [94ms]
+  - 🇪🇬 EG-87.83.235.9-0214 [89ms]
   - DIRECT
 - name: 🇮🇪 爱尔兰 · 1
   type: select
   proxies:
-  - 🇮🇪 IE-151.245.149.18-0218 [96ms]
+  - 🇮🇪 IE-151.245.149.18-0229 [89ms]
+  - DIRECT
+- name: 🇮🇸 冰岛 · 1
+  type: select
+  proxies:
+  - 🇮🇸 IS-158.173.199.9-0230 [90ms]
   - DIRECT
 - name: 🇨🇿 捷克 · 1
   type: select
   proxies:
-  - 🇨🇿 CZ-152.233.16.130-0207 [101ms]
+  - 🇨🇿 CZ-152.233.16.130-0219 [99ms]
   - DIRECT
 - name: 🇦🇹 奥地利 · 1
   type: select
   proxies:
-  - 🇦🇹 AT-152.53.1.57-0467 [105ms]
+  - 🇦🇹 AT-152.53.1.57-0477 [103ms]
   - DIRECT
 - name: 🇭🇷 克罗地亚 · 1
   type: select
   proxies:
-  - 🇭🇷 HR-82.47.142.9-0187 [112ms]
+  - 🇭🇷 HR-82.47.142.9-0267 [106ms]
   - DIRECT
 - name: 🇵🇱 波兰 · 1
   type: select
   proxies:
-  - 🇵🇱 PL-178.95.224.9-0560 [113ms]
-  - DIRECT
-- name: 🇧🇬 保加利亚 · 1
-  type: select
-  proxies:
-  - 🇧🇬 BG-82.22.99.9-0471 [119ms]
-  - DIRECT
-- name: 🇧🇷 巴西 · 1
-  type: select
-  proxies:
-  - 🇧🇷 BR-103.14.27.77-0472 [119ms]
+  - 🇵🇱 PL-178.95.224.9-0232 [107ms]
   - DIRECT
 - name: 🇵🇹 葡萄牙 · 1
   type: select
   proxies:
-  - 🇵🇹 PT-185.231.233.146-0277 [122ms]
+  - 🇵🇹 PT-185.231.233.146-0291 [110ms]
+  - DIRECT
+- name: 🇧🇬 保加利亚 · 1
+  type: select
+  proxies:
+  - 🇧🇬 BG-82.22.99.9-0244 [114ms]
+  - DIRECT
+- name: 🇧🇷 巴西 · 1
+  type: select
+  proxies:
+  - 🇧🇷 BR-103.14.27.77-0254 [115ms]
   - DIRECT
 - name: 🇮🇱 以色列 · 1
   type: select
   proxies:
-  - 🇮🇱 IL以色列丨yoyapai.com [131ms]
+  - 🇮🇱 IL以色列丨yoyapai.com [130ms]
+  - DIRECT
+- name: 🇦🇷 阿根廷 · 1
+  type: select
+  proxies:
+  - 🇦🇷 AR-89.40.166.9-0260 [160ms]
+  - DIRECT
+- name: 🇳🇿 新西兰 · 1
+  type: select
+  proxies:
+  - 🇳🇿 NZ-151.241.36.9-0660 [183ms]
   - DIRECT
 - name: 🇦🇺 澳大利亚 · 1
   type: select
   proxies:
-  - 🇦🇺 AU-158.173.18.209-0263 [185ms]
+  - 🇦🇺 AU-158.173.18.209-0259 [190ms]
   - DIRECT
 - name: 🇲🇾 马来西亚 · 1
   type: select
   proxies:
-  - 🇲🇾 MY-152.233.3.33-0255 [227ms]
-  - DIRECT
-- name: 🇲🇽 墨西哥 · 1
-  type: select
-  proxies:
-  - 🇲🇽 墨西哥 [1081ms]
+  - 🇲🇾 MY-152.233.3.33-0294 [224ms]
   - DIRECT
 - name: 🎯 全球直连
   type: select
